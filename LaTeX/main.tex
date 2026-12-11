@@ -19,13 +19,15 @@
 \usepackage{microtype}
 
 \hypersetup{
+  pdftitle={Paper tigers: how municipal budget affects law enforcement effectiveness},
+  pdfsubject={Municipal police funding and homicide in Mexico},
   colorlinks=true,
   linkcolor=blue,
   citecolor=blue,
   urlcolor=blue
 }
 
-\title{The Disappearance of FORTASEG and Municipal Public Security Finance}
+\title{Paper tigers: how municipal budget affects law enforcement effectiveness}
 \author{Preliminary empirical draft}
 \date{\today}
 
@@ -33,10 +35,15 @@
 \maketitle
 
 \begin{abstract}
-This draft studies the 2021 elimination of FORTASEG, an earmarked Mexican federal grant for municipal public security. Historical CONAPO projections recover its 100,000-inhabitant eligibility margin despite missing special-selection inputs. A difference-in-discontinuities design compares changes across this threshold, identifying a differential local withdrawal effect if the outcome discontinuity would otherwise remain stable under program continuation. For mean 2021--2022 versus 2019--2020 outcomes, the strongest reference signal is a decline of 8.97 SESNSP intentional homicides per 100,000 residents (nominal \(p=0.029\), six-outcome Holm \(p=0.173\)). Some secondary fuzzy ratios pass their six-outcome correction, but none survives adjustment over the reported specification search. Annual-discontinuity sensitivity intervals include zero for every outcome when annual counterfactual drift up to half its largest earlier change is allowed. Municipal-census data through reference year 2024 yield imprecise changes in exercised spending, staff, certification and training; no outcome survives the six-outcome adjustment. A separate national continuous-treatment DID comparison shows lower reported security spending and higher recorded retail-drug rates among recipients, but rejects parallel pretrends. The local design supplies a conditional identification strategy, while the current estimates, measurement limitations and sensitivity results leave the direction and magnitude of the withdrawal effect unresolved.
+Does federal funding for municipal policing reduce lethal violence? We study FORTASEG, a Mexican grant that operated from 2016 to 2020, in seven states and Mexico City where program coverage was high. Police equipment and infrastructure accounted for 63 percent of the federal funds agreed for these jurisdictions in the final year. Across 88 municipalities, mean municipal homicide rates rose in the year of first assignment relative to the preceding year, by 8.40 deaths per 100,000 residents in mortality records and 6.05 intentional homicide offenses per 100,000 in criminal investigations. We then group the 51 final-year recipients with comparable fiscal accounts by the size of their last allocation relative to prior municipal revenue from other sources. Mean homicide rates from both sources fell after the 2021 withdrawal in both groups. Municipalities with higher reliance had higher homicide rates before withdrawal, and their recorded security spending rose while spending fell in the lower-reliance group. Municipal selection into the program and the nationwide timing of withdrawal limit causal interpretation. Planned extensions examine partisan alignment, criminal conflict intensity and municipal officials' involvement in illicit economies.
 \end{abstract}
 
 \input{sections/introduction}
+\input{sections/municipal_policing}
+\input{sections/discussion}
+
+\clearpage
+\appendix
 \input{sections/data}
 \input{sections/empirical_strategy}
 \input{sections/first_results}

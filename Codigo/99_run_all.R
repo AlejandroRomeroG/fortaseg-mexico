@@ -1,9 +1,9 @@
 source(file.path("Codigo", "utils", "00_helpers.R"), encoding = "UTF-8")
 setup_processed_dirs()
 
-# La ruta RD poblacional es el diseno causal activo. Los modelos CGBS/TWFE se
-# conservan despues como comparaciones complementarias, no como el estimando
-# principal del proyecto.
+# Este ejecutor reproduce el análisis histórico de discontinuidades y los modelos
+# nacionales. Los ejercicios del manuscrito Paper tigers se ejecutan con 105 y
+# 106 en Codigo/05_figures_tables/, según la secuencia del README de la raíz.
 primary_scripts <- c(
   "00_setup/01_inventory.R",
   "02_clean/02_crosswalks_conapo_deflators.R",

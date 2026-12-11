@@ -1,5 +1,11 @@
 # Pipeline R
 
+## Trabajo de conferencia y análisis previos
+
+*Paper tigers* estudia la primera asignación de FORTASEG en 2016–2020 y las trayectorias de gasto y homicidio después de 2020 según la dependencia fiscal previa de los receptores. El padrón sale de `02_clean/03_fortaseg.R`. Los scripts `02_clean/04_sesnsp_crime.R` y `02_clean/05_mortality.R` construyen las dos series de homicidio. `03_build_panel/10_build_analysis_panel.R` las cruza con población, historia de asignación e ingresos municipales. Las variables y denominadores están en la [guía de insumos](../Datos/model_inputs/README.md).
+
+El ejecutor `99_run_all.R` reproduce los diseños históricos de umbral y las comparaciones nacionales. Las proyecciones locales 99–104 en las subcarpetas de construcción, análisis y figuras estudian gasto registrado. Los resultados descriptivos de conferencia se reproducen con el [desglose de asignación 2020](05_figures_tables/105_conference_allocation_audit.R) y las [trayectorias de entrada y retiro](05_figures_tables/106_conference_outcomes.R). La [cobertura nacional por fuente y año](05_figures_tables/107_data_coverage.R) se calcula sobre el mismo panel. El [validador 22](tests/22_validate_paper_tigers.R) reconstruye las cifras desde el Anexo A, el padrón y las fuentes de resultados. Los moderadores pendientes se documentan en la [guía para agentes](../AGENTS.txt).
+
 ## Piloto LoTTA de octubre de 2026
 
 `04_analysis/66_lotta_assignment_pilot.R` estima diez especificaciones de
@@ -130,7 +136,7 @@ directamente los modelos quedan en `Datos/model_inputs/`. Las tablas grandes se
 guardan en Parquet; las tablas de uso directo y diagnosticos compactos tambien
 se guardan como CSV.
 
-## Ruta causal principal: umbral poblacional de 100 mil
+## Diseño histórico del ejecutor principal en el umbral de 100 mil
 
 El estimando principal es la **forma reducida local** de cruzar el umbral de
 100,000 habitantes usado por las reglas FORTASEG. Es, por tanto, el efecto del
@@ -227,8 +233,8 @@ exploratorio y requiere strong parallel trends para una lectura causal.
 La rama CCK de `contdid` 0.1.0 no admite covariables ni efectos fijos
 estado-año. `04_analysis/25_main_models.R` conserva regresiones lineales TWFE
 con efectos fijos municipales y estado-año como benchmark. Ni CGBS, ni TWFE,
-ni el experimento DML variante en el tiempo son el estimando causal principal
-de la ruta activa. Los outputs `main_did_*` y `main_event_*` no deben describirse
+ni el experimento DML variante en el tiempo son el estimando local de ese
+diseño histórico. Los outputs `main_did_*` y `main_event_*` no deben describirse
 como CGBS. La reproducción de CGBS requiere `contdid` 0.1.0 y `npiv`.
 
 Salidas principales:

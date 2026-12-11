@@ -23,13 +23,42 @@ español, conserva el idioma de cada archivo y mantén en inglés el manuscrito.
 2. Qué estudia el proyecto
 --------------------------
 
-El proyecto relaciona la asignación municipal de FORTASEG en 2016–2020 y su
-retiro nacional en 2021 con gasto, capacidades policiales y violencia registrada
-en México. Distingue el convenio de asignación, la ministración y el gasto
-ejercido. Para una primera asignación importa el historial previo. Para el
-retiro importa quién tenía una asignación en 2020. El grupo sin asignación
-documentada en 2016–2020 también experimentó la desaparición nacional del
-programa. Ningún municipio observa directamente la continuidad después de 2020.
+El trabajo para conferencia se titula «Paper tigers: how municipal budget
+affects law enforcement effectiveness». Pregunta si la violencia disminuyó al
+recibir por primera vez FORTASEG durante 2016–2020 y si, tras el retiro nacional
+en 2021, las trayectorias de gasto y homicidio variaron con la dependencia
+fiscal previa. La comparación propuesta para el retiro es entre receptores de
+2020 con distinta dependencia. El cociente divide la última asignación federal
+convenida entre los ingresos reales de otras fuentes, promediados sobre los
+ejercicios observados de 2017–2019. Distingue convenio, ministración y gasto
+ejercido. El contrafactual de continuidad nacional sigue sin observarse.
+
+• El universo descriptivo reúne Baja California, Baja California Sur, Colima,
+  Guanajuato, Quintana Roo, Sinaloa, Tabasco y Ciudad de México. El criterio
+  histórico exige asignación positiva en más del 35% de los municipio-años
+  posibles con geografía del Censo 2020. La composición del gasto convenido en
+  las ocho entidades, la comparación fiscal y cada serie de homicidio pueden
+  tener coberturas distintas. Revisa en particular los ingresos faltantes de
+  las alcaldías antes de informar resultados por grado de dependencia.
+• Homicidio tiene dos fuentes independientes de registro: defunciones por
+  agresión de INEGI según municipio y año de ocurrencia, e investigaciones de
+  homicidio doloso del SESNSP. Compara tendencias fuente por fuente y conserva
+  la cobertura por municipio y año. Datos/model_inputs/README.md distingue las
+  tasas con población anual de las tasas con denominador fijo de los análisis RD.
+• La heterogeneidad por alineación partidista municipal–federal y
+  municipal–municipal, intensidad del conflicto e involucramiento de funcionarios
+  en economías ilícitas forma parte de la agenda. La elección del otro municipio
+  y del vínculo entre ambos sigue pendiente. Para construir alineación se
+  necesitan el partido gobernante, vigencia del mandato y reglas de coalición.
+  UCDP permite estudiar eventos y muertes documentados con distinta precisión
+  geográfica. Los registros de ataques a políticos y los delitos de narcomenudeo
+  carecen de una medida directa de participación de funcionarios en esos mercados.
+  Para estudiar heterogeneidad basal, fija cada medida antes de la primera
+  asignación de la cohorte o antes de 2021 según el contraste. Una característica
+  medida bajo FORTASEG puede ser previa al retiro y posterior a la entrada.
+
+Los siguientes resultados corresponden a análisis previos. Su estimando y
+su muestra determinan qué evidencia aportan a las preguntas de la conferencia.
 
 • Umbral poblacional. La diferencia en discontinuidades compara los cambios
   del salto alrededor de 100 mil habitantes entre 2019–2020 y 2021–2022. Usa
@@ -91,6 +120,15 @@ docs/DATOS.md antes de intentar reconstruir un resultado desde los originales.
 Consulta las dependencias declaradas por el script elegido, además de las del
 helper. Los binarios de R y JAGS dependen de la plataforma.
 
+• Conferencia. Ejecuta Codigo/05_figures_tables/105_conference_allocation_audit.R
+  y 106_conference_outcomes.R desde la raíz con Rscript. El primero audita el
+  desglose 2020 del Anexo A en las ocho entidades. El segundo genera trayectorias
+  y cambios descriptivos en muestras balanceadas. En el retiro las trayectorias
+  cubren 2017–2024 y la tabla compara 2019–2020 con 2021–2022.
+  Valida ambos con Rscript --vanilla Codigo/tests/22_validate_paper_tigers.R.
+  El script Codigo/05_figures_tables/107_data_coverage.R genera el cuadro anual
+  de cobertura de fuentes para el README. Conserva los criterios de observación
+  al actualizar el inventario y distingue el panel nacional de la muestra del artículo.
 • Pipeline base. Rscript Codigo/99_run_all.R ordena limpieza, paneles, diseños
   RD, verificaciones asociadas y comparaciones nacionales. Regenera datos,
   tablas y figuras. Los vectores primary_scripts y secondary_scripts definen

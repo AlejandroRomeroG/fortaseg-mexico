@@ -1,6 +1,6 @@
 # Datos y archivo de replicación
 
-El clon incluye los paneles municipales de entrada en CSV y Parquet, el código, el manuscrito, las figuras, las tablas y los informes de cada ejercicio. Para leer el borrador o comprobar la llave municipio-año del ejemplo del README basta con clonar el repositorio. Los originales seleccionados, las bases intermedias y los objetos de estimación se distribuyen por separado en la [versión del 10 de diciembre de 2026](https://github.com/AlejandroRomeroG/fortaseg-mexico/releases/tag/archivo-2026-12-10).
+El clon incluye los paneles municipales de entrada en CSV y Parquet, el código, el manuscrito, las figuras, las tablas y los informes de cada ejercicio. El [README del proyecto](../README.md) describe el manuscrito de conferencia y su reproducción. Los paneles finales están en la copia de trabajo. Los originales seleccionados, las bases intermedias y los objetos de estimación se distribuyen por separado en la [versión del 10 de diciembre de 2026](https://github.com/AlejandroRomeroG/fortaseg-mexico/releases/tag/archivo-2026-12-10).
 
 La versión reúne **5,555 archivos en 36 paquetes**. La descarga completa ocupa 8.86 GB y su contenido restaurado, 9.85 GB (unidades decimales). El restaurador procesa un ZIP a la vez.
 
@@ -15,6 +15,7 @@ python3 Codigo/01_download/restaurar_archivo.py --grupo estimaciones
 
 | Para trabajar con | Qué recuperar |
 | --- | --- |
+| Análisis del manuscrito de conferencia | `crudos-fortaseg` y `fuentes-procesadas` junto con los paneles y padrones incluidos en Git. Los scripts 105 y 106 reconstruyen el uso convenido del subsidio y las comparaciones de homicidio y gasto. El 107 cuenta las claves con información disponible por fuente y año. |
 | Manuscrito, mapas, informes o paneles finales | Están en `LaTeX/`, `output/` y `Datos/model_inputs/` en el propio clon. |
 | Tablas por fuente, paneles de construcción y diagnósticos | `fuentes-procesadas`, `paneles-procesados`, `cngmd-procesado`, `diagnosticos` y `estimaciones`. |
 | Asignación federal y auditoría documental de Tabasco | `crudos-fortaseg` y `fuentes-procesadas`. El script `96b` también lee los resultados estatales incluidos en `output/`. |
@@ -51,7 +52,11 @@ El [catálogo de fuentes externas](archivo/fuentes-externas.csv) identifica 150 
 
 El cotejo de 2016 utiliza las 14 etiquetas municipales del índice público de anexos técnicos del SESNSP. `Codigo/04_analysis/96b_tabasco_donor_audit.R` lee la ficha original cuando está disponible. En un clon usa la [transcripción literal de las etiquetas](../Datos/metadata/tabasco_anexos_sesnsp_2016.txt), que conserva incluso la grafía «Comacalco» del índice. La extracción aplica `//li/div[1]`, recorta espacios y selecciona las etiquetas que comienzan por «Anexo» y terminan en «, Tabasco». El manifiesto que escribe el script registra la ruta y la huella de la fuente utilizada. La [auditoría de los donantes](../output/tabasco_2022_2026_11_28/AUDITORIA_DONANTES.md) documenta el cotejo por año y la diferencia entre convenio y pago.
 
-## Verificaciones de esta versión
+## Verificación del manuscrito de conferencia
+
+En una copia limpia se restauraron 212 archivos de las dos familias necesarias para la conferencia. Los scripts 105 a 107 reprodujeron los cinco CSV, las dos versiones de la figura y la tabla LaTeX con huellas SHA-256 idénticas. La prueba 22 cotejó el presupuesto, la composición de las muestras, 57 medias anuales y 12 contrastes frente a los datos de origen. [Validador de la conferencia](../Codigo/tests/22_validate_paper_tigers.R)
+
+## Verificaciones de la versión archivada del 10 de diciembre
 
 El manuscrito compiló a 47 páginas. El panel de retiro conservó una clave municipio-año única y 2,457 municipios por año entre 2017 y 2024. En una copia del contenido versionado, con los insumos correspondientes, pasaron los validadores 01, 03, 04 y 06 de CGBS y RD y la prueba sintética 10. En un clon descargado de GitHub se restauraron 248 archivos de tres familias y pasaron las 205 comprobaciones de LP-DiD de las pruebas 19, 20 y 21. La auditoría de Tabasco recuperó las 85 observaciones del padrón y los seis resultados del comparador único usando la transcripción de la ficha. La ruta y la huella de la transcripción quedan identificadas en los registros de esa corrida.
 

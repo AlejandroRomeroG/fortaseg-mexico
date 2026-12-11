@@ -1,0 +1,63 @@
+\section{The grant and the study population}
+\label{sec:study-population}
+
+FORTASEG succeeded the SUBSEMUN municipal security subsidy in 2016. A municipality's first FORTASEG award marks entry into this particular program. Recipients could already have received federal support for policing. Annual award lists and agreements identify the resources committed to each municipality. In 2020 the rules also required a municipal contribution equal to 20 percent of the federal allocation. A record of the agreement establishes an entitlement, while payments by the federal government and actual municipal expenditure are separate stages of the funding process \citep{dof2020fortaseg,sesnsp_fortaseg}.
+
+We define coverage as the share of all municipality-years from 2016 to 2020 with a positive FORTASEG allocation, holding the 2020 census geography fixed. Coverage exceeded 35 percent in Baja California, Baja California Sur, Colima, Guanajuato, Quintana Roo, Sinaloa, Tabasco and Mexico City. Together these jurisdictions comprise 129 municipalities and territorial demarcations in the reference geography, or 645 possible municipality-years. This selection gives us jurisdictions where the grant reached a substantial part of the municipal system. It also limits generalization to areas with less frequent funding. High coverage leaves few municipalities that never received the grant in some of these jurisdictions.
+
+In the \href{https://www.gob.mx/cms/uploads/attachment/file/665396/AnexoACifrasdetalladasFORTASEG2020.xlsx}{2020 financial annex}, the equipment and infrastructure subprograms accounted for 584.93 million of the 929.68 million pesos in federal FORTASEG funds agreed for recipients in the eight jurisdictions (62.9 percent). This is a pooled share of the grant budget. Individual municipalities could devote different shares to these items. We measure fiscal reliance for municipality \(m\) at withdrawal as
+\begin{equation}
+R_m =
+100\frac{F_{m,2020}}
+{\tfrac{1}{3}\sum_{t=2017}^{2019}(Y_{mt}-F_{mt})},
+\label{eq:conference-reliance}
+\end{equation}
+where \(F_{mt}\) is the federal FORTASEG allocation and \(Y_{mt}\) is total municipal revenue, both in 2020 pesos. A value of one corresponds to a last-year allocation equal to one percent of average annual revenue from other sources. Using the pre-pandemic average keeps the denominator independent of contemporaneous revenue fluctuations in 2020. Municipalities without an observed positive denominator can contribute to comparisons that do not require this measure.
+
+\section{Lethal violence at entry and withdrawal}
+\label{sec:homicide-transitions}
+
+We use two administrative sources because they count different events. INEGI's death records count people who died by homicide, classified by the place and year of occurrence. The cause-of-death definition includes ICD-10 codes X85--Y09 and Y87.1.\footnote{INEGI, \emph{Estadísticas de Defunciones Registradas}, \url{https://www.inegi.org.mx/programas/edr/}.} The SESNSP series counts intentional homicide offenses (\emph{homicidio doloso}) recorded in criminal investigations and attributed to the municipality \citep{sesnsp_crime}. Multiple deaths can arise in a single investigation, and classification and timing can differ between the two systems. We divide each count by the same annual CONAPO population projection and report rates per 100,000 residents \citep{conapo_population}. We require twelve months of SESNSP data without a reporting interruption and retain the same municipalities for the two homicide series in each comparison. The mortality extract includes registrations through 2024. Recent years of occurrence can therefore omit deaths registered after that cutoff. Attributing particular killings to organized crime or to police operations would require additional evidence.
+
+\subsection{First documented allocation}
+
+We align each municipality on the year of its first documented award, \(g\). We compare its homicide rates in \(g\) and \(g+1\) with its rate in \(g-1\), giving each municipality equal weight. The 88 municipalities with complete observations in both sources include 79 first assigned in 2016, three in 2017 and six in 2018. The 2016 cohort includes two municipalities whose initial award came through a supplement linked to outstanding SUBSEMUN commitments. We follow entrants through the next year whether or not their award was renewed.
+
+Both mean municipal homicide rates rose. The mortality rate averaged 17.66 deaths per 100,000 residents in the year before first assignment, 26.06 in the assignment year and 37.38 the following year. Recorded intentional homicide offenses rose from 14.50 to 20.55 and then to 25.70 per 100,000. The first two rows of Table~\ref{tab:homicide-transitions} report the within-municipality changes. Because most entrants joined in 2016, these averages reflect much of the same calendar period. Selection depended in part on crime, and the annual outcomes can include months before a municipality received funds. The observed increases cannot tell us what would have happened to these municipalities without a grant.
+
+\begin{table}[htbp]
+\centering
+\begin{threeparttable}
+\caption{Changes in homicide and recorded security spending at first allocation and after withdrawal}
+\label{tab:homicide-transitions}
+\small
+\input{tables/homicide_transitions}
+\begin{tablenotes}[flushleft]
+\footnotesize
+\item Each entry is an equally weighted mean of municipal changes. Both entry rows use the year before first allocation as the baseline. Withdrawal compares mean outcomes in 2021--2022 with 2019--2020. Lower and higher reliance are defined at the median of the 2020 allocation as a share of prior revenue from other sources. INEGI counts deaths and SESNSP counts recorded offenses, both per 100,000 residents. Spending is measured in 2020 pesos per resident. \(N\) counts municipalities with complete observations. Sources are INEGI mortality and municipal finance records, SESNSP crime and grant records, and CONAPO population projections.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+\subsection{Withdrawal and fiscal reliance}
+
+There were 67 active recipients in 2020 across the eight jurisdictions. Mexico City's 16 territorial demarcations lack comparable revenue denominators in the municipal accounts, leaving 51 recipients across seven states for this comparison. We divide them at the median fiscal reliance of 1.365 percent, measured before the withdrawal. The lower-reliance group contains the 26 municipalities at or below the median, and the higher-reliance group contains the remaining 25. Both groups have complete annual homicide series from 2017 through 2024. We first average annual rates within a municipality and then average across municipalities, giving each equal weight.
+
+Homicide rates were already higher among the more reliant municipalities in 2019--2020. Their death records averaged 69.04 homicides per 100,000 residents, compared with 42.51 in the lower-reliance group. The respective means in criminal investigations were 51.52 and 33.08. Relative to those baselines, both groups experienced declines in 2021--2022. The higher-reliance group saw a decline of 8.80 deaths and 4.95 recorded offenses per 100,000, compared with 9.85 deaths and 7.77 recorded offenses in the lower-reliance group. Figure~\ref{fig:paper-tigers-withdrawal} shows how the averages developed before and after 2021. All four recipients from Colima fall in the higher-reliance group, while all four recipients from Quintana Roo fall in the lower-reliance group. Regional shocks can therefore contribute to differences between the groups. Each lost the grant in 2021, leaving homicide trends under continued funding unobserved.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{figures/models/paper_tigers_withdrawal.pdf}
+  \caption{Municipal homicide rates before and after withdrawal, by reliance on the 2020 allocation. Each series is the unweighted annual mean for the same recipients in all eight years.}
+  \label{fig:paper-tigers-withdrawal}
+\end{figure}
+\FloatBarrier
+
+\section{Municipal spending and police capacity}
+\label{sec:municipal-mechanisms}
+
+We identify recorded public-security spending in EFIPEM using a dictionary of expenditure items and express it in 2020 pesos per capita \citep{inegi_efipem}. During entry, 71 municipalities had comparable spending data in all three years. Their mean spending fell by 12.45 pesos per resident in the year of first assignment relative to the prior year. After withdrawal, mean spending rose by 32.64 pesos per resident in the higher-reliance group and fell by 21.34 in the lower-reliance group (Table~\ref{tab:homicide-transitions}). These changes combine what municipalities financed and which expenditures their accounts identified as security.
+
+Tabasco illustrates why this distinction matters. In Tacotalpa, a detailed security-payroll item appeared in 2022. Municipal accounts and census records document security personnel expenditure in the surrounding years as well. Changes in the published breakdown can therefore produce large year-to-year differences even when the underlying activity continues.\footnote{The account reconciliation and municipal sources are documented in \path{output/tabasco_2022_2026_11_28/FUENTES_CONTABLES.md}. The audit also documents a 2018 FORTASEG agreement for Jonuta, which changes its eligibility as a comparison municipality.}
+
+The municipal government census provides a second view of resources through the security institution's budget, expenditure on personnel, staffing, officers holding a valid police certificate and people completing training \citep{inegi_cngmd2021,inegi_cngmd2023,inegi_cngmd2025}. These outcomes can reveal whether a fiscal change was accompanied by a change in an operational input. Their timing differs across modules, and an officer can retain training or certification acquired before withdrawal. In the separate population-threshold analysis, the intervals for staffing, certification, training and spending include increases and declines (Appendix~\ref{sec:rd-cngmd-results}). The mechanism connecting a municipal allocation to homicide remains uncertain.

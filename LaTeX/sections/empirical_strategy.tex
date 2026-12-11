@@ -1,13 +1,11 @@
-\section{Empirical Strategy}
+\section{Supplementary designs for the 2021 withdrawal}
 \label{sec:empirical-strategy}
 
-We study the disappearance of FORTASEG in 2021 as the withdrawal of an earmarked federal public-security grant. Because the program ended nationally, there is no untreated post-2020 state or calendar year. The empirical variation comes from municipalities that lost different-sized active 2020 transfers and municipalities that never received FORTASEG.
-
-We study two distinct comparisons. The local population-threshold design uses the observed eligibility margin and changes around abolition. The national exposure design compares municipalities with different final allocations using continuous-treatment DID. Both require substantive identifying assumptions: FORTASEG recipients were selected through administrative criteria related to population, crime, institutional capacity, and public-security priorities. In the national design, we define the causal objects before choosing the estimator, following \citet{callaway2021continuous}; the target is the effect of losing a particular dose relative to losing no grant, rather than the coefficient of a linear projection.
+The two supplementary designs use different comparisons to assess the withdrawal. The first compares changes across a population-based eligibility threshold. The second compares national trajectories of municipalities with different final allocations using continuous-treatment difference-in-differences (DiD). The program ended nationwide, and neither design observes outcomes under its continuation. In the national design the target is the effect of losing a particular dose relative to losing no grant, following \citet{callaway2021continuous}. Both designs require restrictions on the unobserved trajectory of municipalities selected under administrative criteria related to population, crime and institutional capacity.
 
 \input{sections/rd_design}
 
-\subsection{Preferred CGBS Continuous-Treatment DID}
+\subsection{National continuous-treatment DiD}
 
 Let \(D_m\) denote direct 2020 FORTASEG-loss exposure: the municipality's 2020 allocation divided by average 2017--2019 non-FORTASEG revenue, in percentage points. It is positive for 2020 recipients, zero for never recipients, and fixed before the national withdrawal. Past-only recipients are excluded because they had no active 2020 allocation to lose.
 

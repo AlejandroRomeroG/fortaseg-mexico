@@ -1,6 +1,21 @@
 # Model Inputs
 
-This folder is the model-facing data layer for the active empirical pipeline.
+This folder contains municipal panels for the conference project and model-specific inputs for earlier analyses.
+
+## Variables for the conference project
+
+The municipality-year panel includes the following fields, also carried into the fiscal adjustment panel. The construction script is [10_build_analysis_panel.R](../../Codigo/03_build_panel/10_build_analysis_panel.R).
+
+| Field | Interpretation |
+| --- | --- |
+| `fortaseg_first_year` | First documented FORTASEG allocation in 2016–2020. Check the annual allocation history and possible gaps when constructing an entry cohort. |
+| `fortaseg_2020_loss_revenue_pre_covid_pct` | Final federal allocation as a percentage of mean real 2017–2019 municipal revenue net of FORTASEG. The denominator averages years with observed revenue. Among 2020 recipients, a missing or nonpositive denominator leaves the ratio missing. |
+| `homicide_occurrence_deaths`, `homicide_occurrence_deaths_rate_100k` | INEGI deaths from assault, classified by municipality and year of occurrence. Script 05 uses ICD-10 X85–Y09 and Y87.1. The rate uses annual municipal population. |
+| `sesnsp_homicide_doloso`, `sesnsp_homicide_doloso_rate_100k` | Intentional homicide offenses in the municipal SESNSP investigation series. The rate uses annual municipal population. Changes in reporting and coverage matter when comparing trajectories. |
+
+For 2015–2024 the general panel codes an absent INEGI municipality-year count as zero after joining the occurrence records. Audit the underlying geography and observation window before extending this convention. In the historical RD withdrawal panel, script 19 instead uses a fixed historical population and a validity flag for the monthly SESNSP records. Preserve the source, denominator and missing-data rule of each rate. Variables for partisan alignment and officials’ involvement in illicit economies still require separate measurement.
+
+## Inputs to the earlier models
 
 The retained models read these files:
 

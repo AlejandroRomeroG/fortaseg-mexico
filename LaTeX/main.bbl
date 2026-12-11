@@ -1,9 +1,20 @@
 \begin{thebibliography}{}
 
+\bibitem[{Auditor\'ia Superior del Estado de Sinaloa}, 2025]{asesinaloa2025escuinapa}
+{Auditor\'ia Superior del Estado de Sinaloa} (2025).
+\newblock Informe individual de la revisi\'on y fiscalizaci\'on superior de la cuenta p\'ublica, correspondiente al ejercicio fiscal 2024: Municipio de escuinapa.
+\newblock Technical Report AFI-011/2025, Auditor\'ia Superior del Estado de Sinaloa.
+\newblock \url{https://www.ase-sinaloa.gob.mx/SIPOT/Auditorias/2025/Inf_Individuales/Informe_Individual_2024_Escuinapa_VP.pdf}. Accessed 2026-09-09.
+
 \bibitem[Callaway et~al., 2025]{callaway2021continuous}
 Callaway, B., Goodman-Bacon, A., and Sant'Anna, P. H.~C. (2025).
 \newblock Difference-in-differences with a continuous treatment.
 \newblock Manuscript dated December 31, 2025; conditionally accepted at the American Economic Review.
+
+\bibitem[Calonico et~al., 2014]{calonico2014robust}
+Calonico, S., Cattaneo, M.~D., and Titiunik, R. (2014).
+\newblock Robust nonparametric confidence intervals for regression-discontinuity designs.
+\newblock {\em Econometrica}, 82(6):2295--2326.
 
 \bibitem[Chen et~al., 2025]{chen2024adaptive}
 Chen, X., Christensen, T.~M., and Kankanala, S. (2025).
@@ -16,15 +27,16 @@ Chen, X., Christensen, T.~M., and Kankanala, S. (2025).
 \newblock \url{https://www.datos.gob.mx/dataset/proyecciones-de-poblacion}.
 \newblock Accessed 2026-06-17.
 
-\bibitem[de~Chaisemartin et~al., 2022]{dechaisemartin2022continuous}
-de~Chaisemartin, C., D'Haultfoeuille, X., Pasquier, F., Sow, D., and Vazquez-Bare, G. (2022).
-\newblock Difference-in-differences estimators for treatments continuously distributed at every period.
-\newblock arXiv:2201.06898.
+\bibitem[Dell, 2015]{dell2015trafficking}
+Dell, M. (2015).
+\newblock Trafficking networks and the mexican drug war.
+\newblock {\em American Economic Review}, 105(6):1738--1779.
 
-\bibitem[de~Chaisemartin et~al., 2024]{dechaisemartin2024nostayers}
-de~Chaisemartin, C., D'Haultfoeuille, X., and Vazquez-Bare, G. (2024).
-\newblock Difference-in-differences estimators with continuous treatments and no stayers.
-\newblock arXiv:2402.05432.
+\bibitem[{Diario Oficial de la Federaci\'on}, 2019]{dof2019fortaseg}
+{Diario Oficial de la Federaci\'on} (2019).
+\newblock Lineamientos para el otorgamiento del subsidio para el fortalecimiento del desempe\~no en materia de seguridad p\'ublica a los municipios y demarcaciones territoriales de la ciudad de m\'exico y, en su caso, a las entidades federativas que ejerzan de manera directa o coordinada la funci\'on para el ejercicio fiscal 2019.
+\newblock \url{https://dof.gob.mx/nota_detalle_popup.php?codigo=5550497}.
+\newblock Annex 1; accessed 2026-09-09.
 
 \bibitem[{Diario Oficial de la Federación}, 2020]{dof2020fortaseg}
 {Diario Oficial de la Federación} (2020).
@@ -37,6 +49,29 @@ Evans, W.~N. and Owens, E.~G. (2007).
 \newblock Cops and crime.
 \newblock {\em Journal of Public Economics}, 91(1--2):181--201.
 
+\bibitem[Grembi et~al., 2016]{grembi2016fiscal}
+Grembi, V., Nannicini, T., and Troiano, U. (2016).
+\newblock Do fiscal rules matter?
+\newblock {\em American Economic Journal: Applied Economics}, 8(3):1--30.
+
+\bibitem[{Instituto Nacional de Estad\'istica y Geograf\'ia}, 2021]{inegi_cngmd2021}
+{Instituto Nacional de Estad\'istica y Geograf\'ia} (2021).
+\newblock Censo nacional de gobiernos municipales y demarcaciones territoriales de la ciudad de m\'exico 2021: M\'odulo 3, seguridad p\'ublica.
+\newblock Questionnaire and open data. \url{https://www.inegi.org.mx/programas/cngmd/2021/}.
+\newblock Accessed 2026-09-09.
+
+\bibitem[{Instituto Nacional de Estad\'istica y Geograf\'ia}, 2023]{inegi_cngmd2023}
+{Instituto Nacional de Estad\'istica y Geograf\'ia} (2023).
+\newblock Censo nacional de gobiernos municipales y demarcaciones territoriales de la ciudad de m\'exico 2023: M\'odulo 3, seguridad p\'ublica.
+\newblock Questionnaire and open data. \url{https://www.inegi.org.mx/programas/cngmd/2023/}.
+\newblock Accessed 2026-09-09.
+
+\bibitem[{Instituto Nacional de Estad\'istica y Geograf\'ia}, 2025]{inegi_cngmd2025}
+{Instituto Nacional de Estad\'istica y Geograf\'ia} (2025).
+\newblock Censo nacional de gobiernos municipales y demarcaciones territoriales de la ciudad de m\'exico 2025: M\'odulo 3, seguridad p\'ublica.
+\newblock Questionnaire and open data. \url{https://www.inegi.org.mx/programas/cngmd/2025/}.
+\newblock Data released in 2026; fiscal reference years 2023--2024 and capacity reference year 2024. Accessed 2026-09-09.
+
 \bibitem[{Instituto Nacional de Estadistica y Geografia}, 2026]{inegi_efipem}
 {Instituto Nacional de Estadistica y Geografia} (2026).
 \newblock Estadistica de finanzas publicas estatales y municipales.
@@ -47,6 +82,12 @@ Evans, W.~N. and Owens, E.~G. (2007).
 Mello, S. (2019).
 \newblock More cops, less crime.
 \newblock {\em Journal of Public Economics}, 172:174--200.
+
+\bibitem[{ONG Contralor\'ia Ciudadana para la Rendici\'on de Cuentas, A.C.}, 2018]{ccrc2018fortaseg}
+{ONG Contralor\'ia Ciudadana para la Rendici\'on de Cuentas, A.C.} (2018).
+\newblock Informe final: An\'alisis de factibilidad para llevar a cabo la evaluaci\'on de impacto del programa presupuestario {U007} ``subsidios en materia de seguridad p\'ublica''.
+\newblock Feasibility study, Secretariado Ejecutivo del Sistema Nacional de Seguridad P\'ublica.
+\newblock Study conducted August--October 2018; pp. 52, 61, 70. \url{https://www.gob.mx/cms/uploads/attachment/file/708927/Analisis_factiblidad_U007_190919_smi.pdf}. Accessed 2026-09-09.
 
 \bibitem[Rambachan and Roth, 2023]{rambachan2023credible}
 Rambachan, A. and Roth, J. (2023).
@@ -62,6 +103,18 @@ Roth, J. (2022).
 Roth, J., Sant'Anna, P. H.~C., Bilinski, A., and Poe, J. (2023).
 \newblock What's trending in difference-in-differences? a synthesis of the recent econometrics literature.
 \newblock {\em Journal of Econometrics}, 235(2):2218--2244.
+
+\bibitem[{Secretar\'ia de Desarrollo Agrario, Territorial y Urbano}, 2019]{sedatu2019pumot}
+{Secretar\'ia de Desarrollo Agrario, Territorial y Urbano} (2019).
+\newblock Reglas de operaci\'on del programa de fomento a la planeaci\'on urbana, metropolitana y ordenamiento territorial ({PUMOT}).
+\newblock Diario Oficial de la Federaci\'on, 26 February. \url{https://dof.gob.mx/nota_detalle_popup.php?codigo=5551585}.
+\newblock Accessed 2026-09-09.
+
+\bibitem[{Secretar\'ia de Seguridad y Protecci\'on Ciudadana}, 2019]{sspc2019policemodel}
+{Secretar\'ia de Seguridad y Protecci\'on Ciudadana} (2019).
+\newblock El {SESNSP} construye el modelo nacional de polic\'ia basado en casos de \'exito de todo el pa\'is.
+\newblock 18 June. \href{https://www.gob.mx/sspc/prensa/el-sesnsp-construye-el-modelo-nacional-de-policia-basado-en-casos-de-exito-de-todo-el-pais-205444}{Official press release}.
+\newblock Accessed 2026-09-09.
 
 \bibitem[{Secretariado Ejecutivo del Sistema Nacional de Seguridad Publica}, 2026a]{sesnsp_crime}
 {Secretariado Ejecutivo del Sistema Nacional de Seguridad Publica} (2026a).
