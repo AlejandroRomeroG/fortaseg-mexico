@@ -1,0 +1,91 @@
+year,item_id,category_description,description_key,gap,change_gap,assigned,jonuta,tacotalpa
+2015,85,"Equipo de defensa y seguridad","equipo defensa y seguridad",10.1491772078984,NA,7.59116225702452,2.5443936803861,0.0136212704877261
+2015,133,"Materiales de seguridad pública","materiales seguridad publica",-0.218809625126324,NA,-0.218809625126324,0,0
+2015,181,"Prendas de protección para seguridad pública y nacional","prendas proteccion para seguridad publica y nacional",4.9122525770512,NA,-2.34767563459231,5.38661479214919,1.87331341949433
+2015,197,"Refacciones y accesorios menores de equipo de defensa y seguridad","refacciones y accesorios menores equipo defensa y seguridad",0.076084261090452,NA,-0.00081746424176544,0.0769017253322175,0
+2015,208,"Seguridad pública","seguridad publica",-1.77065460526959,NA,-1.77065460526959,0,0
+2015,209,"Seguridad pública y tránsito","seguridad publica y transito",-3.39614379912016,NA,163.530197144692,-64.1517404569711,-102.774600486841
+2015,234,"Servicios de protección y seguridad","servicios proteccion y seguridad",0,NA,0,0,0
+2015,284,"Instituciones y programas de seguridad pública","instituciones y programas seguridad publica",0,NA,0,0,0
+2015,301,"Reparación y mantenimiento de equipo de defensa y seguridad","reparacion y mantenimiento equipo defensa y seguridad",0,NA,0,0,0
+2016,85,"Equipo de defensa y seguridad","equipo defensa y seguridad",-2.24007591612825,-12.3892531240266,-1.2937746446864,-0.881074333623539,-0.0652269378183062
+2016,133,"Materiales de seguridad pública","materiales seguridad publica",-0.218809625126324,0,-0.218809625126324,0,0
+2016,181,"Prendas de protección para seguridad pública y nacional","prendas proteccion para seguridad publica y nacional",4.9122525770512,0,-2.34767563459231,5.38661479214919,1.87331341949433
+2016,197,"Refacciones y accesorios menores de equipo de defensa y seguridad","refacciones y accesorios menores equipo defensa y seguridad",0.076084261090452,0,-0.00081746424176544,0.0769017253322175,0
+2016,208,"Seguridad pública","seguridad publica",8.47897249670561,10.2496271019752,8.47897249670561,0,0
+2016,209,"Seguridad pública y tránsito","seguridad publica y transito",16.8431497071328,20.239293506253,151.260158804011,-105.314979008136,-29.1020300887426
+2016,234,"Servicios de protección y seguridad","servicios proteccion y seguridad",0,0,0,0,0
+2016,284,"Instituciones y programas de seguridad pública","instituciones y programas seguridad publica",0,0,0,0,0
+2016,301,"Reparación y mantenimiento de equipo de defensa y seguridad","reparacion y mantenimiento equipo defensa y seguridad",0,0,0,0,0
+2017,85,"Equipo de defensa y seguridad","equipo defensa y seguridad",-6.98457170195647,-4.74449578582822,2.58403797730476,-9.58223094974896,0.0136212704877261
+2017,133,"Materiales de seguridad pública","materiales seguridad publica",-0.218809625126324,0,-0.218809625126324,0,0
+2017,181,"Prendas de protección para seguridad pública y nacional","prendas proteccion para seguridad publica y nacional",4.9122525770512,0,-2.34767563459231,5.38661479214919,1.87331341949433
+2017,197,"Refacciones y accesorios menores de equipo de defensa y seguridad","refacciones y accesorios menores equipo defensa y seguridad",0.076084261090452,0,-0.00081746424176544,0.0769017253322175,0
+2017,208,"Seguridad pública","seguridad publica",-1.77065460526959,-10.2496271019752,-1.77065460526959,0,0
+2017,209,"Seguridad pública y tránsito","seguridad publica y transito",-15.6916425486452,-32.534792255778,-27.0462950241149,43.110699000453,-31.7560465249834
+2017,234,"Servicios de protección y seguridad","servicios proteccion y seguridad",0,0,0,0,0
+2017,284,"Instituciones y programas de seguridad pública","instituciones y programas seguridad publica",0,0,0,0,0
+2017,301,"Reparación y mantenimiento de equipo de defensa y seguridad","reparacion y mantenimiento equipo defensa y seguridad",0,0,0,0,0
+2018,85,"Equipo de defensa y seguridad","equipo defensa y seguridad",0.64526526801038,7.62983696996685,-1.91274968286345,2.5443936803861,0.0136212704877261
+2018,133,"Materiales de seguridad pública","materiales seguridad publica",0.140734044407508,0.359543669533831,0.140734044407508,0,0
+2018,181,"Prendas de protección para seguridad pública y nacional","prendas proteccion para seguridad publica y nacional",-11.1083971849357,-16.0206497619869,4.61219024790035,-12.310266950147,-3.41032048268907
+2018,197,"Refacciones y accesorios menores de equipo de defensa y seguridad","refacciones y accesorios menores equipo defensa y seguridad",0.076084261090452,0,-0.00081746424176544,0.0769017253322175,0
+2018,208,"Seguridad pública","seguridad publica",-1.77065460526959,0,-1.77065460526959,0,0
+2018,209,"Seguridad pública y tránsito","seguridad publica y transito",0.615008002277305,16.3066505509226,-95.8963063104559,43.110699000453,53.4006153122802
+2018,234,"Servicios de protección y seguridad","servicios proteccion y seguridad",0,0,0,0,0
+2018,284,"Instituciones y programas de seguridad pública","instituciones y programas seguridad publica",0,0,0,0,0
+2018,301,"Reparación y mantenimiento de equipo de defensa y seguridad","reparacion y mantenimiento equipo defensa y seguridad",0,0,0,0,0
+2019,85,"Equipo de defensa y seguridad","equipo defensa y seguridad",0.117200962718387,-0.528064305291994,-2.44081398815544,2.5443936803861,0.0136212704877261
+2019,133,"Materiales de seguridad pública","materiales seguridad publica",0.63868331243952,0.497949268032012,0.63868331243952,0,0
+2019,181,"Prendas de protección para seguridad pública y nacional","prendas proteccion para seguridad publica y nacional",-4.05493230733886,7.05346487759687,2.58372049580871,-2.63109787133703,-4.00755493181054
+2019,197,"Refacciones y accesorios menores de equipo de defensa y seguridad","refacciones y accesorios menores equipo defensa y seguridad",-0.378398448853813,-0.454482709944265,0.00406558724030664,-0.382464036094119,0
+2019,208,"Seguridad pública","seguridad publica",-1.77065460526959,0,-1.77065460526959,0,0
+2019,209,"Seguridad pública y tránsito","seguridad publica y transito",-1.6784268768375,-2.2934348791148,-98.1897411895707,43.110699000453,53.4006153122802
+2019,234,"Servicios de protección y seguridad","servicios proteccion y seguridad",0,0,0,0,0
+2019,284,"Instituciones y programas de seguridad pública","instituciones y programas seguridad publica",0,0,0,0,0
+2019,301,"Reparación y mantenimiento de equipo de defensa y seguridad","reparacion y mantenimiento equipo defensa y seguridad",0,0,0,0,0
+2020,85,"Equipo de defensa y seguridad","equipo defensa y seguridad",-1.60681732603253,-1.72401828875091,-4.16483227690636,2.5443936803861,0.0136212704877261
+2020,133,"Materiales de seguridad pública","materiales seguridad publica",-0.130715616861861,-0.76939892930138,-0.130715616861861,0,0
+2020,181,"Prendas de protección para seguridad pública y nacional","prendas proteccion para seguridad publica y nacional",0.642925779978036,4.69785808731689,-0.253016369897412,-0.977371269618878,1.87331341949433
+2020,197,"Refacciones y accesorios menores de equipo de defensa y seguridad","refacciones y accesorios menores equipo defensa y seguridad",0.076084261090452,0.454482709944265,-0.00081746424176544,0.0769017253322175,0
+2020,208,"Seguridad pública","seguridad publica",-1.77065460526959,0,-1.77065460526959,0,0
+2020,209,"Seguridad pública y tránsito","seguridad publica y transito",2.07249736268271,3.7509242395202,-94.4388169500504,43.110699000453,53.4006153122802
+2020,234,"Servicios de protección y seguridad","servicios proteccion y seguridad",0,0,0,0,0
+2020,284,"Instituciones y programas de seguridad pública","instituciones y programas seguridad publica",0,0,0,0,0
+2020,301,"Reparación y mantenimiento de equipo de defensa y seguridad","reparacion y mantenimiento equipo defensa y seguridad",0,0,0,0,0
+2021,85,"Equipo de defensa y seguridad","equipo defensa y seguridad",-1.39905705664994,0.207760269382582,-3.95707200752378,2.5443936803861,0.0136212704877261
+2021,133,"Materiales de seguridad pública","materiales seguridad publica",-6.38537175235143,-6.25465613548957,0.402890835396803,-0.180420510653703,-6.60784207709453
+2021,181,"Prendas de protección para seguridad pública y nacional","prendas proteccion para seguridad publica y nacional",6.12516215675559,5.48223637677755,-1.13476605488792,5.38661479214919,1.87331341949433
+2021,197,"Refacciones y accesorios menores de equipo de defensa y seguridad","refacciones y accesorios menores equipo defensa y seguridad",0.076084261090452,0,-0.00081746424176544,0.0769017253322175,0
+2021,208,"Seguridad pública","seguridad publica",-1.77065460526959,0,-1.77065460526959,0,0
+2021,209,"Seguridad pública y tránsito","seguridad publica y transito",-20.4880786627326,-22.5605760254153,-116.999392975466,43.110699000453,53.4006153122802
+2021,234,"Servicios de protección y seguridad","servicios proteccion y seguridad",0,0,0,0,0
+2021,284,"Instituciones y programas de seguridad pública","instituciones y programas seguridad publica",0,0,0,0,0
+2021,301,"Reparación y mantenimiento de equipo de defensa y seguridad","reparacion y mantenimiento equipo defensa y seguridad",0.00589674827331333,0.00589674827331333,0.00589674827331333,0,0
+2022,85,"Equipo de defensa y seguridad","equipo defensa y seguridad",-1.0929135680061,0.306143488643841,-3.65092851887993,2.5443936803861,0.0136212704877261
+2022,133,"Materiales de seguridad pública","materiales seguridad publica",-6.19373263189591,0.191639120455528,-0.154204105801406,0,-6.0395285260945
+2022,181,"Prendas de protección para seguridad pública y nacional","prendas proteccion para seguridad publica y nacional",7.68895926966153,1.56379711290594,0.429031058018017,5.38661479214919,1.87331341949433
+2022,197,"Refacciones y accesorios menores de equipo de defensa y seguridad","refacciones y accesorios menores equipo defensa y seguridad",0.177190459874608,0.101106198784156,0.10028873454239,0.0769017253322175,0
+2022,208,"Seguridad pública","seguridad publica",-1.77065460526959,0,-1.77065460526959,0,0
+2022,209,"Seguridad pública y tránsito","seguridad publica y transito",-293.073200980879,-272.585122318147,-51.3875692271435,-74.7483915063847,-166.937240247351
+2022,234,"Servicios de protección y seguridad","servicios proteccion y seguridad",0,0,0,0,0
+2022,284,"Instituciones y programas de seguridad pública","instituciones y programas seguridad publica",1.06167986938327,1.06167986938327,1.06167986938327,0,0
+2022,301,"Reparación y mantenimiento de equipo de defensa y seguridad","reparacion y mantenimiento equipo defensa y seguridad",0.00427719125385064,-0.00161955701946269,0.00427719125385064,0,0
+2023,85,"Equipo de defensa y seguridad","equipo defensa y seguridad",-12.353188558513,-11.2602749905069,-4.16483227690636,-8.20197755209435,0.0136212704877261
+2023,133,"Materiales de seguridad pública","materiales seguridad publica",1.62902173881295,7.82275437070885,1.62902173881295,0,0
+2023,181,"Prendas de protección para seguridad pública y nacional","prendas proteccion para seguridad publica y nacional",-0.898063193795306,-8.58702246345684,-1.79897119170103,5.38661479214919,-4.48570679424346
+2023,197,"Refacciones y accesorios menores de equipo de defensa y seguridad","refacciones y accesorios menores equipo defensa y seguridad",1.505690230834,1.32849977095939,1.42878850550178,0.0769017253322175,0
+2023,208,"Seguridad pública","seguridad publica",-1.77065460526959,0,-1.77065460526959,0,0
+2023,209,"Seguridad pública y tránsito","seguridad publica y transito",35.6055451330404,328.678746113919,39.6748669437692,-57.469937123009,53.4006153122802
+2023,234,"Servicios de protección y seguridad","servicios proteccion y seguridad",0,0,0,0,0
+2023,284,"Instituciones y programas de seguridad pública","instituciones y programas seguridad publica",0,-1.06167986938327,0,0,0
+2023,301,"Reparación y mantenimiento de equipo de defensa y seguridad","reparacion y mantenimiento equipo defensa y seguridad",0,-0.00427719125385064,0,0,0
+2024,85,"Equipo de defensa y seguridad","equipo defensa y seguridad",-0.240998420858648,12.1121901376543,-2.79901337173248,2.5443936803861,0.0136212704877261
+2024,133,"Materiales de seguridad pública","materiales seguridad publica",1.22092169027637,-0.408100048536578,1.22092169027637,0,0
+2024,181,"Prendas de protección para seguridad pública y nacional","prendas proteccion para seguridad publica y nacional",3.65300352885023,4.55106672264554,2.51294724914307,5.38661479214919,-4.24655851244203
+2024,197,"Refacciones y accesorios menores de equipo de defensa y seguridad","refacciones y accesorios menores equipo defensa y seguridad",0.0806405047170288,-1.42504972611697,0.0037387793848113,0.0769017253322175,0
+2024,208,"Seguridad pública","seguridad publica",-1.77065460526959,0,-1.77065460526959,0,0
+2024,209,"Seguridad pública y tránsito","seguridad publica y transito",-20.4880786627326,-56.093623795773,-116.999392975466,43.110699000453,53.4006153122802
+2024,234,"Servicios de protección y seguridad","servicios proteccion y seguridad",0,0,0,0,0
+2024,284,"Instituciones y programas de seguridad pública","instituciones y programas seguridad publica",0,0,0,0,0
+2024,301,"Reparación y mantenimiento de equipo de defensa y seguridad","reparacion y mantenimiento equipo defensa y seguridad",0.00742825413128038,0.00742825413128038,0.00742825413128038,0,0

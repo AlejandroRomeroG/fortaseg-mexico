@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "contrastes",
+      "title": "Comparación de transformaciones y efectos fijos",
+      "queries": [
+        {
+          "id": "seis-resumenes",
+          "source": {
+            "label": "Extensión reproducible FORTASEG: IHS y efectos fijos",
+            "files": [
+              {
+                "label": "Datos/processed/models/wooldridge_ihs_fe_estimates.csv"
+              },
+              {
+                "label": "Codigo/04_analysis/72_wooldridge_ihs_fe_robustness.R"
+              },
+              {
+                "label": "Datos/metadata/wooldridge_ihs_fe_analysis_plan_2026_10_08.md"
+              }
+            ],
+            "metricDefinitions": [
+              {
+                "label": "Contraste",
+                "definition": "Promedio receptor de contrastes ajustados: media 2021–2024 menos media 2017–2020. No es el coeficiente de una unidad adicional de dosis."
+              },
+              {
+                "label": "Inferencia",
+                "definition": "Wild cluster restringido, estados, Webb, 9,999 réplicas; intervalos puntuales por inversión. Holm de pareja y de 42 resúmenes reportados por separado."
+              },
+              {
+                "label": "Unidades",
+                "definition": "Gasto: log1p o asinh del gasto anual real de 2020 por habitante. Narcomenudeo: registros por 100,000 habitantes."
+              }
+            ],
+            "filters": [
+              "Panel balanceado 2017–2024; mismos municipios y covariables 2015 del piloto.",
+              "Receptores FORTASEG 2020 frente a municipios sin asignación 2016–2020.",
+              "Exposición: asignación 2020 / ingreso medio no FORTASEG 2017–2019."
+            ],
+            "caveats": [
+              "Extensión exploratoria después de conocer el piloto; no selección por significancia.",
+              "IHS y log1p no se interpretan automáticamente como porcentajes.",
+              "Cambiar efectos fijos cambia los shocks eliminados y los supuestos del contrafactual."
+            ]
+          },
+          "reportingPeriod": "2017–2024",
+          "columns": [
+            "config_id",
+            "estimate",
+            "wild_ci_low",
+            "wild_ci_high",
+            "wild_p",
+            "holm_two_outcomes",
+            "holm_all_summaries",
+            "municipalities",
+            "recipients",
+            "states"
+          ],
+          "rows": [
+            {
+              "config_id": "security_log1p_state_year",
+              "estimate": -0.560438321611149,
+              "wild_ci_low": -1.01074698294312,
+              "wild_ci_high": -0.0810957701572856,
+              "wild_p": 0.0275027502750275,
+              "holm_two_outcomes": 0.055005500550055,
+              "holm_all_summaries": 0.253525352535254,
+              "municipalities": 1673,
+              "recipients": 247,
+              "states": 31
+            },
+            {
+              "config_id": "security_ihs_state_year",
+              "estimate": -0.660269891256529,
+              "wild_ci_low": -1.20584949497463,
+              "wild_ci_high": -0.129138090575605,
+              "wild_p": 0.0211021102110211,
+              "holm_two_outcomes": 0.0422042204220422,
+              "holm_all_summaries": 0.253525352535254,
+              "municipalities": 1673,
+              "recipients": 247,
+              "states": 31
+            },
+            {
+              "config_id": "security_log1p_year",
+              "estimate": -0.894499159696655,
+              "wild_ci_low": -1.26070988348271,
+              "wild_ci_high": -0.55495236188799,
+              "wild_p": 0.0001000100010001,
+              "holm_two_outcomes": 0.0002000200020002,
+              "holm_all_summaries": 0.0037003700370037,
+              "municipalities": 1673,
+              "recipients": 247,
+              "states": 31
+            },
+            {
+              "config_id": "security_ihs_year",
+              "estimate": -1.07140258399327,
+              "wild_ci_low": -1.50142330326817,
+              "wild_ci_high": -0.678950586989538,
+              "wild_p": 0.0001000100010001,
+              "holm_two_outcomes": 0.0002000200020002,
+              "holm_all_summaries": 0.0037003700370037,
+              "municipalities": 1673,
+              "recipients": 247,
+              "states": 31
+            },
+            {
+              "config_id": "narcomenudeo_state_year",
+              "estimate": 6.99916995796534,
+              "wild_ci_low": -2.40958816542166,
+              "wild_ci_high": 17.2479715448745,
+              "wild_p": 0.139313931393139,
+              "holm_two_outcomes": 0.139313931393139,
+              "holm_all_summaries": 0.412541254125413,
+              "municipalities": 1970,
+              "recipients": 258,
+              "states": 31
+            },
+            {
+              "config_id": "narcomenudeo_year",
+              "estimate": 11.2277070374355,
+              "wild_ci_low": 0.719969139242051,
+              "wild_ci_high": 23.7520262842052,
+              "wild_p": 0.0365036503650365,
+              "holm_two_outcomes": 0.0365036503650365,
+              "holm_all_summaries": 0.253525352535254,
+              "municipalities": 1970,
+              "recipients": 258,
+              "states": 31
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "identificacion",
+      "title": "Diagnósticos de tendencias previas y ceros",
+      "queries": [
+        {
+          "id": "pretests",
+          "source": {
+            "label": "Extensión reproducible FORTASEG: IHS y efectos fijos",
+            "files": [
+              {
+                "label": "Datos/processed/models/wooldridge_ihs_fe_pretrend_tests.csv"
+              },
+              {
+                "label": "Codigo/utils/wooldridge_wild_pretrend.R"
+              }
+            ],
+            "metricDefinitions": [
+              {
+                "label": "Hipótesis previas",
+                "definition": "Promedio de anticipos: tres restricciones; todos los anticipos de exposición: 24 restricciones en pendientes heterogéneas."
+              }
+            ],
+            "filters": [
+              "Panel balanceado 2017–2024; mismos municipios y covariables 2015 del piloto.",
+              "Receptores FORTASEG 2020 frente a municipios sin asignación 2016–2020.",
+              "Exposición: asignación 2020 / ingreso medio no FORTASEG 2017–2019."
+            ],
+            "caveats": [
+              "Son hipótesis distintas; no se elige el test favorable.",
+              "No rechazar no prueba identificación causal."
+            ]
+          },
+          "reportingPeriod": "2017–2019, referencia 2020",
+          "columns": [
+            "config_id",
+            "test",
+            "wild_p",
+            "restrictions"
+          ],
+          "rows": [
+            {
+              "config_id": "security_log1p_state_year",
+              "test": "mean_recipient_leads",
+              "wild_p": 0.0305,
+              "restrictions": 3
+            },
+            {
+              "config_id": "security_log1p_state_year",
+              "test": "all_exposure_leads",
+              "wild_p": 0.1255,
+              "restrictions": 24
+            },
+            {
+              "config_id": "security_ihs_state_year",
+              "test": "mean_recipient_leads",
+              "wild_p": 0.0233,
+              "restrictions": 3
+            },
+            {
+              "config_id": "security_ihs_state_year",
+              "test": "all_exposure_leads",
+              "wild_p": 0.1483,
+              "restrictions": 24
+            },
+            {
+              "config_id": "security_log1p_year",
+              "test": "mean_recipient_leads",
+              "wild_p": 0.2239,
+              "restrictions": 3
+            },
+            {
+              "config_id": "security_log1p_year",
+              "test": "all_exposure_leads",
+              "wild_p": 0.0043,
+              "restrictions": 24
+            },
+            {
+              "config_id": "security_ihs_year",
+              "test": "mean_recipient_leads",
+              "wild_p": 0.2215,
+              "restrictions": 3
+            },
+            {
+              "config_id": "security_ihs_year",
+              "test": "all_exposure_leads",
+              "wild_p": 0.0038,
+              "restrictions": 24
+            },
+            {
+              "config_id": "narcomenudeo_state_year",
+              "test": "mean_recipient_leads",
+              "wild_p": 0.1959,
+              "restrictions": 3
+            },
+            {
+              "config_id": "narcomenudeo_state_year",
+              "test": "all_exposure_leads",
+              "wild_p": 0.9422,
+              "restrictions": 24
+            },
+            {
+              "config_id": "narcomenudeo_year",
+              "test": "mean_recipient_leads",
+              "wild_p": 0.7204,
+              "restrictions": 3
+            },
+            {
+              "config_id": "narcomenudeo_year",
+              "test": "all_exposure_leads",
+              "wild_p": 0.6642,
+              "restrictions": 24
+            }
+          ]
+        },
+        {
+          "id": "ceros",
+          "source": {
+            "label": "Extensión reproducible FORTASEG: IHS y efectos fijos",
+            "files": [
+              {
+                "label": "Datos/processed/models/wooldridge_ihs_fe_fiscal_transform_audit.csv"
+              },
+              {
+                "label": "Datos/model_inputs/fiscal_adjustment_panel.parquet"
+              }
+            ],
+            "metricDefinitions": [
+              {
+                "label": "Ceros",
+                "definition": "7152 de 13384 observaciones fiscales retenidas; asinh se aplica al nivel anual antes de promediar."
+              }
+            ],
+            "filters": [
+              "Panel balanceado 2017–2024; mismos municipios y covariables 2015 del piloto.",
+              "Receptores FORTASEG 2020 frente a municipios sin asignación 2016–2020.",
+              "Exposición: asignación 2020 / ingreso medio no FORTASEG 2017–2019."
+            ],
+            "caveats": [
+              "Un cero contable observado no acredita ausencia efectiva de gasto.",
+              "La fuerte masa de ceros hace relevante la sensibilidad a las unidades."
+            ]
+          },
+          "reportingPeriod": "2017–2024",
+          "columns": [
+            "treated",
+            "year",
+            "observations",
+            "zeros",
+            "zero_share"
+          ],
+          "rows": [
+            {
+              "treated": "1",
+              "year": 2017,
+              "observations": 247,
+              "zeros": 50,
+              "zero_share": 0.202429149797571
+            },
+            {
+              "treated": "1",
+              "year": 2018,
+              "observations": 247,
+              "zeros": 54,
+              "zero_share": 0.218623481781377
+            },
+            {
+              "treated": "1",
+              "year": 2019,
+              "observations": 247,
+              "zeros": 51,
+              "zero_share": 0.206477732793522
+            },
+            {
+              "treated": "1",
+              "year": 2020,
+              "observations": 247,
+              "zeros": 50,
+              "zero_share": 0.202429149797571
+            },
+            {
+              "treated": "1",
+              "year": 2021,
+              "observations": 247,
+              "zeros": 89,
+              "zero_share": 0.360323886639676
+            },
+            {
+              "treated": "1",
+              "year": 2022,
+              "observations": 247,
+              "zeros": 68,
+              "zero_share": 0.275303643724696
+            },
+            {
+              "treated": "1",
+              "year": 2023,
+              "observations": 247,
+              "zeros": 76,
+              "zero_share": 0.307692307692308
+            },
+            {
+              "treated": "1",
+              "year": 2024,
+              "observations": 247,
+              "zeros": 75,
+              "zero_share": 0.303643724696356
+            },
+            {
+              "treated": "0",
+              "year": 2017,
+              "observations": 1426,
+              "zeros": 788,
+              "zero_share": 0.552594670406732
+            },
+            {
+              "treated": "0",
+              "year": 2018,
+              "observations": 1426,
+              "zeros": 752,
+              "zero_share": 0.527349228611501
+            },
+            {
+              "treated": "0",
+              "year": 2019,
+              "observations": 1426,
+              "zeros": 781,
+              "zero_share": 0.547685834502104
+            },
+            {
+              "treated": "0",
+              "year": 2020,
+              "observations": 1426,
+              "zeros": 758,
+              "zero_share": 0.531556802244039
+            },
+            {
+              "treated": "0",
+              "year": 2021,
+              "observations": 1426,
+              "zeros": 829,
+              "zero_share": 0.581346423562412
+            },
+            {
+              "treated": "0",
+              "year": 2022,
+              "observations": 1426,
+              "zeros": 784,
+              "zero_share": 0.549789621318373
+            },
+            {
+              "treated": "0",
+              "year": 2023,
+              "observations": 1426,
+              "zeros": 975,
+              "zero_share": 0.683730715287518
+            },
+            {
+              "treated": "0",
+              "year": 2024,
+              "observations": 1426,
+              "zeros": 972,
+              "zero_share": 0.681626928471248
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verificacion",
+      "title": "Reproducción y preservación de resultados anteriores",
+      "queries": [
+        {
+          "id": "validacion-independiente",
+          "source": {
+            "label": "Auditoría independiente 12 y SHA256 de archivos anteriores",
+            "files": [
+              {
+                "label": "Codigo/tests/12_validate_wooldridge_ihs_fe.R"
+              },
+              {
+                "label": "Datos/processed/diagnostics/wooldridge_ihs_fe_validation12_all.csv"
+              },
+              {
+                "label": "Datos/metadata/wooldridge_ihs_fe_protected_files_2026_10_08.json"
+              }
+            ],
+            "metricDefinitions": [
+              {
+                "label": "Comprobaciones",
+                "definition": "Reconstrucción desde fuente; 24 ajustes, 192 contrastes, 36 tests previos y 6 no aplicables, 12 diagnósticos de unidades, proyecciones independientes y réplicas bootstrap seleccionadas."
+              }
+            ],
+            "caveats": [
+              "Comprobaciones numéricas correctas no acreditan los supuestos de identificación causal."
+            ]
+          },
+          "columns": [
+            "checks",
+            "passed",
+            "failed",
+            "previous_files_unchanged"
+          ],
+          "rows": [
+            {
+              "checks": 1160,
+              "passed": 1160,
+              "failed": 0,
+              "previous_files_unchanged": 329
+            }
+          ],
+          "reportingPeriod": "Validación 2026-10-08"
+        }
+      ]
+    }
+  ]
+}

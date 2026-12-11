@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-26",
+  "prior_files_preserved": 515,
+  "raw_files_preserved": 41,
+  "checks": {
+    "coauthor_ucdp_2026_10_26": {
+      "checks": 26,
+      "passed": 26
+    },
+    "coauthor_political_2026_10_26": {
+      "checks": 23,
+      "passed": 23
+    },
+    "coauthor_figures_2026_10_26": {
+      "checks": 12,
+      "passed": 12
+    }
+  },
+  "abstract_characters": 1192,
+  "new_artifacts": {
+    "output/coauthor_2026_10_26/ucdp_geographic_coverage_audit.png": "eb48d560042fe0875fd1b541dea3e2c5e81e1ac4ea902ea058d835bd7c7f9f53",
+    "output/coauthor_2026_10_26/exploration_preview.html": "0b682c272611e976e769f80c0a61af42a0704636280344fbcedd038aca9f1829",
+    "output/coauthor_2026_10_26/fortaseg_assignments_2016_2020.parquet": "fc2eea03a7a220e22a8a74ef326af2eea3c80305fd9b569621ad7562f184b3c6",
+    "output/coauthor_2026_10_26/fortaseg_execution_2020.csv": "29180331379d1da300f20998dbdcb452cc94cad64795a205f0246f49f27b5dc8",
+    "output/coauthor_2026_10_26/political_violence_scope_audit.png": "13390e92a17cca1a18e9bf7d6305901e8bbfcfe47dc3df2ceb31bd6ff28294fd",
+    "output/coauthor_2026_10_26/review_evidence.json": "daf69e2056409595218c5acf9a87953d92b01def605669b3f08db5d93d03cc7a",
+    "output/coauthor_2026_10_26/exploration_validation.json": "fc4f1cc9cf2a4d5fb554867d5b852204289ba318027894401fd413479ca775e3",
+    "output/coauthor_2026_10_26/fortaseg_municipality_history.csv": "7440cf44818dd5a1f15ee9b525c2836b21e571f7450c7d3b0f67f3d9980b4ae5",
+    "output/coauthor_2026_10_26/fortaseg_public_assignments.zip": "069556cf262b200af3f462c0ae5e8153146afdab6b9d344869f9bff24d36039a",
+    "output/coauthor_2026_10_26/fortaseg_execution_2020.parquet": "1292f42600d287fa0735f5ee5d8294cc044cd0422f013fec685595d9c824ee76",
+    "output/coauthor_2026_10_26/exploration_execution.log": "26836863258e40c38261681ad13923e62e511b00c584f113fa256c2b9c267a62",
+    "output/coauthor_2026_10_26/mpsa_abstract_proposed.txt": "bfb8d390f40e18761ebc8314eef538faf392da9547dd0ccf9ef0f5114300525b",
+    "output/coauthor_2026_10_26/README.md": "99e5821eb0073b291afb89d99795d43a5d3e646b7d98b9689e9c7ca69a5ed644",
+    "output/coauthor_2026_10_26/exploration.ipynb": "097b6729e48c290e9f73e1a81d7ca8b1c8454928a610de6db5d3436ac8a8f459",
+    "output/coauthor_2026_10_26/public_sources.csv": "cc533b915f41d48da1926bb8e089a8cb6d32c6f77d626ed22fd4b57219c1c420",
+    "output/coauthor_2026_10_26/fortaseg_assignments_2016_2020.csv": "54f59c7dbb37d941ce305aa0e6f1db377dfd6ed9ed08ca5ddd50230d734ff04e",
+    "output/coauthor_2026_10_26/fortaseg_municipality_history.parquet": "c135a2b064f3f33b498a9e2e410329338d414bf2e79a318d3eb2693d25b504f3",
+    "output/coauthor_2026_10_26/public_sources.parquet": "b71775618d47f0fc614ddaaaa5312c637da777ff620b1dcdbced742369960562",
+    "Datos/metadata/coauthor_data_review_2026_10_26.md": "7419d0fef2a4542a2047b84db474fddb01ed7b78dd7dfefe3902853003537049",
+    "Codigo/04_analysis/74_coauthor_ucdp_data_audit.R": "b3511184bdefcf517f1df454a35c703ada59103bbbf146748d61e1de8905011b",
+    "Codigo/04_analysis/75_coauthor_political_data_audit.py": "3a0c0de28f68efd056798c154005c5cbad3d27ff430d159a86ea1d11c363d2e3",
+    "Codigo/05_figures_tables/77_coauthor_exploration_notebook.py": "7bbbffacfa740105d5767bcac08e03a5a7eff781bf14ca05f91e309b669d758e",
+    "Codigo/05_figures_tables/78_coauthor_review_memo.py": "ad0b62992f049d34380b23f95cd53f9eec6d10d2247cf903ca30e1c08331b530",
+    "Codigo/05_figures_tables/76_coauthor_data_audit_figures.R": "e9f9cac7e7b423c97e017a7cef9dfe5849cbbc49e6cb752095718665449f689e",
+    "output/coauthor_2026_10_26/exploration_visual_qa.txt": "bbe4aa8a3e02d1db90c10f348c37ebfd32d3cdfc5713999a19dbb78984146650"
+  },
+  "notebook": {
+    "nbformat_valid": true,
+    "execution_order_valid": true,
+    "code_cells": 14,
+    "error_outputs": 0,
+    "embedded_png_outputs": 2,
+    "global_kernel_installed": false,
+    "builder": "Codigo/05_figures_tables/77_coauthor_exploration_notebook.py",
+    "checks": 26,
+    "passed": 26
+  }
+}

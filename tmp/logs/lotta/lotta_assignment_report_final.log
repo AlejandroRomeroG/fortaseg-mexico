@@ -1,0 +1,11 @@
+Loading required package: data.table
+Wrote models/lotta_assignment_final_status (10 rows, 22 cols)
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+Wrote diagnostics/lotta_assignment_final_manifest (173 rows, 3 cols)

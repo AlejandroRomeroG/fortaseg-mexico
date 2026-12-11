@@ -1,0 +1,8 @@
+path,role,sha256
+Datos/raw/conapo_marginalization/imm_dp2_2010.csv,CONAPO municipal 2010 POB_TOT: residentes; ANALF: porcentaje de población de 15 años o más analfabeta,c6e76bf8183a76ff714e4ca4f10d260cb3ceedd941fcdb91c5ffb57976201ff5
+Datos/processed/conapo/marginalization_municipality_year.csv,Población 2010 y analfabetismo 2010 armonizados y cotejados contra la base original,62d52272318c52198088b7f46819659c25ac4c1fcc1da3fb3e1f276bc7efd5bb
+output/high_coverage_sdid_2026_11_27/sample.csv,Ámbito municipal y denominador fiscal fijo de la regla,09e64c091b46a30ec35584ad759c95ca30167eb7fd444638f904e8733a6fca3f
+Datos/raw/efipem/conjunto_de_datos_efipem_municipal_csv.zip,Egresos municipales EFIPEM 2013 para el placebo y 2014 para conciliación,d485fd848ddaaa406ab0b0133c6bd9aabd8ebce2efdf9df81e469a90d0b5a4f9
+Datos/processed/efipem/efipem_security_manual_dictionary.csv,Nueve partidas del indicador amplio de seguridad,b1b8d742b8ce4e93edff264eb26dbd6a2004535ba75905b038129300b00ca7da
+Datos/processed/deflators/inpc_annual_deflator_2020.csv,Deflactor del INPC anual para expresar el gasto en pesos de 2020,f81c77ca0d3a87f4eb9fd7c088d36ded7ce5ff7dc996f2c156949b1fefe53461
+output/lp_did_2026_11_30/entry_pre2014.csv,Desenlace 2014 de la especificación LP-DiD sin covariables,cb758a006f78038a0ee8afeac7a94db99d3cc3c572a477742a02036f68d5d28d

@@ -1,0 +1,4 @@
+Fresh R process with library(runjags), no changed options.
+runjags version: 2.2.2.5
+modules: ""
+factories: ""

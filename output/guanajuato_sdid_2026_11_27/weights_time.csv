@@ -1,0 +1,13 @@
+stage,scenario,excluded_cvegeo,year,weight
+"withdrawal","full",NA,2015,0.192119766837179
+"withdrawal","full",NA,2016,0.305313067640298
+"withdrawal","full",NA,2017,0.222736892593214
+"withdrawal","full",NA,2018,0.139892538119353
+"withdrawal","full",NA,2019,0
+"withdrawal","full",NA,2020,0.139937734809956
+"withdrawal","omit_top","11016",2015,0.333399519420004
+"withdrawal","omit_top","11016",2016,0.555604125718278
+"withdrawal","omit_top","11016",2017,0
+"withdrawal","omit_top","11016",2018,0.110996354861718
+"withdrawal","omit_top","11016",2019,0
+"withdrawal","omit_top","11016",2020,0

@@ -1,0 +1,125 @@
+{
+  "tables": 13,
+  "all_keys_unique": true,
+  "checks": {
+    "budget_chapter_key_match": true,
+    "budget_chapter_complete_comparisons": 2786,
+    "budget_chapter_discrepancies_gt_1_peso": [
+      {
+        "cvegeo": "14109",
+        "yearcode": "1",
+        "gap": "-1215366223"
+      }
+    ],
+    "budget_top10_nominal": [
+      {
+        "cvegeo": "18017",
+        "cve_ent": "18",
+        "cve_mun": "017",
+        "aniorefe_d": "2",
+        "presup1": "22726540825",
+        "presup2": "22726540825",
+        "presup3": "18266626194"
+      },
+      {
+        "cvegeo": "18017",
+        "cve_ent": "18",
+        "cve_mun": "017",
+        "aniorefe_d": "1",
+        "presup1": "20795281171",
+        "presup2": "20795281171",
+        "presup3": "16528826330"
+      },
+      {
+        "cvegeo": "25009",
+        "cve_ent": "25",
+        "cve_mun": "009",
+        "aniorefe_d": "2",
+        "presup1": "5461404000",
+        "presup2": "5464131500",
+        "presup3": "5434079820"
+      },
+      {
+        "cvegeo": "25009",
+        "cve_ent": "25",
+        "cve_mun": "009",
+        "aniorefe_d": "1",
+        "presup1": "5329831200",
+        "presup2": "5338239003",
+        "presup3": "5245113788"
+      },
+      {
+        "cvegeo": "26026",
+        "cve_ent": "26",
+        "cve_mun": "026",
+        "aniorefe_d": "2",
+        "presup1": "3092292150",
+        "presup2": "3092292150",
+        "presup3": "3020728858"
+      },
+      {
+        "cvegeo": "26026",
+        "cve_ent": "26",
+        "cve_mun": "026",
+        "aniorefe_d": "1",
+        "presup1": "2636211443",
+        "presup2": "2636211443",
+        "presup3": "2636171443"
+      },
+      {
+        "cvegeo": "11020",
+        "cve_ent": "11",
+        "cve_mun": "020",
+        "aniorefe_d": "2",
+        "presup1": "2609785284",
+        "presup2": "2609785284",
+        "presup3": "2445684783"
+      },
+      {
+        "cvegeo": "02004",
+        "cve_ent": "02",
+        "cve_mun": "004",
+        "aniorefe_d": "2",
+        "presup1": "1979925169",
+        "presup2": "2425090491",
+        "presup3": "2312247088"
+      },
+      {
+        "cvegeo": "11020",
+        "cve_ent": "11",
+        "cve_mun": "020",
+        "aniorefe_d": "1",
+        "presup1": "2362927784",
+        "presup2": "2362927784",
+        "presup3": "2184946627"
+      },
+      {
+        "cvegeo": "14039",
+        "cve_ent": "14",
+        "cve_mun": "039",
+        "aniorefe_d": "2",
+        "presup1": "2362216124",
+        "presup2": "2362216124",
+        "presup3": "2158632203"
+      }
+    ],
+    "applicability_counts": {
+      "1": 1573,
+      "2": 324,
+      "6": 23,
+      "3": 91,
+      "9": 45,
+      "0": 16,
+      "7": 2,
+      "98": 1,
+      "4": 3,
+      "5": 400
+    },
+    "municipal_keys_new_since_2023": [
+      "24059",
+      "25019",
+      "25020"
+    ],
+    "municipal_keys_absent_since_2023": []
+  }
+}

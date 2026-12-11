@@ -1,0 +1,81 @@
+{
+  "ucdp": {
+    "complete_events": 25714,
+    "municipal_events": 24400,
+    "supplied_annual_rows": 3001,
+    "complete_best_deaths": 149132,
+    "municipal_best_deaths": 56110,
+    "omitted_events": 1314,
+    "omitted_best_deaths": 93022,
+    "omitted_best_death_share": 0.6238,
+    "municipal_zero_best_death_events": 1485,
+    "annual_zero_death_rows": 156,
+    "nonordered_death_estimate_events": 106,
+    "annual_zero_event_rows": 0,
+    "years": [
+      1989,
+      2025
+    ],
+    "catalogue_municipalities": 2478,
+    "ever_assigned": 370,
+    "ever_assigned_outside_cdmx": 354,
+    "assigned_2020": 286,
+    "assigned_2020_outside_cdmx": 270,
+    "past_only": 84,
+    "checks": 26,
+    "passed": 26,
+    "code_sha256": "b3511184bdefcf517f1df454a35c703ada59103bbbf146748d61e1de8905011b",
+    "generated_utc": "2026-10-26 21:01:02 UTC"
+  },
+  "political": {
+    "source_rows": 3379,
+    "index_only_rows_removed": 374,
+    "victim_event_records": 3005,
+    "unique_events": 2537,
+    "unique_victims": 2803,
+    "missing_municipality_records": 1,
+    "conflicting_location_event_ids": 1,
+    "first_date": "2017-12-29",
+    "last_date": "2026-07-29",
+    "narrow_mayor_events": 59,
+    "narrow_mayor_history": {
+      "assigned_2020": 6,
+      "never_assigned_2016_2020": 49,
+      "past_only_2016_2019": 4
+    },
+    "narrow_mayor_assassinations": 41,
+    "narrow_mayor_attempts": 18,
+    "checks": 23,
+    "passed": 23,
+    "input_sha256": {
+      "Datos/raw/coauthor_2026_10_26/data/Datos votar entre balas/political_violence.csv": "893d73659bb5313f5923e6a700b7eb7d62163fc9a7fe33ccfc1e370ae37a46fa",
+      "Datos/raw/coauthor_2026_10_26/data/violencia_alcaldes.xlsx": "a7b3ed1bc7157f455f8316b93802124acdb75bad402974ba093ede985b72b2b2",
+      "Datos/raw/coauthor_2026_10_26/data/violencia_alcaldes_por_anio.xlsx": "b0de8ba302a2c87052ccb87e3f48ab394993145c5dbdbad077b39ca28fa4865f",
+      "Datos/raw/coauthor_2026_10_26/data/Violencia_Alcaldes_VEB.R": "352151c5814709fe0ddb3bfe8174659eb1a51a49cfa9cb39da90add9672b857b",
+      "output/coauthor_2026_10_26/fortaseg_municipality_history.csv": "7440cf44818dd5a1f15ee9b525c2836b21e571f7450c7d3b0f67f3d9980b4ae5"
+    },
+    "script_sha256": "3a0c0de28f68efd056798c154005c5cbad3d27ff430d159a86ea1d11c363d2e3"
+  },
+  "geographic_retention_periods": [
+    {
+      "period": "2011-2015",
+      "total_best_deaths": 23245,
+      "municipal_best_deaths": 7966,
+      "retained_percent": 34.26973542697354
+    },
+    {
+      "period": "2016-2020",
+      "total_best_deaths": 49197,
+      "municipal_best_deaths": 13279,
+      "retained_percent": 26.991483220521577
+    },
+    {
+      "period": "2021-2025",
+      "total_best_deaths": 57516,
+      "municipal_best_deaths": 21374,
+      "retained_percent": 37.16183322901453
+    }
+  ],
+  "graph_labels_matching": 7,
+  "graph_labels_total": 9
+}

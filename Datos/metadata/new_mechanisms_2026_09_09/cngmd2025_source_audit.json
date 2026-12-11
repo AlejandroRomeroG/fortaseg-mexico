@@ -1,0 +1,3287 @@
+{
+  "as_of": "2026-09-09",
+  "scope": "source integrity and comparability; no causal estimation",
+  "archives": [
+    {
+      "file": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_rec_presu_sp_cngmd2025_csv.zip",
+      "sha256": "800e44b848f94818354ead373a24d92893276eac2b1680d991ca9cf8da0ecafc",
+      "members": 23,
+      "crc_ok": true
+    },
+    {
+      "file": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_aplicabilidad_m3s1_cngmd2025_csv.zip",
+      "sha256": "8c79f0b41400a1306a64e5e7dcfe123994f81314c7e01c43e3ef0519326fdd22",
+      "members": 20,
+      "crc_ok": true
+    },
+    {
+      "file": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_rec_huma_sp_cngmd2025_csv.zip",
+      "sha256": "331f50607e44ca96ff0223c2d316b3d090a547e9bddb4374f1bef50710212176",
+      "members": 57,
+      "crc_ok": true
+    },
+    {
+      "file": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_fortalec_polic_cngmd2025_csv.zip",
+      "sha256": "29e4b8ed57729f3ce1f00f1a8babee244d0fe16ed47a2e4d54629a61fe93d540",
+      "members": 33,
+      "crc_ok": true
+    },
+    {
+      "file": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_estruc_orga_infra_sp_cngmd2025_csv.zip",
+      "sha256": "4a8af2912f06cf2bf427b0bcb8612e75cbb5c047ccf59d79b7d4fbb3ee4f8abd",
+      "members": 65,
+      "crc_ok": true
+    }
+  ],
+  "schemas": [
+    {
+      "table": "m3s1p124",
+      "archive": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_rec_presu_sp_cngmd2025_csv.zip",
+      "member": "conjunto_de_datos/m3s1p124_cngmd2025.csv",
+      "rows": 4956,
+      "municipalities": 2478,
+      "key": [
+        "cvegeo",
+        "aniorefe_d"
+      ],
+      "columns": [
+        "cvegeo",
+        "cve_ent",
+        "cve_mun",
+        "aniorefe_d",
+        "presup1",
+        "presup2",
+        "presup3"
+      ],
+      "duplicate_keys": 0,
+      "category_values": {
+        "aniorefe_d": {
+          "1": 2478,
+          "2": 2478
+        }
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "archive": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_rec_presu_sp_cngmd2025_csv.zip",
+      "member": "conjunto_de_datos/m3s1p125_cngmd2025.csv",
+      "rows": 4956,
+      "municipalities": 2478,
+      "key": [
+        "cvegeo",
+        "aniorefe_d"
+      ],
+      "columns": [
+        "cvegeo",
+        "cve_ent",
+        "cve_mun",
+        "aniorefe_d",
+        "capobg1",
+        "capobg2",
+        "capobg3",
+        "capobg4",
+        "capobg5",
+        "capobg6",
+        "capobg7",
+        "capobg8",
+        "capobg9",
+        "capobgne"
+      ],
+      "duplicate_keys": 0,
+      "category_values": {
+        "aniorefe_d": {
+          "1": 2478,
+          "2": 2478
+        }
+      }
+    },
+    {
+      "table": "m3s1p126",
+      "archive": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_rec_presu_sp_cngmd2025_csv.zip",
+      "member": "conjunto_de_datos/m3s1p126_cngmd2025.csv",
+      "rows": 4956,
+      "municipalities": 2478,
+      "key": [
+        "cvegeo",
+        "aniorefe_d"
+      ],
+      "columns": [
+        "cvegeo",
+        "cve_ent",
+        "cve_mun",
+        "aniorefe_d",
+        "rnsnni1",
+        "nombre1",
+        "totalca1"
+      ],
+      "duplicate_keys": 0,
+      "category_values": {
+        "aniorefe_d": {
+          "1": 2478,
+          "2": 2478
+        }
+      }
+    },
+    {
+      "table": "m3s1p128",
+      "archive": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_rec_presu_sp_cngmd2025_csv.zip",
+      "member": "conjunto_de_datos/m3s1p128_cngmd2025.csv",
+      "rows": 4956,
+      "municipalities": 2478,
+      "key": [
+        "cvegeo",
+        "aniorefe_d"
+      ],
+      "columns": [
+        "cvegeo",
+        "cve_ent",
+        "cve_mun",
+        "aniorefe_d",
+        "rnsnni1",
+        "fonaaftt",
+        "fonaaf1",
+        "fonaaf2",
+        "fonaaf3",
+        "fonaaf4"
+      ],
+      "duplicate_keys": 0,
+      "category_values": {
+        "aniorefe_d": {
+          "1": 2478,
+          "2": 2478
+        }
+      }
+    },
+    {
+      "table": "m3s1p129",
+      "archive": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_rec_presu_sp_cngmd2025_csv.zip",
+      "member": "conjunto_de_datos/m3s1p129_cngmd2025.csv",
+      "rows": 4956,
+      "municipalities": 2478,
+      "key": [
+        "cvegeo",
+        "aniorefe_d"
+      ],
+      "columns": [
+        "cvegeo",
+        "cve_ent",
+        "cve_mun",
+        "aniorefe_d",
+        "rnsnni1",
+        "totalca1"
+      ],
+      "duplicate_keys": 0,
+      "category_values": {
+        "aniorefe_d": {
+          "1": 2478,
+          "2": 2478
+        }
+      }
+    },
+    {
+      "table": "m3s1pap1",
+      "archive": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_aplicabilidad_m3s1_cngmd2025_csv.zip",
+      "member": "conjunto_de_datos/m3s1pap1_cngmd2025.csv",
+      "rows": 2478,
+      "municipalities": 2478,
+      "key": [
+        "cvegeo"
+      ],
+      "columns": [
+        "cvegeo",
+        "cve_ent",
+        "cve_mun",
+        "sitopemu_b"
+      ],
+      "duplicate_keys": 0,
+      "category_values": {}
+    },
+    {
+      "table": "m3s1p22",
+      "archive": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_rec_huma_sp_cngmd2025_csv.zip",
+      "member": "conjunto_de_datos/m3s1p22_cngmd2025.csv",
+      "rows": 39648,
+      "municipalities": 2478,
+      "key": [
+        "cvegeo",
+        "gradorga_b"
+      ],
+      "columns": [
+        "cvegeo",
+        "cve_ent",
+        "cve_mun",
+        "gradorga_b",
+        "sexostt",
+        "sexos1",
+        "sexos2"
+      ],
+      "duplicate_keys": 0,
+      "category_values": {
+        "gradorga_b": {
+          "11": 2478,
+          "12": 2478,
+          "13": 2478,
+          "21": 2478,
+          "22": 2478,
+          "23": 2478,
+          "31": 2478,
+          "32": 2478,
+          "33": 2478,
+          "41": 2478,
+          "42": 2478,
+          "43": 2478,
+          "44": 2478,
+          "50": 2478,
+          "60": 2478,
+          "70": 2478
+        }
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "archive": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_rec_huma_sp_cngmd2025_csv.zip",
+      "member": "conjunto_de_datos/m3s1p31_cngmd2025.csv",
+      "rows": 22302,
+      "municipalities": 2478,
+      "key": [
+        "cvegeo",
+        "orgapoli_i"
+      ],
+      "columns": [
+        "cvegeo",
+        "cve_ent",
+        "cve_mun",
+        "orgapoli_i",
+        "graojtt",
+        "graoj1",
+        "graoj2",
+        "graojs1",
+        "graoj3",
+        "graoj4",
+        "graojs2",
+        "graoj6",
+        "graoj7",
+        "graojs3",
+        "graoj9",
+        "graoj10",
+        "graojs4",
+        "graoj12",
+        "graoj13",
+        "graojs5",
+        "graoj15",
+        "graoj16",
+        "graojs6",
+        "graoj18",
+        "graoj19",
+        "graojs7",
+        "graoj21",
+        "graoj22",
+        "graojs8",
+        "graoj24",
+        "graoj25",
+        "graojs9",
+        "graoj27",
+        "graoj28",
+        "graojs10",
+        "graoj30",
+        "graoj31",
+        "graojs11",
+        "graoj33",
+        "graoj34",
+        "graojs12",
+        "graoj36",
+        "graoj37",
+        "graojs13",
+        "graoj39",
+        "graoj40",
+        "graojs14",
+        "graoj42",
+        "graoj43",
+        "graojs15",
+        "graoj45",
+        "graoj46",
+        "graojs16",
+        "graoj48",
+        "graoj49"
+      ],
+      "duplicate_keys": 0,
+      "category_values": {
+        "orgapoli_i": {
+          "11": 2478,
+          "12": 2478,
+          "13": 2478,
+          "14": 2478,
+          "21": 2478,
+          "22": 2478,
+          "30": 2478,
+          "40": 2478,
+          "99": 2478
+        }
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "archive": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_fortalec_polic_cngmd2025_csv.zip",
+      "member": "conjunto_de_datos/m3s1p36_cngmd2025.csv",
+      "rows": 7434,
+      "municipalities": 2478,
+      "key": [
+        "cvegeo",
+        "evaluati_a"
+      ],
+      "columns": [
+        "cvegeo",
+        "cve_ent",
+        "cve_mun",
+        "evaluati_a",
+        "esevsett",
+        "esevse1",
+        "esevse2",
+        "esevses1",
+        "esevse3",
+        "esevse4",
+        "esevses2",
+        "esevse6",
+        "esevse7",
+        "esevses3",
+        "esevse9",
+        "esevse10",
+        "esevses4",
+        "esevse12",
+        "esevse13",
+        "esevses5",
+        "esevse15",
+        "esevse16",
+        "esevses6",
+        "esevse18",
+        "esevse19",
+        "esevse20",
+        "esevses7",
+        "esevse21",
+        "esevse22",
+        "esevsens",
+        "esevsenh",
+        "esevsenm"
+      ],
+      "duplicate_keys": 0,
+      "category_values": {
+        "evaluati_a": {
+          "1": 2478,
+          "2": 2478,
+          "3": 2478
+        }
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "archive": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_fortalec_polic_cngmd2025_csv.zip",
+      "member": "conjunto_de_datos/m3s1p37a_cngmd2025.csv",
+      "rows": 12390,
+      "municipalities": 2478,
+      "key": [
+        "cvegeo",
+        "orgapoli_l"
+      ],
+      "columns": [
+        "cvegeo",
+        "cve_ent",
+        "cve_mun",
+        "orgapoli_l",
+        "esevsett",
+        "esevse1",
+        "esevse2",
+        "esevses1",
+        "esevse3",
+        "esevse4",
+        "esevses2",
+        "esevse6",
+        "esevse7",
+        "esevses3",
+        "esevse9",
+        "esevse10",
+        "esevses4",
+        "esevse12",
+        "esevse13",
+        "esevses5",
+        "esevse15",
+        "esevse16",
+        "esevses6",
+        "esevse18",
+        "esevse19",
+        "esevse20",
+        "esevses7",
+        "esevse21",
+        "esevse22",
+        "esevsens",
+        "esevsenh",
+        "esevsenm"
+      ],
+      "duplicate_keys": 0,
+      "category_values": {
+        "orgapoli_l": {
+          "1": 2478,
+          "2": 2478,
+          "3": 2478,
+          "4": 2478,
+          "9": 2478
+        }
+      }
+    },
+    {
+      "table": "m3s1p40",
+      "archive": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_fortalec_polic_cngmd2025_csv.zip",
+      "member": "conjunto_de_datos/m3s1p40_cngmd2025.csv",
+      "rows": 2478,
+      "municipalities": 2478,
+      "key": [
+        "cvegeo"
+      ],
+      "columns": [
+        "cvegeo",
+        "cve_ent",
+        "cve_mun",
+        "sexostt",
+        "sexos1",
+        "sexos2",
+        "sexosne"
+      ],
+      "duplicate_keys": 0,
+      "category_values": {}
+    },
+    {
+      "table": "m3s1p42",
+      "archive": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_fortalec_polic_cngmd2025_csv.zip",
+      "member": "conjunto_de_datos/m3s1p42_cngmd2025.csv",
+      "rows": 2478,
+      "municipalities": 2478,
+      "key": [
+        "cvegeo"
+      ],
+      "columns": [
+        "cvegeo",
+        "cve_ent",
+        "cve_mun",
+        "rnsnni1",
+        "acfoic1",
+        "acfoic2",
+        "acfoic3",
+        "acfoic4",
+        "acfoic6",
+        "acfoic7",
+        "acfoic8",
+        "acfoic9",
+        "sexostt",
+        "sexos1",
+        "sexos2",
+        "sexosne"
+      ],
+      "duplicate_keys": 0,
+      "category_values": {}
+    },
+    {
+      "table": "m3s1p18",
+      "archive": "Datos/raw/fortaseg/new_mechanisms_2026_09_09/conjunto_de_datos_estruc_orga_infra_sp_cngmd2025_csv.zip",
+      "member": "conjunto_de_datos/m3s1p18_cngmd2025.csv",
+      "rows": 2478,
+      "municipalities": 2478,
+      "key": [
+        "cvegeo"
+      ],
+      "columns": [
+        "cvegeo",
+        "cve_ent",
+        "cve_mun",
+        "vehicttt",
+        "vehict1",
+        "vehict2",
+        "vehict3",
+        "vehict4",
+        "vehict5",
+        "vehict6",
+        "vehict7",
+        "vehict8",
+        "vehict9",
+        "vehictne"
+      ],
+      "duplicate_keys": 0,
+      "category_values": {}
+    }
+  ],
+  "profiles": [
+    {
+      "table": "m3s1p124",
+      "column": "presup1",
+      "label": "Proyecto de presupuesto",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1363,
+        "no_elements_to_answer": 508,
+        "not_applicable": 585,
+        "observed_zero": 21,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p124",
+      "column": "presup1",
+      "label": "Proyecto de presupuesto",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1573,
+        "no_elements_to_answer": 307,
+        "not_applicable": 581,
+        "observed_zero": 16,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p124",
+      "column": "presup2",
+      "label": "Presupuesto aprobado",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1383,
+        "no_elements_to_answer": 492,
+        "not_applicable": 585,
+        "observed_zero": 17,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p124",
+      "column": "presup2",
+      "label": "Presupuesto aprobado",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1593,
+        "no_elements_to_answer": 291,
+        "not_applicable": 581,
+        "observed_zero": 12,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p124",
+      "column": "presup3",
+      "label": "Presupuesto ejercido",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1407,
+        "no_elements_to_answer": 472,
+        "not_applicable": 585,
+        "observed_zero": 13,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p124",
+      "column": "presup3",
+      "label": "Presupuesto ejercido",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1620,
+        "no_elements_to_answer": 269,
+        "not_applicable": 581,
+        "observed_zero": 7,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg1",
+      "label": "Servicios personales - Capítulo 1000",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1163,
+        "observed_zero": 131,
+        "no_elements_to_answer": 598,
+        "not_applicable": 585,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg1",
+      "label": "Servicios personales - Capítulo 1000",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1376,
+        "observed_zero": 134,
+        "no_elements_to_answer": 386,
+        "not_applicable": 581,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg2",
+      "label": "Materiales y suministros - Capítulo 2000",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1078,
+        "no_elements_to_answer": 603,
+        "observed_zero": 211,
+        "not_applicable": 585,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg2",
+      "label": "Materiales y suministros - Capítulo 2000",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1272,
+        "no_elements_to_answer": 393,
+        "observed_zero": 231,
+        "not_applicable": 581,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg3",
+      "label": "Servicios generales - Capítulo 3000",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1018,
+        "observed_zero": 273,
+        "no_elements_to_answer": 601,
+        "not_applicable": 585,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg3",
+      "label": "Servicios generales - Capítulo 3000",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1173,
+        "observed_zero": 332,
+        "no_elements_to_answer": 391,
+        "not_applicable": 581,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg4",
+      "label": "Transferencias, asignaciones, subsidios y otras ayudas - Capítulo 4000",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 981,
+        "observed_nonzero": 310,
+        "no_elements_to_answer": 601,
+        "not_applicable": 585,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg4",
+      "label": "Transferencias, asignaciones, subsidios y otras ayudas - Capítulo 4000",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 1150,
+        "observed_nonzero": 351,
+        "no_elements_to_answer": 395,
+        "not_applicable": 581,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg5",
+      "label": "Bienes muebles, inmuebles e intangibles - Capítulo 5000",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 637,
+        "observed_zero": 652,
+        "no_elements_to_answer": 603,
+        "not_applicable": 585,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg5",
+      "label": "Bienes muebles, inmuebles e intangibles - Capítulo 5000",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 721,
+        "observed_zero": 780,
+        "no_elements_to_answer": 395,
+        "not_applicable": 581,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg6",
+      "label": "Inversión pública - Capítulo 6000",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 1156,
+        "observed_nonzero": 138,
+        "no_elements_to_answer": 598,
+        "not_applicable": 585,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg6",
+      "label": "Inversión pública - Capítulo 6000",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 1322,
+        "observed_nonzero": 181,
+        "no_elements_to_answer": 393,
+        "not_applicable": 581,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg7",
+      "label": "Inversiones financieras y otras provisiones - Capítulo 7000",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 1277,
+        "no_elements_to_answer": 599,
+        "observed_nonzero": 16,
+        "not_applicable": 585,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg7",
+      "label": "Inversiones financieras y otras provisiones - Capítulo 7000",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 1484,
+        "no_elements_to_answer": 395,
+        "not_applicable": 581,
+        "observed_nonzero": 17,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg8",
+      "label": "Participaciones y aportaciones - Capítulo 8000",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 1251,
+        "no_elements_to_answer": 599,
+        "observed_nonzero": 42,
+        "not_applicable": 585,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg8",
+      "label": "Participaciones y aportaciones - Capítulo 8000",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 1458,
+        "no_elements_to_answer": 395,
+        "observed_nonzero": 43,
+        "not_applicable": 581,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg9",
+      "label": "Deuda pública - Capítulo 9000",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 1201,
+        "observed_nonzero": 92,
+        "no_elements_to_answer": 599,
+        "not_applicable": 585,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobg9",
+      "label": "Deuda pública - Capítulo 9000",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 1415,
+        "observed_nonzero": 85,
+        "no_elements_to_answer": 396,
+        "not_applicable": 581,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobgne",
+      "label": "No especificado",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "blank": 2350,
+        "observed_nonzero": 128
+      }
+    },
+    {
+      "table": "m3s1p125",
+      "column": "capobgne",
+      "label": "No especificado",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "blank": 2354,
+        "observed_nonzero": 124
+      }
+    },
+    {
+      "table": "m3s1p126",
+      "column": "rnsnni1",
+      "label": "Recepción de alguna aportación por parte del Gobierno de la entidad federativa",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1898,
+        "observed_zero": 580
+      }
+    },
+    {
+      "table": "m3s1p126",
+      "column": "rnsnni1",
+      "label": "Recepción de alguna aportación por parte del Gobierno de la entidad federativa",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1898,
+        "observed_zero": 580
+      }
+    },
+    {
+      "table": "m3s1p126",
+      "column": "nombre1",
+      "label": "Nombre del fondo o subsidio",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "other_non_numeric": 2478
+      }
+    },
+    {
+      "table": "m3s1p126",
+      "column": "nombre1",
+      "label": "Nombre del fondo o subsidio",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "other_non_numeric": 2478
+      }
+    },
+    {
+      "table": "m3s1p126",
+      "column": "totalca1",
+      "label": "Monto aportado",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "no_elements_to_answer": 253,
+        "not_applicable": 2114,
+        "observed_nonzero": 109,
+        "information_unavailable": 1,
+        "observed_zero": 1
+      }
+    },
+    {
+      "table": "m3s1p126",
+      "column": "totalca1",
+      "label": "Monto aportado",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "no_elements_to_answer": 180,
+        "not_applicable": 2168,
+        "observed_nonzero": 128,
+        "information_unavailable": 1,
+        "observed_zero": 1
+      }
+    },
+    {
+      "table": "m3s1p128",
+      "column": "rnsnni1",
+      "label": "Recepción de alguna aportación por parte del Gobierno Federal",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1898,
+        "observed_zero": 580
+      }
+    },
+    {
+      "table": "m3s1p128",
+      "column": "rnsnni1",
+      "label": "Recepción de alguna aportación por parte del Gobierno Federal",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1898,
+        "observed_zero": 580
+      }
+    },
+    {
+      "table": "m3s1p128",
+      "column": "fonaaftt",
+      "label": "Total",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 873,
+        "not_applicable": 1260,
+        "no_elements_to_answer": 344,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p128",
+      "column": "fonaaftt",
+      "label": "Total",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1045,
+        "not_applicable": 1204,
+        "no_elements_to_answer": 228,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p128",
+      "column": "fonaaf1",
+      "label": "Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal (FORTAMUN)",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 851,
+        "observed_zero": 22,
+        "not_applicable": 1260,
+        "no_elements_to_answer": 344,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p128",
+      "column": "fonaaf1",
+      "label": "Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal (FORTAMUN)",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1025,
+        "observed_zero": 20,
+        "not_applicable": 1204,
+        "no_elements_to_answer": 228,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p128",
+      "column": "fonaaf2",
+      "label": "Fondo de Aportaciones para la Seguridad Pública de los Estados y del Distrito Federal (FASP)",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 86,
+        "observed_zero": 793,
+        "not_applicable": 1265,
+        "no_elements_to_answer": 333,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p128",
+      "column": "fonaaf2",
+      "label": "Fondo de Aportaciones para la Seguridad Pública de los Estados y del Distrito Federal (FASP)",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 70,
+        "observed_zero": 982,
+        "not_applicable": 1210,
+        "no_elements_to_answer": 215,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p128",
+      "column": "fonaaf3",
+      "label": "Fondo para el Fortalecimiento de las Instituciones de Seguridad Pública (FOFISP)",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 60,
+        "observed_zero": 818,
+        "not_applicable": 1265,
+        "no_elements_to_answer": 334,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p128",
+      "column": "fonaaf3",
+      "label": "Fondo para el Fortalecimiento de las Instituciones de Seguridad Pública (FOFISP)",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 69,
+        "observed_zero": 983,
+        "not_applicable": 1210,
+        "no_elements_to_answer": 215,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p128",
+      "column": "fonaaf4",
+      "label": "Otro fondo o subsidio",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 866,
+        "not_applicable": 1266,
+        "no_elements_to_answer": 330,
+        "observed_nonzero": 15,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p128",
+      "column": "fonaaf4",
+      "label": "Otro fondo o subsidio",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 1038,
+        "not_applicable": 1211,
+        "no_elements_to_answer": 213,
+        "observed_nonzero": 15,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p129",
+      "column": "rnsnni1",
+      "label": "Recepción de alguna aportación por parte del sector privado",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1898,
+        "observed_zero": 580
+      }
+    },
+    {
+      "table": "m3s1p129",
+      "column": "rnsnni1",
+      "label": "Recepción de alguna aportación por parte del sector privado",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1898,
+        "observed_zero": 580
+      }
+    },
+    {
+      "table": "m3s1p129",
+      "column": "totalca1",
+      "label": "Monto aportado",
+      "reference": "2023",
+      "rows": 2478,
+      "statuses": {
+        "not_applicable": 2316,
+        "no_elements_to_answer": 158,
+        "observed_nonzero": 3,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p129",
+      "column": "totalca1",
+      "label": "Monto aportado",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "not_applicable": 2379,
+        "no_elements_to_answer": 94,
+        "observed_nonzero": 4,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1pap1",
+      "column": "sitopemu_b",
+      "label": "Situación operativa que mejor describe el ejercicio de la función de seguridad pública",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 2462,
+        "observed_zero": 16
+      }
+    },
+    {
+      "table": "m3s1p22",
+      "column": "sexostt",
+      "label": "Total",
+      "reference": "2024",
+      "rows": 39648,
+      "statuses": {
+        "observed_nonzero": 5882,
+        "observed_zero": 24454,
+        "not_applicable": 9280,
+        "information_unavailable": 16,
+        "no_elements_to_answer": 16
+      }
+    },
+    {
+      "table": "m3s1p22",
+      "column": "sexos1",
+      "label": "Hombres",
+      "reference": "2024",
+      "rows": 39648,
+      "statuses": {
+        "observed_nonzero": 5669,
+        "observed_zero": 24667,
+        "not_applicable": 9280,
+        "information_unavailable": 16,
+        "no_elements_to_answer": 16
+      }
+    },
+    {
+      "table": "m3s1p22",
+      "column": "sexos2",
+      "label": "Mujeres",
+      "reference": "2024",
+      "rows": 39648,
+      "statuses": {
+        "observed_zero": 27065,
+        "observed_nonzero": 3271,
+        "not_applicable": 9280,
+        "information_unavailable": 16,
+        "no_elements_to_answer": 16
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojtt",
+      "label": "Total",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 3346,
+        "observed_zero": 11816,
+        "blank": 2477,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 15
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj1",
+      "label": "Total - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 3109,
+        "observed_zero": 12053,
+        "blank": 2477,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 15
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj2",
+      "label": "Total - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 2534,
+        "observed_zero": 12627,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 15
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs1",
+      "label": "Comisarios - Comisario General - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 297,
+        "observed_zero": 14871,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj3",
+      "label": "Comisarios - Comisario General - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 288,
+        "observed_zero": 14880,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj4",
+      "label": "Comisarios - Comisario General - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15159,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "observed_nonzero": 9,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs2",
+      "label": "Comisarios - Comisario Jefe - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15065,
+        "blank": 2477,
+        "not_applicable": 4640,
+        "observed_nonzero": 103,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 9
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj6",
+      "label": "Comisarios - Comisario Jefe - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15071,
+        "blank": 2477,
+        "not_applicable": 4640,
+        "observed_nonzero": 97,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 9
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj7",
+      "label": "Comisarios - Comisario Jefe - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15156,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "observed_nonzero": 12,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs3",
+      "label": "Comisarios - Comisario - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 14891,
+        "blank": 2478,
+        "observed_nonzero": 277,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj9",
+      "label": "Comisarios - Comisario - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 14908,
+        "blank": 2478,
+        "observed_nonzero": 260,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj10",
+      "label": "Comisarios - Comisario - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15145,
+        "blank": 2478,
+        "observed_nonzero": 23,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs4",
+      "label": "Inspectores - Inspector General - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15083,
+        "blank": 2478,
+        "observed_nonzero": 85,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj12",
+      "label": "Inspectores - Inspector General - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15088,
+        "blank": 2478,
+        "observed_nonzero": 80,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj13",
+      "label": "Inspectores - Inspector General - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15158,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "observed_nonzero": 10,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs5",
+      "label": "Inspectores - Inspector Jefe - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15103,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "observed_nonzero": 65,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj15",
+      "label": "Inspectores - Inspector Jefe - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15104,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "observed_nonzero": 64,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj16",
+      "label": "Inspectores - Inspector Jefe - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15156,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "observed_nonzero": 12,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs6",
+      "label": "Inspectores - Inspector - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15063,
+        "blank": 2478,
+        "observed_nonzero": 105,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj18",
+      "label": "Inspectores - Inspector - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15069,
+        "blank": 2478,
+        "observed_nonzero": 99,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj19",
+      "label": "Inspectores - Inspector - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15149,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "observed_nonzero": 19,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs7",
+      "label": "Oficiales - Subinspector - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15068,
+        "blank": 2478,
+        "observed_nonzero": 100,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj21",
+      "label": "Oficiales - Subinspector - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15071,
+        "blank": 2478,
+        "observed_nonzero": 97,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj22",
+      "label": "Oficiales - Subinspector - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15159,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "observed_nonzero": 9,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs8",
+      "label": "Oficiales - Oficial - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 392,
+        "observed_zero": 14776,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj24",
+      "label": "Oficiales - Oficial - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 372,
+        "observed_zero": 14796,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj25",
+      "label": "Oficiales - Oficial - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15047,
+        "blank": 2478,
+        "observed_nonzero": 121,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs9",
+      "label": "Oficiales - Suboficial - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 395,
+        "observed_zero": 14773,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj27",
+      "label": "Oficiales - Suboficial - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 383,
+        "observed_zero": 14785,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj28",
+      "label": "Oficiales - Suboficial - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15081,
+        "blank": 2478,
+        "observed_nonzero": 87,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs10",
+      "label": "Escala básica - Policía Primero - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 750,
+        "observed_zero": 14418,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj30",
+      "label": "Escala básica - Policía Primero - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 713,
+        "observed_zero": 14455,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj31",
+      "label": "Escala básica - Policía Primero - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 14920,
+        "blank": 2478,
+        "observed_nonzero": 248,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs11",
+      "label": "Escala básica - Policía Segundo - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 742,
+        "observed_zero": 14426,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj33",
+      "label": "Escala básica - Policía Segundo - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 707,
+        "observed_zero": 14461,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj34",
+      "label": "Escala básica - Policía Segundo - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 386,
+        "observed_zero": 14782,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs12",
+      "label": "Escala básica - Policía Tercero - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 756,
+        "observed_zero": 14412,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj36",
+      "label": "Escala básica - Policía Tercero - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 728,
+        "observed_zero": 14440,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj37",
+      "label": "Escala básica - Policía Tercero - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 557,
+        "observed_zero": 14611,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs13",
+      "label": "Escala básica - Policía - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 2045,
+        "observed_zero": 13116,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 15
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj39",
+      "label": "Escala básica - Policía - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 1949,
+        "observed_zero": 13212,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 15
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj40",
+      "label": "Escala básica - Policía - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 1727,
+        "observed_zero": 13434,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 15
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs14",
+      "label": "Otro grado de organización jerárquica - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 14826,
+        "blank": 2478,
+        "observed_nonzero": 342,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj42",
+      "label": "Otro grado de organización jerárquica - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 14873,
+        "blank": 2478,
+        "observed_nonzero": 295,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj43",
+      "label": "Otro grado de organización jerárquica - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 14991,
+        "blank": 2478,
+        "observed_nonzero": 177,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs15",
+      "label": "Sin grado de organización jerárquica - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 604,
+        "observed_zero": 14564,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj45",
+      "label": "Sin grado de organización jerárquica - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 504,
+        "observed_zero": 14664,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj46",
+      "label": "Sin grado de organización jerárquica - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_nonzero": 482,
+        "observed_zero": 14686,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graojs16",
+      "label": "No identificado - Subtotal",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15154,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "observed_nonzero": 14,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj48",
+      "label": "No identificado - Hombres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15155,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "observed_nonzero": 13,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p31",
+      "column": "graoj49",
+      "label": "No identificado - Mujeres",
+      "reference": "2024",
+      "rows": 22302,
+      "statuses": {
+        "observed_zero": 15158,
+        "blank": 2478,
+        "not_applicable": 4640,
+        "observed_nonzero": 10,
+        "information_unavailable": 8,
+        "no_elements_to_answer": 8
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevsett",
+      "label": "Total",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 5626,
+        "observed_zero": 52,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 13,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse1",
+      "label": "Total - Hombres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 5617,
+        "observed_zero": 61,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 13,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse2",
+      "label": "Total - Mujeres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 5071,
+        "observed_zero": 607,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 13,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevses1",
+      "label": "Con evaluaciones aprobatorias vigentes - Subtotal",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 3795,
+        "observed_zero": 1859,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 37,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse3",
+      "label": "Con evaluaciones aprobatorias vigentes - Hombres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 3764,
+        "observed_zero": 1890,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 37,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse4",
+      "label": "Con evaluaciones aprobatorias vigentes - Mujeres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 3101,
+        "observed_zero": 2556,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 34,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevses2",
+      "label": "Con evaluaciones aprobatorias no vigentes - Subtotal",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 850,
+        "observed_zero": 4804,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 37,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse6",
+      "label": "Con evaluaciones aprobatorias no vigentes - Hombres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 817,
+        "observed_zero": 4837,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 37,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse7",
+      "label": "Con evaluaciones aprobatorias no vigentes - Mujeres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 576,
+        "observed_zero": 5081,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 34,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevses3",
+      "label": "Con evaluaciones vigentes no aprobatorias - Subtotal",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 669,
+        "observed_zero": 4985,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 37,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse9",
+      "label": "Con evaluaciones vigentes no aprobatorias - Hombres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 643,
+        "observed_zero": 5011,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 37,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse10",
+      "label": "Con evaluaciones vigentes no aprobatorias - Mujeres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_zero": 5291,
+        "observed_nonzero": 366,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 34,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevses4",
+      "label": "Programados a evaluaciones - Subtotal",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_zero": 5017,
+        "observed_nonzero": 637,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 37,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse12",
+      "label": "Programados a evaluaciones - Hombres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_zero": 5044,
+        "observed_nonzero": 610,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 37,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse13",
+      "label": "Programados a evaluaciones - Mujeres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_zero": 5169,
+        "observed_nonzero": 488,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 34,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevses5",
+      "label": "Evaluados con resultados pendientes - Subtotal",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 368,
+        "observed_zero": 5286,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 37,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse15",
+      "label": "Evaluados con resultados pendientes - Hombres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 346,
+        "observed_zero": 5308,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 37,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse16",
+      "label": "Evaluados con resultados pendientes - Mujeres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_zero": 5426,
+        "observed_nonzero": 231,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 34,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevses6",
+      "label": "Sin evaluación - Subtotal",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 3332,
+        "observed_zero": 2322,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 37,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse18",
+      "label": "Sin evaluación - Hombres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 3280,
+        "observed_zero": 2374,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 37,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse19",
+      "label": "Sin evaluación - Mujeres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_nonzero": 2745,
+        "observed_zero": 2912,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 34,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse20",
+      "label": "Sin evaluación - No especificado",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "blank": 7433,
+        "observed_nonzero": 1
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevses7",
+      "label": "Otro estatus - Subtotal",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_zero": 5559,
+        "observed_nonzero": 98,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 34,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse21",
+      "label": "Otro estatus - Hombres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_zero": 5565,
+        "observed_nonzero": 92,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 34,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevse22",
+      "label": "Otro estatus - Mujeres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "observed_zero": 5576,
+        "observed_nonzero": 84,
+        "not_applicable": 1740,
+        "no_elements_to_answer": 31,
+        "information_unavailable": 3
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevsens",
+      "label": "No especificado - Subtotal",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "blank": 7408,
+        "observed_nonzero": 26
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevsenh",
+      "label": "No especificado - Hombres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "blank": 7408,
+        "observed_nonzero": 26
+      }
+    },
+    {
+      "table": "m3s1p36",
+      "column": "esevsenm",
+      "label": "No especificado - Mujeres",
+      "reference": "2024",
+      "rows": 7434,
+      "statuses": {
+        "blank": 7410,
+        "observed_nonzero": 24
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevsett",
+      "label": "Total",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 2154,
+        "observed_zero": 5418,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "information_unavailable": 4,
+        "no_elements_to_answer": 16
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse1",
+      "label": "Total - Hombres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 2143,
+        "observed_zero": 5429,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "information_unavailable": 4,
+        "no_elements_to_answer": 16
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse2",
+      "label": "Total - Mujeres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 1898,
+        "observed_zero": 5674,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "information_unavailable": 4,
+        "no_elements_to_answer": 16
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevses1",
+      "label": "Con evaluaciones aprobatorias vigentes - Subtotal",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 1682,
+        "observed_zero": 5877,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 29,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse3",
+      "label": "Con evaluaciones aprobatorias vigentes - Hombres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 1663,
+        "observed_zero": 5896,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 29,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse4",
+      "label": "Con evaluaciones aprobatorias vigentes - Mujeres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 1366,
+        "observed_zero": 6194,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 28,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevses2",
+      "label": "Con evaluaciones aprobatorias no vigentes - Subtotal",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 409,
+        "observed_zero": 7150,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 29,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse6",
+      "label": "Con evaluaciones aprobatorias no vigentes - Hombres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 388,
+        "observed_zero": 7171,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 29,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse7",
+      "label": "Con evaluaciones aprobatorias no vigentes - Mujeres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 261,
+        "observed_zero": 7299,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 28,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevses3",
+      "label": "Con evaluaciones vigentes no aprobatorias - Subtotal",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 436,
+        "observed_zero": 7123,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 29,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse9",
+      "label": "Con evaluaciones vigentes no aprobatorias - Hombres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 423,
+        "observed_zero": 7136,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 29,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse10",
+      "label": "Con evaluaciones vigentes no aprobatorias - Mujeres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_zero": 7334,
+        "blank": 2478,
+        "observed_nonzero": 226,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 28,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevses4",
+      "label": "Programados a evaluaciones - Subtotal",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_zero": 7240,
+        "blank": 2478,
+        "observed_nonzero": 319,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 29,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse12",
+      "label": "Programados a evaluaciones - Hombres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_zero": 7252,
+        "blank": 2478,
+        "observed_nonzero": 307,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 29,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse13",
+      "label": "Programados a evaluaciones - Mujeres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_zero": 7334,
+        "blank": 2478,
+        "observed_nonzero": 226,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 28,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevses5",
+      "label": "Evaluados con resultados pendientes - Subtotal",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 235,
+        "observed_zero": 7324,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 29,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse15",
+      "label": "Evaluados con resultados pendientes - Hombres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 218,
+        "observed_zero": 7341,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 29,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse16",
+      "label": "Evaluados con resultados pendientes - Mujeres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_zero": 7417,
+        "blank": 2478,
+        "observed_nonzero": 143,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 28,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevses6",
+      "label": "Sin evaluación - Subtotal",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 1062,
+        "observed_zero": 6497,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 29,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse18",
+      "label": "Sin evaluación - Hombres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 1036,
+        "observed_zero": 6523,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 29,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse19",
+      "label": "Sin evaluación - Mujeres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_nonzero": 808,
+        "observed_zero": 6752,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 28,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse20",
+      "label": "Sin evaluación - No especificado",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "blank": 12389,
+        "observed_nonzero": 1
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevses7",
+      "label": "Otro estatus - Subtotal",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_zero": 7520,
+        "blank": 2478,
+        "observed_nonzero": 40,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 28,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse21",
+      "label": "Otro estatus - Hombres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_zero": 7523,
+        "blank": 2478,
+        "observed_nonzero": 37,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 28,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevse22",
+      "label": "Otro estatus - Mujeres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "observed_zero": 7531,
+        "blank": 2478,
+        "not_applicable": 2320,
+        "no_elements_to_answer": 27,
+        "observed_nonzero": 30,
+        "information_unavailable": 4
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevsens",
+      "label": "No especificado - Subtotal",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "blank": 12377,
+        "observed_nonzero": 13
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevsenh",
+      "label": "No especificado - Hombres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "blank": 12377,
+        "observed_nonzero": 13
+      }
+    },
+    {
+      "table": "m3s1p37a",
+      "column": "esevsenm",
+      "label": "No especificado - Mujeres",
+      "reference": "2024",
+      "rows": 12390,
+      "statuses": {
+        "blank": 12377,
+        "observed_nonzero": 13
+      }
+    },
+    {
+      "table": "m3s1p40",
+      "column": "sexostt",
+      "label": "Total",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1265,
+        "observed_zero": 623,
+        "not_applicable": 580,
+        "no_elements_to_answer": 9,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p40",
+      "column": "sexos1",
+      "label": "Hombres",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1239,
+        "observed_zero": 648,
+        "not_applicable": 580,
+        "no_elements_to_answer": 10,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p40",
+      "column": "sexos2",
+      "label": "Mujeres",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 997,
+        "observed_zero": 890,
+        "not_applicable": 580,
+        "no_elements_to_answer": 10,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p40",
+      "column": "sexosne",
+      "label": "No especificado",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "blank": 2477,
+        "observed_nonzero": 1
+      }
+    },
+    {
+      "table": "m3s1p42",
+      "column": "rnsnni1",
+      "label": "Impartición de acciones formativas al personal",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1898,
+        "observed_zero": 580
+      }
+    },
+    {
+      "table": "m3s1p42",
+      "column": "acfoic1",
+      "label": "Acciones formativas impartidas - Total",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 651,
+        "not_applicable": 1741,
+        "no_elements_to_answer": 85,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p42",
+      "column": "acfoic2",
+      "label": "Acciones formativas impartidas - Medio de presentación - Presencial",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 574,
+        "not_applicable": 1741,
+        "no_elements_to_answer": 85,
+        "observed_zero": 77,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p42",
+      "column": "acfoic3",
+      "label": "Acciones formativas impartidas - Medio de presentación - En línea",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 423,
+        "observed_nonzero": 228,
+        "not_applicable": 1741,
+        "no_elements_to_answer": 85,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p42",
+      "column": "acfoic4",
+      "label": "Acciones formativas impartidas - Medio de presentación - Síncrono",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 630,
+        "not_applicable": 1741,
+        "no_elements_to_answer": 85,
+        "observed_nonzero": 21,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p42",
+      "column": "acfoic6",
+      "label": "Acciones formativas impartidas y concluidas - Total",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 645,
+        "not_applicable": 1741,
+        "no_elements_to_answer": 85,
+        "observed_zero": 6,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p42",
+      "column": "acfoic7",
+      "label": "Acciones formativas impartidas y concluidas - Medio de presentación - Presencial",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 569,
+        "not_applicable": 1741,
+        "no_elements_to_answer": 85,
+        "observed_zero": 82,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p42",
+      "column": "acfoic8",
+      "label": "Acciones formativas impartidas y concluidas - Medio de presentación - En línea",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 427,
+        "observed_nonzero": 224,
+        "not_applicable": 1741,
+        "no_elements_to_answer": 85,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p42",
+      "column": "acfoic9",
+      "label": "Acciones formativas impartidas y concluidas - Medio de presentación - Síncrono",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_zero": 631,
+        "not_applicable": 1741,
+        "no_elements_to_answer": 85,
+        "observed_nonzero": 20,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p42",
+      "column": "sexostt",
+      "label": "Personal adscrito a la institución encargada de la función de seguridad pública capacitado - Total",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 644,
+        "not_applicable": 1741,
+        "no_elements_to_answer": 86,
+        "observed_zero": 6,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p42",
+      "column": "sexos1",
+      "label": "Personal adscrito a la institución encargada de la función de seguridad pública capacitado - Hombres",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 635,
+        "no_elements_to_answer": 87,
+        "not_applicable": 1741,
+        "observed_zero": 14,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p42",
+      "column": "sexos2",
+      "label": "Personal adscrito a la institución encargada de la función de seguridad pública capacitado - Mujeres",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 569,
+        "no_elements_to_answer": 87,
+        "not_applicable": 1741,
+        "observed_zero": 80,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p42",
+      "column": "sexosne",
+      "label": "Personal adscrito a la institución encargada de la función de seguridad pública capacitado - No especificado",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "blank": 2477,
+        "observed_nonzero": 1
+      }
+    },
+    {
+      "table": "m3s1p18",
+      "column": "vehicttt",
+      "label": "Total",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 1878,
+        "not_applicable": 580,
+        "observed_zero": 18,
+        "information_unavailable": 1,
+        "no_elements_to_answer": 1
+      }
+    },
+    {
+      "table": "m3s1p18",
+      "column": "vehict1",
+      "label": "Automóviles",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "no_elements_to_answer": 2,
+        "observed_zero": 1139,
+        "observed_nonzero": 756,
+        "not_applicable": 580,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p18",
+      "column": "vehict2",
+      "label": "Camiones y camionetas",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "no_elements_to_answer": 2,
+        "observed_nonzero": 1798,
+        "observed_zero": 97,
+        "not_applicable": 580,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p18",
+      "column": "vehict3",
+      "label": "Motocicletas y cuatrimotos",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "no_elements_to_answer": 2,
+        "observed_nonzero": 1228,
+        "observed_zero": 667,
+        "not_applicable": 580,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p18",
+      "column": "vehict4",
+      "label": "Bicicletas",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "no_elements_to_answer": 3,
+        "observed_nonzero": 273,
+        "observed_zero": 1621,
+        "not_applicable": 580,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p18",
+      "column": "vehict5",
+      "label": "Helicópteros",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 7,
+        "observed_zero": 1889,
+        "not_applicable": 580,
+        "information_unavailable": 1,
+        "no_elements_to_answer": 1
+      }
+    },
+    {
+      "table": "m3s1p18",
+      "column": "vehict6",
+      "label": "Aviones",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "no_elements_to_answer": 2,
+        "observed_zero": 1895,
+        "not_applicable": 580,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p18",
+      "column": "vehict7",
+      "label": "Lanchas",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "no_elements_to_answer": 2,
+        "observed_zero": 1880,
+        "not_applicable": 580,
+        "observed_nonzero": 15,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p18",
+      "column": "vehict8",
+      "label": "Drones",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "no_elements_to_answer": 2,
+        "observed_zero": 1799,
+        "observed_nonzero": 96,
+        "not_applicable": 580,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p18",
+      "column": "vehict9",
+      "label": "Otro tipo de vehículo",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "no_elements_to_answer": 2,
+        "observed_zero": 1787,
+        "observed_nonzero": 108,
+        "not_applicable": 580,
+        "information_unavailable": 1
+      }
+    },
+    {
+      "table": "m3s1p18",
+      "column": "vehictne",
+      "label": "No especificado",
+      "reference": "2024",
+      "rows": 2478,
+      "statuses": {
+        "observed_nonzero": 2,
+        "blank": 2476
+      }
+    }
+  ],
+  "checks": {
+    "budget_chapter_key_match": true,
+    "budget_chapter_complete_comparisons": 2786,
+    "budget_chapter_discrepancies_gt_1_peso": [
+      {
+        "cvegeo": "14109",
+        "yearcode": "1",
+        "gap": "-1215366223"
+      }
+    ],
+    "budget_top10_nominal": [
+      {
+        "cvegeo": "18017",
+        "cve_ent": "18",
+        "cve_mun": "017",
+        "aniorefe_d": "2",
+        "presup1": "22726540825",
+        "presup2": "22726540825",
+        "presup3": "18266626194"
+      },
+      {
+        "cvegeo": "18017",
+        "cve_ent": "18",
+        "cve_mun": "017",
+        "aniorefe_d": "1",
+        "presup1": "20795281171",
+        "presup2": "20795281171",
+        "presup3": "16528826330"
+      },
+      {
+        "cvegeo": "25009",
+        "cve_ent": "25",
+        "cve_mun": "009",
+        "aniorefe_d": "2",
+        "presup1": "5461404000",
+        "presup2": "5464131500",
+        "presup3": "5434079820"
+      },
+      {
+        "cvegeo": "25009",
+        "cve_ent": "25",
+        "cve_mun": "009",
+        "aniorefe_d": "1",
+        "presup1": "5329831200",
+        "presup2": "5338239003",
+        "presup3": "5245113788"
+      },
+      {
+        "cvegeo": "26026",
+        "cve_ent": "26",
+        "cve_mun": "026",
+        "aniorefe_d": "2",
+        "presup1": "3092292150",
+        "presup2": "3092292150",
+        "presup3": "3020728858"
+      },
+      {
+        "cvegeo": "26026",
+        "cve_ent": "26",
+        "cve_mun": "026",
+        "aniorefe_d": "1",
+        "presup1": "2636211443",
+        "presup2": "2636211443",
+        "presup3": "2636171443"
+      },
+      {
+        "cvegeo": "11020",
+        "cve_ent": "11",
+        "cve_mun": "020",
+        "aniorefe_d": "2",
+        "presup1": "2609785284",
+        "presup2": "2609785284",
+        "presup3": "2445684783"
+      },
+      {
+        "cvegeo": "02004",
+        "cve_ent": "02",
+        "cve_mun": "004",
+        "aniorefe_d": "2",
+        "presup1": "1979925169",
+        "presup2": "2425090491",
+        "presup3": "2312247088"
+      },
+      {
+        "cvegeo": "11020",
+        "cve_ent": "11",
+        "cve_mun": "020",
+        "aniorefe_d": "1",
+        "presup1": "2362927784",
+        "presup2": "2362927784",
+        "presup3": "2184946627"
+      },
+      {
+        "cvegeo": "14039",
+        "cve_ent": "14",
+        "cve_mun": "039",
+        "aniorefe_d": "2",
+        "presup1": "2362216124",
+        "presup2": "2362216124",
+        "presup3": "2158632203"
+      }
+    ],
+    "applicability_counts": {
+      "1": 1573,
+      "2": 324,
+      "6": 23,
+      "3": 91,
+      "9": 45,
+      "0": 16,
+      "7": 2,
+      "98": 1,
+      "4": 3,
+      "5": 400
+    },
+    "municipal_keys_new_since_2023": [
+      "24059",
+      "25019",
+      "25020"
+    ],
+    "municipal_keys_absent_since_2023": []
+  },
+  "legacy2019_reference2018": {
+    "archive": "Datos/raw/cngmd/cngmd_2019_by_module/m3/recursos_sp_cngmd2019_csv.zip",
+    "sha256": "c68628120486deab1d47d5240ce550afc566ff6c9e14f8090779ca4de8d4f419",
+    "reference_year": 2018,
+    "reference_2017_not_present": true,
+    "resource_rows": 2463,
+    "chapter_rows": 2463,
+    "personnel_category_rows": 22167,
+    "all_keys_unique": true,
+    "resource_profiles": {
+      "totalca1": {
+        "observed_nonzero": 2330,
+        "observed_zero": 36,
+        "information_unavailable": 21,
+        "not_applicable": 56,
+        "no_elements_to_answer": 20
+      },
+      "totalca4": {
+        "observed_nonzero": 1868,
+        "no_elements_to_answer": 475,
+        "information_unavailable": 21,
+        "not_applicable": 56,
+        "observed_zero": 43
+      },
+      "totalca5": {
+        "observed_nonzero": 1259,
+        "no_elements_to_answer": 324,
+        "information_unavailable": 21,
+        "observed_zero": 803,
+        "not_applicable": 56
+      }
+    },
+    "definitions": {
+      "totalca1": "institution personnel at year end 2018; Mando Unico scope caveat",
+      "totalca4": "security exercised budget in 2018, includes federal contributions",
+      "totalca5": "federal-funded part of exercised budget, do not add to totalca4"
+    }
+  }
+}

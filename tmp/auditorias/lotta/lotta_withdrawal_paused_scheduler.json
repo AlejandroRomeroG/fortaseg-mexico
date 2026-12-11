@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-05T23:14:32.585127+00:00",
+  "event": "scheduler_stopped_for_disjoint_outcome_dispatch",
+  "parent_pid": 21297,
+  "parent_command": "/Library/Frameworks/R.framework/Resources/bin/exec/R --no-echo --no-restore --file=Codigo/04_analysis/67_lotta_withdrawal_pilot.R --args --stage=fit --workers=2",
+  "children": [
+    {
+      "pid": 23074,
+      "status": "R",
+      "command": "/Library/Frameworks/R.framework/Resources/bin/exec/R --no-echo --no-restore --file=Codigo/04_analysis/67_lotta_withdrawal_pilot.R --args --stage=fit --workers=2"
+    },
+    {
+      "pid": 23723,
+      "status": "R",
+      "command": "/Library/Frameworks/R.framework/Resources/bin/exec/R --no-echo --no-restore --file=Codigo/04_analysis/67_lotta_withdrawal_pilot.R --args --stage=fit --workers=2"
+    }
+  ],
+  "script_sha256": "81154ae1573cba6061cfa5ab9f2f2c85990f12c9edf626d3d32a641d2532218d",
+  "prepared_sha256": "cdf6e8cb6e710aba2f4767dcf78df557a737f44415db35e9e1cfe20bf121a263",
+  "reason": "computational orchestration only; no model, prior, seed or data change"
+}

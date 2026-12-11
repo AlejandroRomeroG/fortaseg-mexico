@@ -1,0 +1,26 @@
+\begin{table}[H]
+\centering
+\caption{Multiple-testing adjustment for the recorded-crime family}
+\label{tab:robustness-crime-family-max-t}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{1.55in}>{\raggedright\arraybackslash}p{1.0in}rrrr}
+\toprule
+Outcome & Family & Est. & State $p$ & Max-$t$ $p$ & RW $p$ \\
+\midrule
+Vehicle theft records & Property crime & -15.642 & $<0.001$ & $<0.001$ & $<0.001$ \\
+Extortion records & Reported crime & 0.343 & 0.021 & 0.307 & 0.066 \\
+Recorded retail-drug offenses & Enforcement-sensitive & 4.836 & 0.033 & 0.390 & 0.093 \\
+Kidnapping records & Reported crime & -0.093 & 0.153 & 0.844 & 0.533 \\
+Total recorded offenses & All recorded crime & -15.253 & 0.327 & 0.983 & 0.762 \\
+Intentional homicide records & Lethal violence & -0.618 & 0.417 & 0.995 & 0.762 \\
+Homicide deaths by occurrence & Lethal violence & -0.231 & 0.742 & 1.000 & 0.934 \\
+Femicide records & Lethal violence & -0.006 & 0.762 & 1.000 & 0.934 \\
+\bottomrule
+\end{tabular}
+\vspace{0.35em}
+\begin{minipage}{0.95\textwidth}
+\footnotesize
+Notes: Each row re-estimates the preferred direct-loss DID for one recorded-crime outcome rate per 100,000 residents with municipality and state-year fixed effects. State $p$ uses state-clustered standard errors. Max-$t$ and RW $p$-values use a state-level Rademacher wild bootstrap applied to Frisch-Waugh-Lovell residualized regressions, with the same bootstrap weights across outcomes. RW denotes the Romano-Wolf stepdown adjustment. Business robbery is omitted because the current panel variable is constant and cannot be estimated with fixed effects.
+\end{minipage}
+\end{table}

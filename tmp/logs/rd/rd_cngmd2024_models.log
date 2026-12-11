@@ -1,0 +1,32 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: rdrobust
+Wrote models/rd_cngmd2024_samples (14742 rows, 15 cols)
+Wrote models/rd_cngmd2024_estimates (36 rows, 21 cols)
+Wrote models/rd_cngmd2024_first_stages (36 rows, 18 cols)
+Wrote models/rd_cngmd2024_availability (6 rows, 16 cols)
+Wrote models/rd_cngmd2024_preperiod (3 rows, 17 cols)
+Wrote models/rd_cngmd2024_support (12 rows, 6 cols)
+   outcome_id estimate_bc       ci_low    ci_high   p_value p_holm_six n_left
+       <char>       <num>        <num>      <num>     <num>      <num>  <int>
+1: budget_log   0.7894577   -0.5758091   2.154725 0.2570724          1     62
+2:  budget_pc 137.7707192 -203.0310893 478.572528 0.4281714          1     62
+3: payroll_pc -25.2486416 -243.0247466 192.527463 0.8202407          1     52
+4:  personnel  11.6930849  -19.5035059  42.889676 0.4625634          1     89
+5:        cup -23.0046650  -84.7229460  38.713616 0.4650538          1     86
+6:   training -10.7252599  -81.8350094  60.384490 0.7675240          1     81
+   n_right
+     <int>
+1:      35
+2:      35
+3:      22
+4:      51
+5:      51
+6:      38

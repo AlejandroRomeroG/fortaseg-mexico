@@ -1,0 +1,11 @@
+"factory","status"
+"bugs::BinomSlice",TRUE
+"bugs::RW1",TRUE
+"bugs::Censored",TRUE
+"bugs::Sum",TRUE
+"bugs::DSum",TRUE
+"bugs::Conjugate",TRUE
+"bugs::Dirichlet",TRUE
+"bugs::MNormal",TRUE
+"base::Finite",TRUE
+"base::Slice",TRUE

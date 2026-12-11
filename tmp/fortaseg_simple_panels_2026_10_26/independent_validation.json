@@ -1,0 +1,74 @@
+{
+  "validator": "Python stdlib csv and Decimal; independent reconciliation to allocation component records",
+  "all_checks_passed": true,
+  "panels": {
+    "completo": {
+      "filename": "fortaseg_panel_completo_2016_2020.csv",
+      "rows": 12390,
+      "municipalities": 2478,
+      "zero_cells": 10944,
+      "annual": {
+        "2016": {
+          "rows": 2478,
+          "positive": 308,
+          "total_mxn": "5874397849"
+        },
+        "2017": {
+          "rows": 2478,
+          "positive": 300,
+          "total_mxn": "4921700000"
+        },
+        "2018": {
+          "rows": 2478,
+          "positive": 300,
+          "total_mxn": "4921700000"
+        },
+        "2019": {
+          "rows": 2478,
+          "positive": 252,
+          "total_mxn": "3930824098"
+        },
+        "2020": {
+          "rows": 2478,
+          "positive": 286,
+          "total_mxn": "3921700000"
+        }
+      },
+      "sha256": "0b85fd0fb705245f5722ff43ea4fe9da6f898bc7bd982fabf4fb5f30925207a0"
+    },
+    "beneficiarios": {
+      "filename": "fortaseg_panel_beneficiarios_2016_2020.csv",
+      "rows": 1850,
+      "municipalities": 370,
+      "zero_cells": 404,
+      "annual": {
+        "2016": {
+          "rows": 370,
+          "positive": 308,
+          "total_mxn": "5874397849"
+        },
+        "2017": {
+          "rows": 370,
+          "positive": 300,
+          "total_mxn": "4921700000"
+        },
+        "2018": {
+          "rows": 370,
+          "positive": 300,
+          "total_mxn": "4921700000"
+        },
+        "2019": {
+          "rows": 370,
+          "positive": 252,
+          "total_mxn": "3930824098"
+        },
+        "2020": {
+          "rows": 370,
+          "positive": 286,
+          "total_mxn": "3921700000"
+        }
+      },
+      "sha256": "41363af9cdc4137d8c6b383b13f1f09fa2f1ce49586ae9a7ae16088a0a9c9ba7"
+    }
+  }
+}

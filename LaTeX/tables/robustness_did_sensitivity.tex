@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\caption{Direct-loss DID robustness checks}
+\label{tab:robustness-did}
+\small
+\begin{tabular}{lcc}
+\toprule
+Specification & Public security spending & Reported drug-retail offenses \\
+\midrule
+Baseline & -0.336 (0.037) & 4.836 (1.496) \\
+Truncate at 2024 & -0.336 (0.037) & 5.016 (1.385) \\
+Trim top 1\% exposure & -0.342 (0.047) & 5.091 (2.035) \\
+Winsorize top 1\% exposure & -0.367 (0.038) & 5.152 (1.645) \\
+Population weighted & -0.336 (0.049) & -0.680 (4.357) \\
+\bottomrule
+\end{tabular}
+\vspace{0.35em}
+\begin{minipage}{0.95\textwidth}
+\footnotesize
+Notes: Cells report slopes with municipality-clustered standard errors in parentheses. Each slope is the coefficient on Post-2021 multiplied by direct 2020 FORTASEG-loss exposure, scaled in percentage points of average 2017--2019 non-FORTASEG municipal revenue. The preferred sample compares 2020 recipients with never-recipient municipalities. Public security spending is log one plus per-capita spending in 2020 pesos; recorded retail-drug offenses are rates per 100,000 population.
+\end{minipage}
+\end{table}

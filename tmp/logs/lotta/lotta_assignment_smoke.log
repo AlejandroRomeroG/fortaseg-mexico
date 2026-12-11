@@ -1,0 +1,128 @@
+Loading required package: runjags
+Loading required package: ggplot2
+Loading required package: ggpubr
+SMOKE unknown : short synthetic run, not an inferential fit
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:01:09 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 3
+   Total graph size: 978
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:01:11 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 9
+   Total graph size: 3901
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 100
+-------------------------------------------------| 100
+************************************************** 100%
+. . . . . . . . . . . . . Updating 100
+-------------------------------------------------| 100
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+SMOKE structure and finite samples PASS: unknown 
+SMOKE fixed : short synthetic run, not an inferential fit
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:01:12 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 8
+   Total graph size: 3894
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 100
+-------------------------------------------------| 100
+************************************************** 100%
+. . . . . . . . . . . . Updating 100
+-------------------------------------------------| 100
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 11 variables....
+Finished running the simulation
+SMOKE structure and finite samples PASS: fixed 
+Warning messages:
+1: You attempted to start parallel chains without setting different PRNG for each chain, which is not recommended.  Different .RNG.name values have been added to each set of initial values. 
+2: You attempted to start parallel chains without setting different PRNG for each chain, which is not recommended.  Different .RNG.name values have been added to each set of initial values. 

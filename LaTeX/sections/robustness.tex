@@ -1,0 +1,122 @@
+\section{Robustness Checks}
+
+This section evaluates selection into FORTASEG, exposure support, leverage, alternative weighting, state-level dependence, conditional trends, pretrend power, count-model functional form, multiplicity, and sensitivity to violations of parallel trends. Except for the support diagnostics, the existing tables in this section re-estimate the earlier linear TWFE specification with municipality and state-year fixed effects. They are retained as non-primary benchmarks and must not be read as robustness checks for the CGBS \(ATT(d\mid d)\) curve or \(ATT^{loc}\), whose balanced samples, uniform bands, and aggregate event study are reported in the main-results section. They are also distinct from the population-threshold diagnostics and counterfactual-drift sensitivity in Sections~\ref{sec:rd-withdrawal-results}--\ref{sec:rd-cngmd-results}.
+
+\subsection{Recipient-History Balance}
+
+\input{tables/robustness_exposure_balance}
+
+Table~\ref{tab:robustness-balance} shows that FORTASEG exposure was highly selected. Municipalities that received FORTASEG in 2020 differ from never-recipient municipalities in pre-abolition population, spending, and recorded crime outcomes. Past-only recipients form a separate group: they had historical exposure to the program but did not lose an active 2020 allocation when FORTASEG disappeared. These differences reinforce that the empirical design cannot be interpreted as random assignment to treatment. For the linear benchmark regressions in this section, the maintained comparison is in differential trends after absorbing municipality and state-year fixed effects; the primary CGBS estimator instead invokes the unconditional parallel-trends restriction stated in Section~\ref{sec:empirical-strategy}.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/robustness_exposure_balance.png}
+  \caption{Pre-period balance by FORTASEG recipient history}
+  \label{fig:robustness-balance}
+\end{figure}
+
+Figure~\ref{fig:robustness-balance} summarizes the same selection pattern visually. FORTASEG recipient history is substantively meaningful, but it is not as-if random.
+
+\subsection{Exposure Support and Leverage}
+
+\input{tables/robustness_exposure_support_summary}
+
+Table~\ref{tab:robustness-exposure-support-summary} documents the support behind the preferred direct-loss design. The direct-loss sample contains 2,394 municipalities: 286 recipients in 2020 and 2,108 municipalities that never received FORTASEG during 2016--2020. Of the 2020 recipients, 24 lack the pre-COVID non-FORTASEG revenue denominator required to scale the direct fiscal loss, leaving 262 municipalities with positive and valid exposure. The median positive loss is 1.59 percentage points of pre-COVID non-FORTASEG revenue, while the 99th percentile is 4.76 percentage points and the maximum is 6.10 percentage points. The distribution therefore has a large mass at zero and a meaningful positive tail, which motivates the trimming, winsorization, and leverage diagnostics below.
+
+\input{tables/robustness_exposure_state_support}
+
+Table~\ref{tab:robustness-exposure-state-support} reports where the identifying exposure variation comes from in the linear state-year fixed-effect benchmark. Because that model compares municipalities within the same state-year cell, what matters is not only whether a state has FORTASEG recipients, but whether it has valid within-state variation in direct-loss exposure. Veracruz contributes the largest share of state-centered exposure variance, at 14.3 percent, and the ten largest state contributors account for roughly two thirds of this cross-sectional variance. This is concentration, but it is not single-state identification for the TWFE slope. The missing-denominator rows are also informative: Puebla has eight recipient municipalities without valid scaled exposure, while Ciudad de Mexico has sixteen 2020 recipients with missing denominators and no never-recipient municipalities in the direct sample. Ciudad de Mexico therefore contributes no valid direct-loss exposure variation to the linear TWFE benchmark.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/robustness_exposure_state_support.png}
+  \caption{State contribution to within-state exposure variation}
+  \label{fig:robustness-exposure-state-support}
+\end{figure}
+
+Figure~\ref{fig:robustness-exposure-state-support} visualizes the state-level concentration in the TWFE benchmark. This diagnostic reinforces why that benchmark reports state-clustered inference, state wild-cluster bootstrap inference, and leave-one-state-out estimates. It also clarifies the role of high-exposure municipalities: they help identify the linear slope, but the benchmark checks below ask whether it survives removing high-exposure tails and dropping each state.
+
+\input{tables/robustness_top_exposure_municipalities}
+
+Table~\ref{tab:robustness-top-exposure-municipalities} lists the highest-exposure municipalities. These observations are not removed from the retained linear benchmark because they are a valid part of the policy support. Instead, they are treated as potential leverage points and evaluated through the benchmark's top-exposure trimming and winsorization exercises.
+
+\subsection{Alternative Linear-TWFE Specifications}
+
+\input{tables/robustness_did_sensitivity}
+
+Table~\ref{tab:robustness-did} reports the linear direct-loss benchmark under four perturbations: truncating the sample at 2024, trimming the top one percent of exposure, winsorizing the top one percent, and weighting observations by population. The public-security spending slope remains negative and precise across all checks. Notably, the population-weighted specification no longer rejects its linear pre-trend diagnostic, but this should not be treated as a mechanical fix; it changes the regression weighting and does not validate the CGBS identifying assumption.
+
+For recorded retail-drug rates, the coefficient remains positive under the horizon, trimming, and winsorization checks. It becomes small and imprecise under population weights. This suggests that the rate-based result is not driven only by the top one percent of direct-loss exposure, but it is sensitive to whether larger municipalities receive more weight.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/robustness_did_sensitivity.png}
+  \caption{Linear direct-loss TWFE benchmark checks}
+  \label{fig:robustness-did}
+\end{figure}
+
+Figure~\ref{fig:robustness-did} shows the same estimates with confidence intervals. The spending pattern is stable in sign; the recorded retail-drug rate pattern is less stable once the estimand is population-weighted.
+
+\subsection{State-Level Inference and Leverage}
+
+\input{tables/robustness_cluster_inference}
+
+Table~\ref{tab:robustness-cluster-inference} compares municipality- and state-clustered standard errors for the linear benchmark, which includes state-year fixed effects and 31 state clusters. The public-security spending slope remains negative and precise. The recorded retail-drug slope remains positive, but the standard error increases and the nominal \(p\)-value rises to 0.033. The gross pass-through slope remains imprecise under both clustering choices. These calculations do not supply state-clustered inference for the unconditional CGBS estimator.
+
+\input{tables/robustness_state_wild_bootstrap}
+
+Table~\ref{tab:robustness-state-wild-bootstrap} reports state wild-bootstrap inference for the two central linear-benchmark slopes. The public-security spending result remains precise, and the recorded retail-drug slope has a wild-bootstrap \(p\)-value of 0.014. This describes the benchmark's sampling uncertainty; it neither transfers to the CGBS estimator nor solves selection into FORTASEG.
+
+\input{tables/robustness_leave_one_state}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/robustness_leave_one_state_out.png}
+  \caption{Leave-one-state-out diagnostics}
+  \label{fig:robustness-leave-one-state}
+\end{figure}
+
+Table~\ref{tab:robustness-leave-one-state} and Figure~\ref{fig:robustness-leave-one-state} show that the two retained direct-loss TWFE slopes are not driven by a single state. Dropping any state leaves the public-security spending coefficient negative. Dropping any state also leaves the recorded retail-drug rate coefficient positive, although the estimate is most sensitive to excluding San Luis Potosí. This pattern supports the descriptive stability of the linear benchmark gradients, but it does not remove the underlying selection problem in FORTASEG assignment or validate the primary CGBS design.
+
+\subsection{Conditional Baseline Trends}
+
+\input{tables/robustness_conditional_trends}
+
+Table~\ref{tab:robustness-conditional-trends} adds a demanding set of predetermined baseline covariates interacted flexibly with year. The spending coefficient remains negative but attenuates from \(-0.336\) to \(-0.191\), and the pre-trend diagnostic continues to reject strongly. The recorded retail-drug coefficient remains positive but falls from 4.84 to 3.23 and is no longer statistically significant at conventional levels. Its pre-trend diagnostic becomes very flat under this specification. This is a useful but sobering result: the recorded retail-drug pattern is not mechanically explained by flexible trends in baseline population, marginalization, fiscal capacity, homicide, or the outcome level, but its precision is weaker once those differential trends are allowed.
+
+\subsection{Power of Pretrend Tests}
+
+\input{tables/robustness_pretrend_power}
+
+Table~\ref{tab:robustness-pretrend-power} quantifies the power of the joint pretrend diagnostics for the linear TWFE benchmark. This matters because failing to reject pretrends is not the same as establishing parallel trends \citep{roth2022pretest,roth2023trending}. For public-security spending, the benchmark's joint pretrend test already rejects; the power calculation is therefore secondary. For recorded retail-drug rates, the TWFE benchmark test does not reject, but it would only have 80 percent power to detect a linear pre-2021 drift of about 4.95 recorded offenses per 100,000 inhabitants between 2015 and 2020 for each percentage point of direct-loss exposure. That magnitude is close to the average post-2021 benchmark event-study slope. Thus, the benchmark's non-rejection should be read as absence of a detected linear pretrend, not proof that economically relevant pretrends are absent. It also contrasts with the primary aggregate CGBS event study, whose pretrend test rejects at \(p=0.014\).
+
+\subsection{PPML Count Models}
+
+\input{tables/robustness_ppml}
+
+The primary CGBS crime outcome is the recorded retail-drug offense rate per 100,000 inhabitants. Table~\ref{tab:robustness-ppml} instead estimates complementary linear fixed-effects PPML models for counts with log population as an offset. Across baseline, horizon, trimming, and winsorization specifications, the PPML estimates are close to zero and statistically insignificant. This is a meaningful limitation: the positive rate pattern is not confirmed by a count-offset specification that downweights extreme small-municipality rates, although the two procedures do not target the same estimand.
+
+\subsection{Multiple Testing Across Recorded-Crime Outcomes}
+
+\input{tables/robustness_crime_family_max_t}
+
+Table~\ref{tab:robustness-crime-family-max-t} treats the recorded-crime outcomes as a family rather than as isolated hypotheses. This matters because recorded retail-drug offenses were examined alongside homicide records, mortality-based homicides, femicide, extortion, kidnapping, vehicle theft, and total recorded offenses. The table reports state-clustered nominal \(p\)-values and two family-wise adjustments based on a state-level wild-cluster max-\(t\) bootstrap. The Romano-Wolf stepdown procedure preserves the dependence structure across outcomes by applying the same state bootstrap weights to all residualized regressions.
+
+This adjustment changes the evidentiary weight of the crime results. Recorded retail-drug offenses remain one of the strongest positive estimates in the family: the state-clustered nominal \(p\)-value is 0.033, while the Romano-Wolf stepdown \(p\)-value is 0.093. The more conservative single-step max-\(t\) adjustment is 0.390. Thus, the retail-drug pattern is not merely the result of selecting one outcome from a large unreported search, but it also does not clear a strict five-percent family-wise threshold under the max-\(t\) adjustment. Outcomes with pronounced pre-trends, such as vehicle theft, should not be used as causal evidence even if they remain statistically strong after multiplicity correction. The crime evidence should therefore be read as suggestive evidence on recorded, enforcement-sensitive administrative outcomes in a nonrandom exposure design.
+
+\subsection{Sensitivity to Violations of Parallel Trends}
+
+\input{tables/robustness_honestdid}
+
+Table~\ref{tab:robustness-honestdid} applies the relative-magnitude sensitivity approach of \citet{rambachan2023credible} to the earlier linear TWFE direct-loss event-study coefficients. The target parameter is the average post-2021 linear event-study slope. With \(\bar{M}=0\), the original TWFE event-study intervals exclude zero for both retained outcomes. With \(\bar{M}=0.5\), the intervals include zero for both spending and recorded retail-drug rates. Thus, the sensitivity exercise does not validate the CGBS design under weak assumptions. It shows only that the linear benchmark estimates are informative under their maintained parallel-trends restriction but become inconclusive under moderate departures from it.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/robustness_honestdid_relative_magnitude.png}
+  \caption{Rambachan-Roth relative-magnitude sensitivity}
+  \label{fig:robustness-honestdid}
+\end{figure}
+
+Figure~\ref{fig:robustness-honestdid} shows the original linear-TWFE event-study interval alongside robust intervals that allow progressively larger post-period deviations from parallel trends. The rapid widening of these intervals is central to the interpretation of the benchmark: event studies are useful diagnostics, but they do not remove the need for substantive assumptions about counterfactual trends.
+
+\FloatBarrier

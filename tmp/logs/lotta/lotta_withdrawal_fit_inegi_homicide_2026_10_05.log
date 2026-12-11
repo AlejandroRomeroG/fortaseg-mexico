@@ -1,0 +1,32 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: jsonlite
+Loading required package: rjags
+Loading required package: coda
+Linked to JAGS 4.3.2
+Loaded modules: basemod,bugs
+Loading required package: posterior
+This is posterior version 1.7.0
+
+Attaching package: ‘posterior’
+
+The following objects are masked from ‘package:stats’:
+
+    mad, sd, var
+
+The following objects are masked from ‘package:base’:
+
+    %in%, match
+
+Reusing completed checkpoint: inegi_homicide__iid_author (not_converged)
+Reusing completed checkpoint: inegi_homicide__iid_matched (converged)
+Reusing completed checkpoint: inegi_homicide__state_re_0_5 (converged)
+Reusing completed checkpoint: inegi_homicide__state_re_1 (converged)
+Reusing completed checkpoint: inegi_homicide__state_re_2 (converged)

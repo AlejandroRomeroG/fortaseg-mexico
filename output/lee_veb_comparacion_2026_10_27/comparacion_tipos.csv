@@ -1,0 +1,6 @@
+resultado_lee,tipo_evento,comparador_principal,correspondencias
+fatal,Asesinato,False,1
+fatal,Asesinato,True,15
+fatal,Ataque armado,True,1
+no_fatal,Ataque armado,False,1
+no_fatal,Ataque armado,True,4

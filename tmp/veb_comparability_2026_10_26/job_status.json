@@ -1,0 +1,142 @@
+[
+  {
+    "sample": "original",
+    "window": "full",
+    "outcome": "mayor_murders",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/original_full_mayor_murders.log"
+  },
+  {
+    "sample": "original",
+    "window": "full",
+    "outcome": "mayor_attacks",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/original_full_mayor_attacks.log"
+  },
+  {
+    "sample": "original",
+    "window": "full",
+    "outcome": "all_political_events",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/original_full_all_political_events.log"
+  },
+  {
+    "sample": "marginal_support",
+    "window": "full",
+    "outcome": "mayor_attacks",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/marginal_support_full_mayor_attacks.log"
+  },
+  {
+    "sample": "marginal_support",
+    "window": "full",
+    "outcome": "mayor_murders",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/marginal_support_full_mayor_murders.log"
+  },
+  {
+    "sample": "original",
+    "window": "full",
+    "outcome": "mayor_attacks_any_category",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/original_full_mayor_attacks_any_category.log"
+  },
+  {
+    "sample": "matched_state",
+    "window": "full",
+    "outcome": "mayor_attacks",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/matched_state_full_mayor_attacks.log"
+  },
+  {
+    "sample": "marginal_support",
+    "window": "full",
+    "outcome": "mayor_attacks_any_category",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/marginal_support_full_mayor_attacks_any_category.log"
+  },
+  {
+    "sample": "marginal_support",
+    "window": "full",
+    "outcome": "all_political_events",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/marginal_support_full_all_political_events.log"
+  },
+  {
+    "sample": "matched_state",
+    "window": "full",
+    "outcome": "all_political_events",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/matched_state_full_all_political_events.log"
+  },
+  {
+    "sample": "matched_state",
+    "window": "full",
+    "outcome": "mayor_murders",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/matched_state_full_mayor_murders.log"
+  },
+  {
+    "sample": "matched_state",
+    "window": "full",
+    "outcome": "mayor_attacks_any_category",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/matched_state_full_mayor_attacks_any_category.log"
+  },
+  {
+    "sample": "matched_state",
+    "window": "early_2021",
+    "outcome": "all_political_events",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/matched_state_early_2021_all_political_events.log"
+  },
+  {
+    "sample": "original",
+    "window": "early_2021",
+    "outcome": "all_political_events",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/original_early_2021_all_political_events.log"
+  },
+  {
+    "sample": "original",
+    "window": "late_2022_2024",
+    "outcome": "all_political_events",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/original_late_2022_2024_all_political_events.log"
+  },
+  {
+    "sample": "matched_state",
+    "window": "late_2022_2024",
+    "outcome": "all_political_events",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/matched_state_late_2022_2024_all_political_events.log"
+  },
+  {
+    "sample": "original",
+    "window": "full",
+    "outcome": "registry_lethal",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/original_full_registry_lethal.log"
+  },
+  {
+    "sample": "matched_state",
+    "window": "full",
+    "outcome": "registry_lethal",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/matched_state_full_registry_lethal.log"
+  },
+  {
+    "sample": "original",
+    "window": "full",
+    "outcome": "registry_severe",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/original_full_registry_severe.log"
+  },
+  {
+    "sample": "matched_state",
+    "window": "full",
+    "outcome": "registry_severe",
+    "returncode": 0,
+    "log": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/veb_comparability_2026_10_26/matched_state_full_registry_severe.log"
+  }
+]

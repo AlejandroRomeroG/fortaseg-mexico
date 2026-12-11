@@ -1,0 +1,7 @@
+artifact,format,path,description
+main_comparison,png,LaTeX/figures/models/wooldridge_ihs_fe_main_comparison.png,Reference post-minus-pre contrasts across transformations and fixed effects.
+main_comparison,pdf,LaTeX/figures/models/wooldridge_ihs_fe_main_comparison.pdf,Reference post-minus-pre contrasts across transformations and fixed effects.
+event_study,png,LaTeX/figures/models/wooldridge_ihs_fe_event_study.png,"Annual heterogeneous-slopes contrasts, preserving transformed outcome units."
+event_study,pdf,LaTeX/figures/models/wooldridge_ihs_fe_event_study.pdf,"Annual heterogeneous-slopes contrasts, preserving transformed outcome units."
+specification_comparison,png,LaTeX/figures/models/wooldridge_ihs_fe_specification_comparison.png,All prespecified summary contrasts; trend counterfactual is explicitly distinguished.
+specification_comparison,pdf,LaTeX/figures/models/wooldridge_ihs_fe_specification_comparison.pdf,All prespecified summary contrasts; trend counterfactual is explicitly distinguished.

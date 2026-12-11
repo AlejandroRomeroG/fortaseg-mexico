@@ -1,0 +1,37 @@
+
+CGBS output validation
+Project root: /Users/ale_romero/Downloads/DesapariciónFORTASEG
+[PASS] exactly_two_required_outcomes -- overall=ok; collapsed=ok; sample_audit=ok; curve=ok; curve_quantiles=ok; event=ok; event_tests=ok
+[PASS] one_overall_and_audit_row_per_outcome -- overall_rows=2; audit_rows=2
+[PASS] overall_att_equals_binary_oracle_1e_8 -- log1p_security_public_broad_expenditure_real_2020_pc: estimate=-0.532265726324, recomputed=-0.532265726324, abs_diff=1.887379e-15; sesnsp_narcomenudeo_rate_100k: estimate=16.161457107634, recomputed=16.161457107634, abs_diff=2.451372e-13
+[PASS] current_oracle_snapshots -- tolerance=1e-06; log1p_security_public_broad_expenditure_real_2020_pc diff=0e+00; sesnsp_narcomenudeo_rate_100k diff=0e+00
+[PASS] expected_complete_window_sample_sizes -- log1p_security_public_broad_expenditure_real_2020_pc: N=1777, treated=250, controls=1527; sesnsp_narcomenudeo_rate_100k: N=2350, treated=262, controls=2088
+[PASS] sample_counts_agree_across_outputs -- collapsed panel, overall ATT, and sample audit report identical counts
+[PASS] collapsed_panel_dose_contract -- valid_indicator=TRUE; controls_zero=TRUE; treated_positive=TRUE
+[PASS] balanced_complete_2017_2020_and_2021_2024_windows -- unique_keys=TRUE; finite_outcomes=TRUE; four_pre_and_four_post=TRUE; labels=TRUE
+[PASS] finite_cgbs_curves -- curve_rows=512; finite_nonnegative_se=TRUE
+[PASS] curves_grouped_by_outcome_and_sorted_by_dose -- outcome_runs=log1p_security_public_broad_expenditure_real_2020_pc -> sesnsp_narcomenudeo_rate_100k
+[PASS] uniform_bands_contain_estimate_and_dominate_pointwise_bands -- pointwise_contains=TRUE; uniform_contains=TRUE; uniform_not_narrower=TRUE
+[PASS] interior_support_is_exact_empirical_p5_p95 -- log1p_security_public_broad_expenditure_real_2020_pc: stored=[0.5716148, 3.8860854], empirical=[0.5716148, 3.8860854], flags_exact=TRUE; sesnsp_narcomenudeo_rate_100k: stored=[0.5718399, 3.8932733], empirical=[0.5718399, 3.8932733], flags_exact=TRUE
+[PASS] reported_curve_quantiles_are_interior_only -- log1p_security_public_broad_expenditure_real_2020_pc: rows=5, exact_quantiles=TRUE, all_interior=TRUE; sesnsp_narcomenudeo_rate_100k: rows=5, exact_quantiles=TRUE, all_interior=TRUE
+[PASS] event_study_2017_2024_with_exact_zero_in_2020 -- log1p_security_public_broad_expenditure_real_2020_pc: rows=8, years_ok=TRUE, reference_zero=TRUE; sesnsp_narcomenudeo_rate_100k: rows=8, years_ok=TRUE, reference_zero=TRUE
+[PASS] wald_and_multiplier_max_t_pretrend_tests_exist -- log1p_security_public_broad_expenditure_real_2020_pc: tests_ok=TRUE, p_values_ok=TRUE, years_ok=TRUE; sesnsp_narcomenudeo_rate_100k: tests_ok=TRUE, p_values_ok=TRUE, years_ok=TRUE
+[PASS] config_records_contdid_0_1_0 -- unique_settings=TRUE; contdid_version=0.1.0
+[PASS] config_records_estimation_windows -- pre_window=2017-2020; post_window=2021-2024
+
+Outcome summary
+Key: <outcome>
+                                                outcome municipalities
+                                                 <char>          <int>
+1: log1p_security_public_broad_expenditure_real_2020_pc           1777
+2:                        sesnsp_narcomenudeo_rate_100k           2350
+   treated_municipalities control_municipalities     oracle   estimate
+                    <int>                  <int>      <num>      <num>
+1:                    250                   1527 -0.5322657 -0.5322657
+2:                    262                   2088 16.1614571 16.1614571
+    std_error curve_rows interior_curve_rows
+        <num>      <int>               <int>
+1: 0.09001102        250                 224
+2: 3.82465898        262                 234
+
+All 17 CGBS output validation checks passed.

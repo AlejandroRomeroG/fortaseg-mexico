@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+    <title>Página no encontrada</title>
+    <meta http-equiv=Content-Type content="text/html; charset=utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <script type="text/javascript">
+        ! function (T, l, y) {
+            var S = T.location,
+                u = "script",
+                k = "instrumentationKey",
+                D = "ingestionendpoint",
+                C = "disableExceptionTracking",
+                E = "ai.device.",
+                I = "toLowerCase",
+                b = "crossOrigin",
+                w = "POST",
+                e = "appInsightsSDK",
+                t = y.name || "appInsights";
+            (y.name || T[e]) && (T[e] = t);
+            var n = T[t] || function (d) {
+                var g = !1,
+                    f = !1,
+                    m = {
+                        initialize: !0,
+                        queue: [],
+                        sv: "4",
+                        version: 2,
+                        config: d
+                    };
+
+                function v(e, t) {
+                    var n = {},
+                        a = "Browser";
+                    return n[E + "id"] = a[I](), n[E + "type"] = a, n["ai.operation.name"] = S && S.pathname || "_unknown_", n["ai.internal.sdkVersion"] = "javascript:snippet_" + (m.sv || m.version), {
+                        time: function () {
+                            var e = new Date;
+
+                            function t(e) {
+                                var t = "" + e;
+                                return 1 === t.length && (t = "0" + t), t
+                            }
+                            return e.getUTCFullYear() + "-" + t(1 + e.getUTCMonth()) + "-" + t(e.getUTCDate()) + "T" + t(e.getUTCHours()) + ":" + t(e.getUTCMinutes()) + ":" + t(e.getUTCSeconds()) + "." + ((e.getUTCMilliseconds() / 1e3).toFixed(3) + "").slice(2, 5) + "Z"
+                        }(),
+                        iKey: e,
+                        name: "Microsoft.ApplicationInsights." + e.replace(/-/g, "") + "." + t,
+                        sampleRate: 100,
+                        tags: n,
+                        data: {
+                            baseData: {
+                                ver: 2
+                            }
+                        }
+                    }
+                }
+                var h = d.url || y.src;
+                if (h) {
+                    function a(e) {
+                        var t, n, a, i, r, o, s, c, p, l, u;
+                        g = !0, m.queue = [], f || (f = !0, t = h, s = function () {
+                            var e = {},
+                                t = d.connectionString;
+                            if (t)
+                                for (var n = t.split(";"), a = 0; a < n.length; a++) {
+                                    var i = n[a].split("=");
+                                    2 === i.length && (e[i[0][I]()] = i[1])
+                                }
+                            if (!e[D]) {
+                                var r = e.endpointsuffix,
+                                    o = r ? e.location : null;
+                                e[D] = "https://" + (o ? o + "." : "") + "dc." + (r || "services.visualstudio.com")
+                            }
+                            return e
+                        }(), c = s[k] || d[k] || "", p = s[D], l = p ? p + "/v2/track" : config.endpointUrl, (u = []).push((n = "SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details)", a = t, i = l, (o = (r = v(c, "Exception")).data).baseType = "ExceptionData", o.baseData.exceptions = [{
+                            typeName: "SDKLoadFailed",
+                            message: n.replace(/\./g, "-"),
+                            hasFullStack: !1,
+                            stack: n + "\nSnippet failed to load [" + a + "] -- Telemetry is disabled\nHelp Link: https://go.microsoft.com/fwlink/?linkid=2128109\nHost: " + (S && S.pathname || "_unknown_") + "\nEndpoint: " + i,
+                            parsedStack: []
+                        }], r)), u.push(function (e, t, n, a) {
+                            var i = v(c, "Message"),
+                                r = i.data;
+                            r.baseType = "MessageData";
+                            var o = r.baseData;
+                            return o.message = 'AI (Internal): 99 message:"' + ("SDK LOAD Failure: Failed to load Application Insights SDK script (See stack for details) (" + n + ")").replace(/\"/g, "") + '"', o.properties = {
+                                endpoint: a
+                            }, i
+                        }(0, 0, t, l)), function (e, t) {
+                            if (JSON) {
+                                var n = T.fetch;
+                                if (n && !y.useXhr) n(t, {
+                                    method: w,
+                                    body: JSON.stringify(e),
+                                    mode: "cors"
+                                });
+                                else if (XMLHttpRequest) {
+                                    var a = new XMLHttpRequest;
+                                    a.open(w, t), a.setRequestHeader("Content-type", "application/json"), a.send(JSON.stringify(e))
+                                }
+                            }
+                        }(u, l))
+                    }
+
+                    function i(e, t) {
+                        f || setTimeout(function () {
+                            !t && m.core || a()
+                        }, 500)
+                    }
+                    var e = function () {
+                        var n = l.createElement(u);
+                        n.src = h;
+                        var e = y[b];
+                        return !e && "" !== e || "undefined" == n[b] || (n[b] = e), n.onload = i, n.onerror = a, n.onreadystatechange = function (e, t) {
+                            "loaded" !== n.readyState && "complete" !== n.readyState || i(0, t)
+                        }, n
+                    }();
+                    y.ld < 0 ? l.getElementsByTagName("head")[0].appendChild(e) : setTimeout(function () {
+                        l.getElementsByTagName(u)[0].parentNode.appendChild(e)
+                    }, y.ld || 0)
+                }
+                try {
+                    m.cookie = l.cookie
+                } catch (p) { }
+
+                function t(e) {
+                    for (; e.length;) ! function (t) {
+                        m[t] = function () {
+                            var e = arguments;
+                            g || m.queue.push(function () {
+                                m[t].apply(m, e)
+                            })
+                        }
+                    }(e.pop())
+                }
+                var n = "track",
+                    r = "TrackPage",
+                    o = "TrackEvent";
+                t([n + "Event", n + "PageView", n + "Exception", n + "Trace", n + "DependencyData", n + "Metric", n + "PageViewPerformance", "start" + r, "stop" + r, "start" + o, "stop" + o, "addTelemetryInitializer", "setAuthenticatedUserContext", "clearAuthenticatedUserContext", "flush"]), m.SeverityLevel = {
+                    Verbose: 0,
+                    Information: 1,
+                    Warning: 2,
+                    Error: 3,
+                    Critical: 4
+                };
+                var s = (d.extensionConfig || {}).ApplicationInsightsAnalytics || {};
+                if (!0 !== d[C] && !0 !== s[C]) {
+                    method = "onerror", t(["_" + method]);
+                    var c = T[method];
+                    T[method] = function (e, t, n, a, i) {
+                        var r = c && c(e, t, n, a, i);
+                        return !0 !== r && m["_" + method]({
+                            message: e,
+                            url: t,
+                            lineNumber: n,
+                            columnNumber: a,
+                            error: i
+                        }), r
+                    }, d.autoExceptionInstrumented = !0
+                }
+                return m
+            }(y.cfg);
+            (T[t] = n).queue && 0 === n.queue.length && n.trackPageView({})
+        }(window, document, {
+            src: "https://az416426.vo.msecnd.net/scripts/b/ai.2.min.js",
+            cfg: {
+                instrumentationKey: "b209597d-024e-4b93-b39a-726ce6a52b4a"
+                /* ...Other Configuration Options... */
+            }
+        });
+        appInsights.trackPageView(null, null, {
+            urlReferrer: document.referrer
+        });
+    </script>
+    <link href="/estilos/sitio/sd_inegi/sdinegi.min.css" rel="stylesheet" />
+    <link href="/estilos/sitio/sd_inegi/inegi-iconos1.1.1.min.css" rel="stylesheet" />
+    <link href="/estilos/genericos/sd_inegi/generales.min.css" rel="stylesheet" />
+
+    <script src="/componentes/genericos/generales/recursos.min.js"></script>
+    <script src="/componentes/genericos/framework/sitioinegi.com.js"></script>
+    <script type="text/javascript" src="/lib/jquery/jquery-3.2.1.min.js"></script>
+
+
+</head>
+<body class="bg-sd-plantilla">
+    <div>
+        <!--Encabezado-->
+        <header>
+            <div id="rootEncabezado" data-temselec="" data-tema="0" data-english="1">
+            </div>
+        </header>
+    </div>
+    <div class="container mb-5">
+        <!--Barra de navegación-->
+        <main>
+            <!--<bnavegacion-inegi titulo="Título del evento" seccion="acerca"></bnavegacion-inegi>-->
+            <!--Titulo Aquí tienen que agregar el nombre del evento en la variable texto-->
+            <titulo-inegi texto=""></titulo-inegi>
+            <div class="row">
+                <!--Menu lateral-->
+                <!--<menu-gen url='qsomos' class='col-lg-3 col-12'></menu-gen>-->
+                <!--Div del contenido principal-->
+                <div class="col-12 col-lg-12 ps-lg-0">
+                    <div class="card">
+                        <div class="card-body">
+                            <!--Presentación-->
+                            <presentacion-gen></presentacion-gen>
+
+                            <div>
+
+                                <div class=clearfix style=margin:1%></div>
+                                <div class="row">
+                                    <div class="col-xs-12 text-center">
+                                        <div class=h3>Esta liga ya no existe, lamentamos el inconveniente.</div>
+                                        <p>En un momento serás redirigido al contenido más relacionado con tu búsqueda.</p>
+                                        <div id=countdown style=display:none></div>
+                                        <p>Si no es lo que buscabas, utiliza nuestros <a href=/inegi/contacto.html>canales de atención</a>.</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <!--Pie de página-->
+    <div id="PiePagina">
+    </div>
+
+    <script src="/cdn/react/react.inegi.min.js"></script>
+    <script src="/componentes/genericos/sd_inegi/generales.min.js"></script>
+    <script src="/cdn/bootstrap@5.2.3/bootstrap.bundle.min.js"></script>
+    <!--Versión release 1.0.0 . Fecha: 04/05/2023-->
+    <script>
+        var _dom2 = window.location.href;
+        var _valT = /\.mx\W+[saladeprensa]*(\/(\w|\W)+)+\.\w{3,4}/gi.test(_dom2);
+        if (_valT) {
+            var _newURL = window.location.pathname;
+            window.location.href ="https://"+ window.location.hostname + '/contenidos' + _newURL;
+        }
+        function getParameterByName(n, t) { t || (t = window.location.href); n = n.replace(/[\[\]]/g, "\\$&"); var r = new RegExp("[?&]" + n + "(=([^&#]*)|&|#|$)"), i = r.exec(t); return i ? i[2] ? decodeURIComponent(i[2].replace(/\+/g, " ")) : "" : null } var _url = "/json/equivalencias.json", _find = getParameterByName("aspxerrorpath"), _fu = "", _nurl = "/default.html", _bChat = !1; _fu = _find != null ? _find.split("?")[0] : window.location.href.toLowerCase().indexOf("default.html") != -1 ? window.location.href.toLowerCase().replace("default.html", "") : window.location.href.toLowerCase(); $.ajaxSetup({ cache: !1 }); $.ajax({ url: _url, type: "GET", contentType: "application/json;chartset=utf-8", success: function (n) { function s() { var n = f - 1e3, t = Math.floor(n % o / u); document.getElementById("countdown").innerHTML = t + " segundos"; f = n } for (var i, r, t = 0; t < n.length; t++)if (i = window.location.protocol + "//" + window.location.hostname, r = _fu.replace(i, ""), n[t].url.toLowerCase() == r.toLowerCase()) { _nurl = n[t].equivalencia.toLowerCase(); _bChat = !0; break } var u = 1e3, o = u * 60, f = 11e3, e; e = setInterval(s, 1e3); setTimeout(function () { clearInterval(e); _bChat || $("#chatLine .chatClO").click(); window.location.href = _nurl }, 5e3) } })
+    </script>
+</body>
+</html>

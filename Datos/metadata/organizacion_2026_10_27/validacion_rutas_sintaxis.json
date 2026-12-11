@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "r_scripts_parsed": 83,
+  "python_scripts_parsed": 18,
+  "latex_input_paths": 35,
+  "latex_figure_paths": 18,
+  "mapped_destinations_verified": 150,
+  "r_packages_loaded": [
+    "data.table",
+    "arrow",
+    "LoTTA",
+    "rjags",
+    "rdrobust",
+    "fixest"
+  ],
+  "bibliography_relative_paths_verified": 2,
+  "independent_diff_review": "18 text changes reviewed; only path updates in 6 auxiliary scripts",
+  "models_reestimated": false,
+  "manuscript_sources_changed": false
+}

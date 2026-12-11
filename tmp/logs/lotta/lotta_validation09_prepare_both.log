@@ -1,0 +1,174 @@
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+                                       check passed
+                                      <char> <lgcl>
+ 1:                        dated_plan_exists   TRUE
+ 2:               pre_estimation_plan_frozen   TRUE
+ 3:  previous_inputs_and_artifacts_preserved   TRUE
+ 4:               assignment_source_contract   TRUE
+ 5:                  assignment_sample_exact   TRUE
+ 6:           assignment_predeclared_support   TRUE
+ 7:                     assignment_ten_specs   TRUE
+ 8:                      assignment_manifest   TRUE
+ 9:            withdrawal_annual_source_keys   TRUE
+10:              withdrawal_six_outcome_grid   TRUE
+11:                   withdrawal_five_models   TRUE
+12:                  withdrawal_fixed_config   TRUE
+13:                       withdrawal_sources   TRUE
+14:              withdrawal_fixed_assignment   TRUE
+15:         security_log_sample_and_contrast   TRUE
+16:             security_log_scale_and_order   TRUE
+17:           security_log_tail_prior_bounds   TRUE
+18:              security_log_support_states   TRUE
+19:      security_log_external_drift_anchors   TRUE
+20:          security_pc_sample_and_contrast   TRUE
+21:              security_pc_scale_and_order   TRUE
+22:            security_pc_tail_prior_bounds   TRUE
+23:               security_pc_support_states   TRUE
+24:       security_pc_external_drift_anchors   TRUE
+25:       inegi_homicide_sample_and_contrast   TRUE
+26:           inegi_homicide_scale_and_order   TRUE
+27:         inegi_homicide_tail_prior_bounds   TRUE
+28:            inegi_homicide_support_states   TRUE
+29:    inegi_homicide_external_drift_anchors   TRUE
+30:      sesnsp_homicide_sample_and_contrast   TRUE
+31:          sesnsp_homicide_scale_and_order   TRUE
+32:        sesnsp_homicide_tail_prior_bounds   TRUE
+33:           sesnsp_homicide_support_states   TRUE
+34:   sesnsp_homicide_external_drift_anchors   TRUE
+35:          total_crime_sample_and_contrast   TRUE
+36:              total_crime_scale_and_order   TRUE
+37:            total_crime_tail_prior_bounds   TRUE
+38:               total_crime_support_states   TRUE
+39:       total_crime_external_drift_anchors   TRUE
+40:         narcomenudeo_sample_and_contrast   TRUE
+41:             narcomenudeo_scale_and_order   TRUE
+42:           narcomenudeo_tail_prior_bounds   TRUE
+43:              narcomenudeo_support_states   TRUE
+44:      narcomenudeo_external_drift_anchors   TRUE
+45:        withdrawal_chain_plan_cardinality   TRUE
+46: withdrawal_chain_plan_seeds_and_schedule   TRUE
+47:       withdrawal_graph_priors_state_re_1   TRUE
+48:     withdrawal_graph_priors_state_re_0_5   TRUE
+49:       withdrawal_graph_priors_state_re_2   TRUE
+50:      withdrawal_graph_priors_iid_matched   TRUE
+51:            withdrawal_exact_author_graph   TRUE
+                                       check passed
+                                      <char> <lgcl>
+                                                                                                           detail
+                                                                                                           <char>
+ 1:                                                                     Common plan required before either pilot.
+ 2: Plan bytes agree with the hash fixed before the first posterior draw; later changes require separate addenda.
+ 3:                      All 93 protected pre-LoTTA inputs/results retain their recorded sizes and SHA256 hashes.
+ 4:                               2457 municipalities per historical rule; positive allocation, not bank receipt.
+ 5:                                Exact source rows in fixed 55k-145k domain, including special-route assignees.
+ 6:                                              Previously fixed outcome-blind counts: 2019 170/70; 2020 177/69.
+ 7:                        Both years; three jlb values, fixed cutoff and narrow cutoff prior; no selected model.
+ 8:                                          Actual input, code, common plan and pinned author-source bytes/hash.
+ 9:                                       Annual source checked independently before constructing paired changes.
+10:                                        All municipalities retained in the sample audit, including exclusions.
+11:                                 Reference plus both RE scales and both IID references; no selective omission.
+12:                           Fixed c and reduced-form target; three attempts total and frozen convergence gates.
+13:                              Prepared sources/model texts and pre-estimation plan agree with recorded hashes.
+14:                                      Year-repeated assignment reduced to a single fixed row per municipality.
+15:                                         Independent four-column matrix contrast and missing/domain selection.
+16:                    Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+17:                      Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+18:                 Municipalities counted once; state indices preserve geographic groups and special recipients.
+19:               Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+20:                                         Independent four-column matrix contrast and missing/domain selection.
+21:                    Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+22:                      Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+23:                 Municipalities counted once; state indices preserve geographic groups and special recipients.
+24:               Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+25:                                         Independent four-column matrix contrast and missing/domain selection.
+26:                    Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+27:                      Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+28:                 Municipalities counted once; state indices preserve geographic groups and special recipients.
+29:               Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+30:                                         Independent four-column matrix contrast and missing/domain selection.
+31:                    Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+32:                      Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+33:                 Municipalities counted once; state indices preserve geographic groups and special recipients.
+34:               Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+35:                                         Independent four-column matrix contrast and missing/domain selection.
+36:                    Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+37:                      Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+38:                 Municipalities counted once; state indices preserve geographic groups and special recipients.
+39:               Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+40:                                         Independent four-column matrix contrast and missing/domain selection.
+41:                    Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+42:                      Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+43:                 Municipalities counted once; state indices preserve geographic groups and special recipients.
+44:               Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+45:                           30 models times 3 possible attempts times 4 chains, fixed before posterior results.
+46:                              All 360 RNG streams and three fixed iteration schedules are explicit and unique.
+47: Frozen regularizing priors and optional additive noncentered state intercept appear in the actual JAGS graph.
+48: Frozen regularizing priors and optional additive noncentered state intercept appear in the actual JAGS graph.
+49: Frozen regularizing priors and optional additive noncentered state intercept appear in the actual JAGS graph.
+50: Frozen regularizing priors and optional additive noncentered state intercept appear in the actual JAGS graph.
+51:                  Author reference only adds deterministic noise-SD monitors; likelihood and priors unchanged.
+                                                                                                           detail
+                                                                                                           <char>
+      stage  scope
+     <char> <char>
+ 1: prepare   both
+ 2: prepare   both
+ 3: prepare   both
+ 4: prepare   both
+ 5: prepare   both
+ 6: prepare   both
+ 7: prepare   both
+ 8: prepare   both
+ 9: prepare   both
+10: prepare   both
+11: prepare   both
+12: prepare   both
+13: prepare   both
+14: prepare   both
+15: prepare   both
+16: prepare   both
+17: prepare   both
+18: prepare   both
+19: prepare   both
+20: prepare   both
+21: prepare   both
+22: prepare   both
+23: prepare   both
+24: prepare   both
+25: prepare   both
+26: prepare   both
+27: prepare   both
+28: prepare   both
+29: prepare   both
+30: prepare   both
+31: prepare   both
+32: prepare   both
+33: prepare   both
+34: prepare   both
+35: prepare   both
+36: prepare   both
+37: prepare   both
+38: prepare   both
+39: prepare   both
+40: prepare   both
+41: prepare   both
+42: prepare   both
+43: prepare   both
+44: prepare   both
+45: prepare   both
+46: prepare   both
+47: prepare   both
+48: prepare   both
+49: prepare   both
+50: prepare   both
+51: prepare   both
+      stage  scope
+     <char> <char>
+
+51/51 checks passed; stage=prepare; scope=both.

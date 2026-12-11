@@ -1,0 +1,98 @@
+CRUCE LEE–FORTASEG
+Fecha: 27 de octubre de 2026
+
+Fuentes
+Lee, Seung-hun (2026), Replication Data for: Organized Crime, Local Politicians,
+and State Capacity. Harvard Dataverse, versión 1.0, publicada 9/06/2026.
+https://doi.org/10.7910/DVN/HD2ZFS. Licencia CC0 1.0.
+Se descargaron los seis archivos del depósito público desde su interfaz web.
+El ZIP original y sus archivos quedan inalterados en Datos/raw/lee_original_2026_10_27.
+download_manifest.json documenta nombres, tamaños, SHA256 y MD5.
+
+FORTASEG: panel integrado de asignaciones 2016–2020 ya exportado en
+output/coauthor_2026_10_26/fortaseg_panel_completo_2016_2020.csv.
+Son 2,478 claves del catálogo usado en ese panel, 370 alguna vez beneficiarias,
+286 asignadas en 2020, 84 beneficiarias anteriores y 2,108 nunca asignadas.
+Se conserva ese universo fijo y sus nombres; no es una armonización histórica
+de fronteras municipales. Los 16 municipios/alcaldías de CDMX están incluidos.
+
+Archivos principales
+fortaseg_lee_panel_completo_2016_2020.csv: 12,390 filas, 2,478 municipios x 5 años.
+fortaseg_lee_panel_beneficiarios_2016_2020.csv: 1,850 filas, 370 municipios x 5 años.
+lee_2021_por_historia_fortaseg.csv: registro de 2021 por grupo de exposición previa;
+no inventa asignaciones de 2021.
+lee_ataques_municipios_fortaseg_2016_2020.csv: los diez registros que cruzan.
+lee_ataques_lista_original_2002_2021.csv: ataques de la definición principal,
+con fila del Excel original para rastrear cada registro.
+resumen_cobertura.csv y cobertura_anual.csv: numeradores y denominadores explícitos.
+diccionario.csv: definición de todas las columnas de los dos paneles.
+lee_fortaseg_cruce.zip: archivos anteriores y esta nota.
+
+Método
+La lista descriptiva principal es list_20250213_withtenure.xlsx, que los códigos
+del autor utilizan para generar su versión DTA. Se verificó que XLSX y DTA
+coinciden en claves, fechas, nombres y tipos de ataque. La clave municipal se
+construye con id_state (2 dígitos) + id_municipality (3 dígitos). Todos los 328
+registros generales de la lista cruzan por clave exacta, sin empates por nombres.
+
+La definición principal incluye alcaldes en funciones (target_type=1):
+ataques fatales (attack_success=1 y attack_type 1,3,4) y atentados no fatales
+(attack_success=0 y attack_type=2), siguiendo categorías 1 y 2 de main_fig1.do.
+En esta versión todos los ataques fatales de alcaldes tienen attack_type=1.
+No se incluyen amenazas, secuestros no fatales, familiares, exalcaldes ni
+alcaldes electos. Se agregan registros por municipio-año ANTES del cruce.
+No se restringe por sample=1 ni por exclusiones de las regresiones del artículo.
+
+Resultados y distinciones
+main_data.dta contiene filas para los 370 municipios FORTASEG en cada año
+2016–2020: 1,850/1,850 celdas. Eso es cobertura estructural, no comprobación
+de que cada covariable esté completa o de que el registro de violencia sea exhaustivo.
+La lista principal contiene 154 ataques nacionales en 2002–2021: 85 fatales y
+69 no fatales, en 140 municipios. Estos son conteos del depósito descargado;
+no reproducen los 163 intentos / 138 municipios mencionados en el texto del artículo.
+
+En municipios FORTASEG, 2016–2020: diez ataques en diez municipios, dos fatales
+y ocho no fatales. Representan 10/370=2.70% de beneficiarios históricos y
+10/1,850=0.54% de sus celdas. Los diez tenían asignación tanto en el año del
+evento como en 2020 (10/286=3.50% de este último grupo).
+Por año: 2016=1, 2017=0, 2018=1, 2019=7 y 2020=1.
+
+Discrepancia: Acayucan, 16/11/2020, aparece dos veces en la lista con el mismo
+alcalde y fecha, clasificado como atentado (2) y secuestro (3). main_data conserva
+el secuestro. No se decide silenciosamente cuál es correcto: se marca el caso
+y se ofrece lee_ataques_sin_discrepancia_tipo, que arroja nueve ataques FORTASEG.
+La lista principal no duplica ese evento dentro del filtro estrecho de ataques.
+Nacionalmente main_data conserva 150 ataques: además de Acayucan, deja fuera
+tres ataques que comparten municipio-año con otro ataque (García 2011,
+Cuetzala del Progreso 2013 y Tepetongo 2021). Contar filas del panel de regresión
+como si fueran todos los eventos pierde información.
+
+La lista ampliada _morecases.xlsx es una sensibilidad diferente: el README
+incluye ataques en eventos públicos o inmuebles municipales de intención incierta.
+Contiene 164 ataques nacionales (85+79). En FORTASEG 2016–2020 son doce
+(añade Jiutepec 2017 y Nuevo Laredo 2018). En 2021 la lista principal registra
+cero en los 370 beneficiarios históricos; la ampliada registra dos: Guaymas
+(asignado en 2020) y Moroleón (beneficiario anterior).
+
+Uso e interpretación
+Cero en las columnas de eventos significa ningún registro con esa definición
+en la fuente. No acredita ausencia real de ataques. No se completa con cero
+ningún año fuera de 2002–2021; los datos sólo aportan 2021 después del fin de
+FORTASEG. La baja frecuencia y la sensibilidad a definición limitan su uso como
+resultado principal para estudiar el retiro, aunque sirven como resultado complementario.
+Lee y Votar entre Balas comparten parcialmente fuentes; no son validaciones independientes.
+
+Asignación FORTASEG es presupuesto asignado, no transferencia recibida ni gasto
+ejercido. Valores en pesos nominales; 2016 suma principal y complementario.
+En el CSV de eventos, NA en asignación fuera de 2016–2020 significa fuera de
+la ventana del insumo fiscal, nunca una asignación imputada.
+Los CSV son UTF-8. Importar cvegeo como texto para preservar sus cinco dígitos.
+
+Reproducción
+Ejecutar: python3 Codigo/04_analysis/78_lee_fortaseg_coverage.py
+Requiere pandas y openpyxl. No ejecuta ningún script descargado.
+Diagnósticos y validacion.json se guardan en
+Datos/processed/diagnostics/lee_fortaseg_2026_10_27/.
+Se verifican llaves, fechas, cardinalidad, conciliación de conteos, conservación
+de montos fiscales y hashes de insumos. Los conteos principales también fueron
+recalculados independientemente desde el Excel original.

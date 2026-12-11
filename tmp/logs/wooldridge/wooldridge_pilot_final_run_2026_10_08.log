@@ -1,0 +1,37 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: fixest
+Loading required package: fwildclusterboot
+
+Please cite as: 
+
+ Fischer & Roodman. (2021). fwildclusterboot: Fast Wild Cluster.
+ Bootstrap Inference for Linear Regression Models.
+ Available from https://cran.r-project.org/package=fwildclusterboot/.
+Loading required package: dqrng
+Loading required package: jsonlite
+Wrote models/wooldridge_pilot_sample_membership (4740 rows, 16 cols)
+Wrote models/wooldridge_pilot_sample_summary (2 rows, 14 cols)
+Wrote models/wooldridge_pilot_centering (6 rows, 5 cols)
+Wrote models/wooldridge_pilot_covariate_support (6 rows, 15 cols)
+Wrote models/wooldridge_pilot_state_support (62 rows, 5 cols)
+Reuse security_spending_conditional_intensity.rds
+Reuse security_spending_conditional_extensive_intensive.rds
+Reuse security_spending_heterogeneous_slopes.rds
+Reuse security_spending_heterogeneous_cohort_trend.rds
+Reuse narcomenudeo_conditional_intensity.rds
+Reuse narcomenudeo_conditional_extensive_intensive.rds
+Reuse narcomenudeo_heterogeneous_slopes.rds
+Reuse narcomenudeo_heterogeneous_cohort_trend.rds
+Wrote models/wooldridge_pilot_estimates (64 rows, 26 cols)
+Wrote models/wooldridge_pilot_pretrend_tests (14 rows, 10 cols)
+Wrote models/wooldridge_pilot_fit_diagnostics (8 rows, 8 cols)
+Wrote models/wooldridge_pilot_coefficients (388 rows, 8 cols)
+Wrote models/wooldridge_pilot_warnings (1 rows, 4 cols)

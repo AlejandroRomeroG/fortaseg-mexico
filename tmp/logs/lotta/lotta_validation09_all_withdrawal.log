@@ -1,0 +1,48 @@
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+                                                                  check passed
+                                                                 <char> <lgcl>
+  1:                                                  dated_plan_exists   TRUE
+  2:                                         pre_estimation_plan_frozen   TRUE
+  3:                            previous_inputs_and_artifacts_preserved   TRUE
+  4:                                      withdrawal_annual_source_keys   TRUE
+  5:                                        withdrawal_six_outcome_grid   TRUE
+ ---                                                                          
+656:                     withdrawal_total_crime_state_re_2_final_status   TRUE
+657:                   withdrawal_total_crime_state_re_2_summary_status   TRUE
+658: withdrawal_total_crime_state_re_2_posterior_summary_original_units   TRUE
+659:             withdrawal_total_crime_state_re_2_fixed_bias_scenarios   TRUE
+660:      withdrawal_total_crime_state_re_2_posterior_predictive_checks   TRUE
+                                                                                                            detail
+                                                                                                            <char>
+  1:                                                                     Common plan required before either pilot.
+  2: Plan bytes agree with the hash fixed before the first posterior draw; later changes require separate addenda.
+  3:                      All 93 protected pre-LoTTA inputs/results retain their recorded sizes and SHA256 hashes.
+  4:                                       Annual source checked independently before constructing paired changes.
+  5:                                        All municipalities retained in the sample audit, including exclusions.
+ ---                                                                                                              
+656:                      Nonconvergence retains the failed diagnostic status after all three prescribed attempts.
+657:                                         Public summary retains the exact sample and convergence/error status.
+658:         Intercept-difference draws times original SD reproduce all credible intervals and sign probabilities.
+659:       Both external anchors and every predeclared signed magnitude implement psi=delta-B without inferring B.
+660:                    Independent matrix likelihood, state effects and seeds reproduce bins, tails and RMSE PPC.
+      stage      scope
+     <char>     <char>
+  1:    all withdrawal
+  2:    all withdrawal
+  3:    all withdrawal
+  4:    all withdrawal
+  5:    all withdrawal
+ ---                  
+656:    all withdrawal
+657:    all withdrawal
+658:    all withdrawal
+659:    all withdrawal
+660:    all withdrawal
+
+660/660 checks passed; stage=all; scope=withdrawal.

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "baseline_files": 7201,
+  "baseline_raw_files_unchanged": 1742,
+  "production_code_files_unchanged": 91,
+  "checks": {
+    "protected_originals_verified": 7191,
+    "documented_edits": 10,
+    "trash_duplicate": 40,
+    "move": 491,
+    "update_path_references": 18
+  },
+  "errors": []
+}

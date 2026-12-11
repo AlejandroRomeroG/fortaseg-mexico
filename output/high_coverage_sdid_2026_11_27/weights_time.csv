@@ -1,0 +1,61 @@
+cve_ent,state_name,stage,scenario,excluded_cvegeo,year,weight
+"03","Baja California Sur","withdrawal","full",NA,2015,0.166666666666667
+"03","Baja California Sur","withdrawal","full",NA,2016,0.166666666666667
+"03","Baja California Sur","withdrawal","full",NA,2017,0.166666666666667
+"03","Baja California Sur","withdrawal","full",NA,2018,0.166666666666667
+"03","Baja California Sur","withdrawal","full",NA,2019,0.166666666666667
+"03","Baja California Sur","withdrawal","full",NA,2020,0.166666666666667
+"06","Colima","withdrawal","full",NA,2015,1.09873934278685e-14
+"06","Colima","withdrawal","full",NA,2016,5.62902720323639e-16
+"06","Colima","withdrawal","full",NA,2017,0.240210111484936
+"06","Colima","withdrawal","full",NA,2018,0.254511979875311
+"06","Colima","withdrawal","full",NA,2019,0.505277908639741
+"06","Colima","withdrawal","full",NA,2020,1.36504240029463e-16
+"06","Colima","withdrawal","omit_top","06005",2015,0
+"06","Colima","withdrawal","omit_top","06005",2016,0
+"06","Colima","withdrawal","omit_top","06005",2017,0.277375996476546
+"06","Colima","withdrawal","omit_top","06005",2018,0.186337462382399
+"06","Colima","withdrawal","omit_top","06005",2019,0.536286541141055
+"06","Colima","withdrawal","omit_top","06005",2020,4.13388937229154e-16
+"11","Guanajuato","withdrawal","full",NA,2015,0.192119766837179
+"11","Guanajuato","withdrawal","full",NA,2016,0.305313067640298
+"11","Guanajuato","withdrawal","full",NA,2017,0.222736892593214
+"11","Guanajuato","withdrawal","full",NA,2018,0.139892538119353
+"11","Guanajuato","withdrawal","full",NA,2019,0
+"11","Guanajuato","withdrawal","full",NA,2020,0.139937734809956
+"11","Guanajuato","withdrawal","omit_top","11016",2015,0.333399519420004
+"11","Guanajuato","withdrawal","omit_top","11016",2016,0.555604125718278
+"11","Guanajuato","withdrawal","omit_top","11016",2017,0
+"11","Guanajuato","withdrawal","omit_top","11016",2018,0.110996354861718
+"11","Guanajuato","withdrawal","omit_top","11016",2019,0
+"11","Guanajuato","withdrawal","omit_top","11016",2020,0
+"23","Quintana Roo","withdrawal","full",NA,2015,0.166666666666667
+"23","Quintana Roo","withdrawal","full",NA,2016,0.166666666666667
+"23","Quintana Roo","withdrawal","full",NA,2017,0.166666666666667
+"23","Quintana Roo","withdrawal","full",NA,2018,0.166666666666667
+"23","Quintana Roo","withdrawal","full",NA,2019,0.166666666666667
+"23","Quintana Roo","withdrawal","full",NA,2020,0.166666666666667
+"25","Sinaloa","withdrawal","full",NA,2015,0.0950852188692519
+"25","Sinaloa","withdrawal","full",NA,2016,0.904914781130748
+"25","Sinaloa","withdrawal","full",NA,2017,0
+"25","Sinaloa","withdrawal","full",NA,2018,0
+"25","Sinaloa","withdrawal","full",NA,2019,9.31282307149248e-19
+"25","Sinaloa","withdrawal","full",NA,2020,3.16690471019199e-19
+"25","Sinaloa","withdrawal","omit_top","25004",2015,0.0965937078637958
+"25","Sinaloa","withdrawal","omit_top","25004",2016,0.903406292136204
+"25","Sinaloa","withdrawal","omit_top","25004",2017,2.12582185900424e-18
+"25","Sinaloa","withdrawal","omit_top","25004",2018,0
+"25","Sinaloa","withdrawal","omit_top","25004",2019,0
+"25","Sinaloa","withdrawal","omit_top","25004",2020,0
+"27","Tabasco","withdrawal","full",NA,2015,0.162868817079746
+"27","Tabasco","withdrawal","full",NA,2016,0.172753075565878
+"27","Tabasco","withdrawal","full",NA,2017,0.161020366777169
+"27","Tabasco","withdrawal","full",NA,2018,0.16821872704317
+"27","Tabasco","withdrawal","full",NA,2019,0.167408483151719
+"27","Tabasco","withdrawal","full",NA,2020,0.16773053038232
+"27","Tabasco","withdrawal","omit_top","27011",2015,0.166666666666667
+"27","Tabasco","withdrawal","omit_top","27011",2016,0.166666666666667
+"27","Tabasco","withdrawal","omit_top","27011",2017,0.166666666666667
+"27","Tabasco","withdrawal","omit_top","27011",2018,0.166666666666667
+"27","Tabasco","withdrawal","omit_top","27011",2019,0.166666666666667
+"27","Tabasco","withdrawal","omit_top","27011",2020,0.166666666666667

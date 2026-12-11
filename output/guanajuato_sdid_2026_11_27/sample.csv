@@ -1,0 +1,47 @@
+cvegeo,municipality,group,population_fixed,population_2015,years_assigned,train_observed,years_observed,balanced,include
+"11001","Abasolo","past_only",94843,92814,2,4,10,TRUE,FALSE
+"11002","Acámbaro","assigned_2020",118172,114085,4,4,10,TRUE,TRUE
+"11003","San Miguel de Allende","assigned_2020",181232,175349,5,4,10,TRUE,TRUE
+"11004","Apaseo el Alto","past_only",71665,69463,2,4,10,TRUE,FALSE
+"11005","Apaseo el Grande","assigned_2020",97922,95765,4,4,10,TRUE,TRUE
+"11006","Atarjea","never_assigned",5536,5236,0,4,10,TRUE,TRUE
+"11007","Celaya","assigned_2020",526166,505457,5,4,10,TRUE,TRUE
+"11008","Manuel Doblado","never_assigned",40360,39722,0,4,10,TRUE,TRUE
+"11009","Comonfort","past_only",86525,84144,2,4,10,TRUE,FALSE
+"11010","Coroneo","never_assigned",12896,12238,0,3,9,FALSE,FALSE
+"11011","Cortazar","assigned_2020",100521,97929,4,4,10,TRUE,TRUE
+"11012","Cuerámaro","never_assigned",29733,29012,0,4,10,TRUE,TRUE
+"11013","Doctor Mora","never_assigned",25441,24865,0,4,10,TRUE,TRUE
+"11014","Dolores Hidalgo Cuna de la Independencia Nacional","assigned_2020",159882,155694,5,4,10,TRUE,TRUE
+"11015","Guanajuato","assigned_2020",196104,188414,5,4,10,TRUE,TRUE
+"11016","Huanímaro","never_assigned",22442,22025,0,4,10,TRUE,TRUE
+"11017","Irapuato","assigned_2020",604778,586571,5,4,10,TRUE,TRUE
+"11018","Jaral del Progreso","never_assigned",40743,39181,0,4,10,TRUE,TRUE
+"11019","Jerécuaro","never_assigned",51244,50029,0,4,10,TRUE,TRUE
+"11020","León","assigned_2020",1663404,1617470,5,4,10,TRUE,TRUE
+"11021","Moroleón","past_only",53960,51159,1,4,10,TRUE,FALSE
+"11022","Ocampo","never_assigned",24587,24147,0,4,10,TRUE,TRUE
+"11023","Pénjamo","assigned_2020",159111,153750,5,4,10,TRUE,TRUE
+"11024","Pueblo Nuevo","never_assigned",12493,12138,0,4,10,TRUE,TRUE
+"11025","Purísima del Rincón","past_only",84709,81581,1,4,10,TRUE,FALSE
+"11026","Romita","never_assigned",62193,61379,0,4,10,TRUE,TRUE
+"11027","Salamanca","assigned_2020",290737,278570,5,4,10,TRUE,TRUE
+"11028","Salvatierra","assigned_2020",106199,101939,5,4,10,TRUE,TRUE
+"11029","San Diego de la Unión","never_assigned",41274,40517,0,3,9,FALSE,FALSE
+"11030","San Felipe","assigned_2020",117537,115691,5,4,10,TRUE,TRUE
+"11031","San Francisco del Rincón","assigned_2020",125119,122485,5,4,10,TRUE,TRUE
+"11032","San José de Iturbide","past_only",82620,80931,2,4,10,TRUE,FALSE
+"11033","San Luis de la Paz","assigned_2020",126739,123812,4,4,10,TRUE,TRUE
+"11034","Santa Catarina","never_assigned",5542,5387,0,4,10,TRUE,TRUE
+"11035","Santa Cruz de Juventino Rosas","never_assigned",87900,84629,0,4,10,TRUE,TRUE
+"11036","Santiago Maravatío","never_assigned",7255,6952,0,4,10,TRUE,TRUE
+"11037","Silao de la Victoria","assigned_2020",198812,194061,5,4,10,TRUE,TRUE
+"11038","Tarandacuao","never_assigned",12849,12431,0,4,10,TRUE,TRUE
+"11039","Tarimoro","never_assigned",36430,35025,0,4,10,TRUE,TRUE
+"11040","Tierra Blanca","never_assigned",20053,19391,0,4,10,TRUE,TRUE
+"11041","Uriangato","past_only",66580,63902,1,4,10,TRUE,FALSE
+"11042","Valle de Santiago","assigned_2020",151925,145876,4,4,10,TRUE,TRUE
+"11043","Victoria","never_assigned",21378,20620,0,4,10,TRUE,TRUE
+"11044","Villagrán","past_only",62371,60369,3,4,10,TRUE,FALSE
+"11045","Xichú","never_assigned",12205,11830,0,4,10,TRUE,TRUE
+"11046","Yuriria","never_assigned",73531,71052,0,4,10,TRUE,TRUE

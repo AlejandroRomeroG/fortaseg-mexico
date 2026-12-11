@@ -1,0 +1,94 @@
+Fresh process; complete runjags options:
+$jagspath
+expression(findjags())
+
+$method
+expression(if ("rjags" %in% .packages(TRUE)) {
+    "rjags"
+} else {
+    if (Sys.info()["user"] == "nobody") 
+        "simple"
+    else "interruptible"
+})
+
+$tempdir
+[1] TRUE
+
+$plot.layout
+[1] 2 2
+
+$new.windows
+[1] TRUE
+
+$modules
+[1] ""
+
+$factories
+[1] ""
+
+$bg.alert
+[1] "beep"
+
+$linenumbers
+[1] TRUE
+
+$inits.warning
+[1] TRUE
+
+$rng.warning
+[1] TRUE
+
+$summary.warning
+[1] TRUE
+
+$blockcombine.warning
+[1] TRUE
+
+$blockignore.warning
+[1] TRUE
+
+$tempdir.warning
+[1] FALSE
+
+$nodata.warning
+[1] TRUE
+
+$adapt.incomplete
+[1] "warning"
+
+$repeatable.methods
+[1] FALSE
+
+$silent.jags
+[1] FALSE
+
+$silent.runjags
+[1] FALSE
+
+$predraw.plots
+[1] FALSE
+
+$force.summary
+[1] FALSE
+
+$mode.continuous
+expression("modeest" %in% .packages(TRUE))
+
+$timeout.import
+[1] 30
+
+$partial.import
+[1] FALSE
+
+$keep.crashed.files
+[1] TRUE
+
+$full.cleanup
+[1] FALSE
+
+$debug
+[1] FALSE
+
+$jags5
+[1] FALSE
+

@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\caption{State wild-cluster bootstrap inference}
+\label{tab:robustness-state-wild-bootstrap}
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.1in}rrrr}
+\toprule
+Outcome & Estimate & State-cluster $p$ & Wild $p$ & Wild 95\% CI \\
+\midrule
+Log security spending & -0.336 & $<0.001$ & $<0.001$ & [-0.432, -0.241] \\
+Recorded retail-drug rate & 4.836 & 0.033 & 0.014 & [0.935, 9.256] \\
+\bottomrule
+\end{tabular}
+\vspace{0.35em}
+\begin{minipage}{0.95\textwidth}
+\footnotesize
+Notes: Wild bootstrap inference clusters by state using Webb weights and 9,999 bootstrap draws. The regression is residualized with respect to municipality and state-year fixed effects using the Frisch-Waugh-Lovell theorem before applying the bootstrap. Wild p-values equal to zero are displayed as $<0.001$.
+\end{minipage}
+\end{table}

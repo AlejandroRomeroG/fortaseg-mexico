@@ -1,0 +1,5 @@
+outcome,label,primary_definition,unit
+mayor_attacks,Ataques graves a alcaldes: categoría principal,TRUE,Eventos registrados por municipio-año
+mayor_murders,Asesinatos de alcaldes: categoría principal,TRUE,Eventos registrados por municipio-año
+all_political_events,Todos los eventos político-criminales,FALSE,Eventos registrados por municipio-año
+mayor_attacks_any_category,Ataques graves a alcaldes: cualquier categoría,FALSE,Eventos registrados por municipio-año

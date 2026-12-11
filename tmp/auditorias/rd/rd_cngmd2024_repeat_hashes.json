@@ -1,0 +1,10 @@
+{
+  "Datos/model_inputs/rd_cngmd2024_panel.parquet": "6ec6633c40abfe40900d4e057da6569d217cb95f0861b7b5fbc2d5356ca364f0",
+  "Datos/processed/cngmd/rd_cngmd2024_long.parquet": "951753b71ad4e723676e0eed2f3942baae53ca011f5bb58752749f10b3f1ca76",
+  "Datos/processed/models/rd_cngmd2024_availability.parquet": "0f49ce8544dc6bcaf0b13e018a8f077c81e312c2d681474ad0f5597c30e11f7f",
+  "Datos/processed/models/rd_cngmd2024_estimates.parquet": "e7e5d72b61560ce4edb6cccedabda18a57f8ec9111b56f8dfb600efd58ff8417",
+  "Datos/processed/models/rd_cngmd2024_first_stages.parquet": "dd3895eda9d2aa400c0a2aaefa067e4e4a558f92a59070cf77c41f9bbb662aac",
+  "Datos/processed/models/rd_cngmd2024_preperiod.parquet": "cb500842ccdf412dd1faef55095525ce1d56dd29ca6f66da6146d82c7b95ae3c",
+  "Datos/processed/models/rd_cngmd2024_samples.parquet": "0b77d3c54bd97ff925ca7d40e9899e334377564fa2ce71e4d3ad6148a20f2813",
+  "Datos/processed/models/rd_cngmd2024_support.parquet": "175a289558630c76a885e9e157ff29dc4ea7a5b17827043bf4786093ce92978a"
+}

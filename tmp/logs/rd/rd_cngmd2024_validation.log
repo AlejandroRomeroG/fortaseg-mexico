@@ -1,0 +1,120 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: rdrobust
+Wrote diagnostics/rd_cngmd2024_personnel_cross_question_discrepancies (1 rows, 10 cols)
+Wrote diagnostics/rd_cngmd2024_historical_unknown_applicability (5 rows, 14 cols)
+Wrote diagnostics/rd_cngmd2024_independent_applicability (10 rows, 8 cols)
+Wrote diagnostics/rd_cngmd2024_independent_fiscal_flags (6 rows, 5 cols)
+Wrote diagnostics/rd_cngmd2024_published_alert_exposure (12 rows, 19 cols)
+Wrote diagnostics/rd_cngmd2024_independent_audit_manifest (23 rows, 3 cols)
+Wrote diagnostics/rd_cngmd2024_validation_checks (47 rows, 3 cols)
+                                                              check passed
+                                                             <char> <lgcl>
+ 1:                           new_geographical_keys_and_cardinality   TRUE
+ 2:                           new_year_codes_match_official_catalog   TRUE
+ 3:          personnel2024_orthogonal_finite_totals_and_missingness   TRUE
+ 4:                                   personnel_blank_only_residual   TRUE
+ 5:             training2024_filter_no_inconsistent_positive_counts   TRUE
+ 6: unknown_institution_completion_corrected_only_contemporaneously   TRUE
+ 7:                              all_raw_values_match_extended_long   TRUE
+ 8:                    legacy_values_statuses_and_sources_preserved   TRUE
+ 9:                                         unknown_tokens_not_zero   TRUE
+10:                             panel_universe_and_no_interpolation   TRUE
+11:                                 fixed_assignment_and_population   TRUE
+12:                                             deflators_and_units   TRUE
+13:                              unmatched_geographies_are_explicit   TRUE
+14:                                 all_prespecified_models_present   TRUE
+15:                                 budget_log_sample_and_contrasts   TRUE
+16:                      budget_log_six_RBC_and_first_stage_oracles   TRUE
+17:                              budget_log_WLS_conventional_oracle   TRUE
+18:                   budget_log_availability_and_prior_diagnostics   TRUE
+19:                                  budget_pc_sample_and_contrasts   TRUE
+20:                       budget_pc_six_RBC_and_first_stage_oracles   TRUE
+21:                               budget_pc_WLS_conventional_oracle   TRUE
+22:                    budget_pc_availability_and_prior_diagnostics   TRUE
+23:                                 payroll_pc_sample_and_contrasts   TRUE
+24:                      payroll_pc_six_RBC_and_first_stage_oracles   TRUE
+25:                              payroll_pc_WLS_conventional_oracle   TRUE
+26:                   payroll_pc_availability_and_prior_diagnostics   TRUE
+27:                                  personnel_sample_and_contrasts   TRUE
+28:                       personnel_six_RBC_and_first_stage_oracles   TRUE
+29:                               personnel_WLS_conventional_oracle   TRUE
+30:                    personnel_availability_and_prior_diagnostics   TRUE
+31:                                        cup_sample_and_contrasts   TRUE
+32:                             cup_six_RBC_and_first_stage_oracles   TRUE
+33:                                     cup_WLS_conventional_oracle   TRUE
+34:                          cup_availability_and_prior_diagnostics   TRUE
+35:                                   training_sample_and_contrasts   TRUE
+36:                        training_six_RBC_and_first_stage_oracles   TRUE
+37:                                training_WLS_conventional_oracle   TRUE
+38:                     training_availability_and_prior_diagnostics   TRUE
+39:                                              Holm_six_and_all36   TRUE
+40:                           source_manifest_matches_actual_inputs   TRUE
+41:                   applicability_fix_has_only_documented_changes   TRUE
+42:                      reference_RBC_unchanged_after_semantic_fix   TRUE
+43:                   historical2022_unknown_institution_is_missing   TRUE
+44:                        leave_one_out_is_exhaustive_not_selected   TRUE
+45:                            leave_one_out_six_direct_RBC_oracles   TRUE
+46:                              leave_one_out_summary_recalculates   TRUE
+47:                      accounting_diagnostic_preserves_raw_values   TRUE
+                                                              check passed
+                                                             <char> <lgcl>
+                                                                                                                 detail
+                                                                                                                 <char>
+ 1:                Read all raw columns as character; municipal keys, orthogonal categories and financial years unique.
+ 2:                                              Edition2025 financial references1=2023 and2=2024, not survey year2025.
+ 3:             All finite totals agree; published P31/P22 missingness differences are exported, never filled from P22.
+ 4:                                      Blank category contributes zero only in published residual organization row99.
+ 5:                  No positive count hidden by a no/not-applicable filter; yes with nonnumeric count remains missing.
+ 6: Unknown institution does not justify NA-to-zero; retain numerical zero and explicit no, never project2024 into2023.
+ 7:                                 Reconstructed 51947 measures from original2021/2023/2025 ZIPs without helpers48/62.
+ 8:                                                  No overwrite or redefinition of historical selected long measures.
+ 9:                      NSS/ND/NP and unidentified filters retained missing; direct NA behavior is separately flagged.
+10:                                                    Historical rule universe retained; stocks only in2020/2022/2024.
+11:                                       No contemporary staff denominator or geography-driven treatment substitution.
+12:                                      Annual nominal pesos deflated before logs/averages; rates use fixed residents.
+13:                                           Unmatched municipalities reported, not merged into parent municipalities.
+14:                                             Six outcomes by six specifications, with first stages on exact samples.
+15:                              Periods, annual log means, equal full/early/late samples rebuilt via matrix averaging.
+16:                          Six direct RBC fits, six exact-sample first stages, actual h/b and state support verified.
+17:                                Independent weighted least squares intercept jump; no rdrobust implementation reuse.
+18:                          Availability on whole rule universe; prior2020−2019 on unchanged complete monetary sample.
+19:                              Periods, annual log means, equal full/early/late samples rebuilt via matrix averaging.
+20:                          Six direct RBC fits, six exact-sample first stages, actual h/b and state support verified.
+21:                                Independent weighted least squares intercept jump; no rdrobust implementation reuse.
+22:                          Availability on whole rule universe; prior2020−2019 on unchanged complete monetary sample.
+23:                              Periods, annual log means, equal full/early/late samples rebuilt via matrix averaging.
+24:                          Six direct RBC fits, six exact-sample first stages, actual h/b and state support verified.
+25:                                Independent weighted least squares intercept jump; no rdrobust implementation reuse.
+26:                          Availability on whole rule universe; prior2020−2019 on unchanged complete monetary sample.
+27:                              Periods, annual log means, equal full/early/late samples rebuilt via matrix averaging.
+28:                          Six direct RBC fits, six exact-sample first stages, actual h/b and state support verified.
+29:                                Independent weighted least squares intercept jump; no rdrobust implementation reuse.
+30:                          Availability on whole rule universe; prior2020−2019 on unchanged complete monetary sample.
+31:                              Periods, annual log means, equal full/early/late samples rebuilt via matrix averaging.
+32:                          Six direct RBC fits, six exact-sample first stages, actual h/b and state support verified.
+33:                                Independent weighted least squares intercept jump; no rdrobust implementation reuse.
+34:                          Availability on whole rule universe; prior2020−2019 on unchanged complete monetary sample.
+35:                              Periods, annual log means, equal full/early/late samples rebuilt via matrix averaging.
+36:                          Six direct RBC fits, six exact-sample first stages, actual h/b and state support verified.
+37:                                Independent weighted least squares intercept jump; no rdrobust implementation reuse.
+38:                          Availability on whole rule universe; prior2020−2019 on unchanged complete monetary sample.
+39:                                      All six outcomes in each spec, and all36 post estimates in overall adjustment.
+40:                     Old long input, four new ZIPs, INPC, historical assignment and imported-helper source verified.
+41:                      Compare full pre-fix snapshot against new long; no unrelated raw or historical values changed.
+42:    All six reference coefficients, inference and effective h/b support are unchanged; global complete N may change.
+43:   Contemporaneous2022 unknown status already has missing measures; no equivalent2020 situation table found locally.
+44:    Every complete municipality inside b45 is omitted once for each monetary outcome; no result-dependent omissions.
+45:                      First and median municipal key per monetary outcome, selected without coefficient information.
+46:            Influence summary follows exhaustive diagnostic rows; minimum p is descriptive, not corrected inference.
+47:                                  No inferred unit rescaling; inconsistent chapters flagged against published total.
+                                                                                                                 detail
+                                                                                                                 <char>
+PASS: 47/47 CNGMD2024 independent checks; review measurement flags separately.

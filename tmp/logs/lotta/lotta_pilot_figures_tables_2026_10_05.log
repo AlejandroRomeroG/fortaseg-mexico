@@ -1,0 +1,5 @@
+Loading required package: data.table
+Loading required package: ggplot2
+Wrote diagnostics/lotta_withdrawal_reference_ppc_flags (7 rows, 15 cols)
+Wrote diagnostics/lotta_withdrawal_reference_auxiliary_summary (6 rows, 7 cols)
+Generated all-model and reference figures, assignment diagnostics, results memo and LaTeX table.

@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-12",
+  "verified_packages": [
+    {
+      "path": "Datos/raw/coauthor_2026_11_12/rnpdno/4aymz-osfstorage-archive.zip",
+      "integrity_ok": true
+    },
+    {
+      "path": "Datos/raw/coauthor_2026_11_12/inegi/ensu/ensu2026_cuest_principal.zip",
+      "integrity_ok": true
+    },
+    {
+      "path": "Datos/raw/coauthor_2026_11_12/inegi/envipe/2026/conjunto_de_datos_envipe_2026_csv.zip",
+      "integrity_ok": true
+    }
+  ],
+  "total_bytes": 24862118,
+  "all_download_integrity_checks_passed": true,
+  "downloads_staging_copies_remaining": 0,
+  "rnpdno_audit_executed": true,
+  "rnpdno_status_differences": 75,
+  "rnpdno_differences_with_all_four_series_observed": 16,
+  "rnpdno_differences_with_missing_series": 59,
+  "data_integrated_into_models": false,
+  "onedrive_review_complete": false,
+  "pending_items_are_explicit": true
+}

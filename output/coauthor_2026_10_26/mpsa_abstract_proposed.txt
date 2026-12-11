@@ -1,0 +1,9 @@
+Title
+When Federal Security Funding Ends: Municipal Resources and Violence in Mexico
+
+Abstract
+How does withdrawing federal support for municipal policing reshape local resources and security? This project examines Mexico's abolition of FORTASEG in 2021, distinguishing the loss of a targeted grant from changes in municipalities' total resources. We reconstruct allocation histories and bring together municipal fiscal and crime records, UCDP events, and data on attacks against political actors. We distinguish 2020 beneficiaries from earlier recipients and examine post-2020 changes in outcome discontinuities at the program's historical 100,000-resident threshold. Attributing this local contrast to withdrawal requires restrictions on how these discontinuities would have evolved under continued funding. We report pre-withdrawal dynamics and sensitivity to counterfactual trends, alongside audits of geographic coverage and reporting changes. Fiscal adjustment is examined as a potential response to the lost grant. The project connects intergovernmental finance to local state capacity by investigating whether ending federal security assistance changes municipal resources and violence, while separating empirical patterns from conclusions that depend on identifying assumptions.
+
+Character counts (including spaces and punctuation; labels and line breaks excluded)
+Title: 78
+Abstract: 1192

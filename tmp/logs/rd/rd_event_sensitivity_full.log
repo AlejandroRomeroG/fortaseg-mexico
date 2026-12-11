@@ -1,0 +1,109 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: rdrobust
+Loading required package: HonestDiD
+Reusing identical validated checkpoint: security_log_marginal_M0.rds
+Reusing identical validated checkpoint: security_log_marginal_M0.5.rds
+Reusing identical validated checkpoint: security_log_marginal_M1.rds
+Reusing identical validated checkpoint: security_log_marginal_M2.rds
+Reusing identical validated checkpoint: security_log_bonferroni_six_M0.rds
+Reusing identical validated checkpoint: security_log_bonferroni_six_M0.5.rds
+Reusing identical validated checkpoint: security_log_bonferroni_six_M1.rds
+Reusing identical validated checkpoint: security_log_bonferroni_six_M2.rds
+HonestDiD: security_pc; marginal; Mbar=0; grid=1000; expansion=0
+Completed security_pc; marginal; Mbar=0; seconds=2.9; CI=[-146, 42.135]
+HonestDiD: security_pc; marginal; Mbar=0.5; grid=1000; expansion=0
+Completed security_pc; marginal; Mbar=0.5; seconds=2.9; CI=[-240.07, 140.12]
+HonestDiD: security_pc; marginal; Mbar=1; grid=1000; expansion=0
+Completed security_pc; marginal; Mbar=1; seconds=3.3; CI=[-369.42, 273.39]
+HonestDiD: security_pc; marginal; Mbar=2; grid=1000; expansion=0
+Completed security_pc; marginal; Mbar=2; seconds=4.4; CI=[-655.54, 563.43]
+HonestDiD: security_pc; bonferroni_six; Mbar=0; grid=1000; expansion=0
+Completed security_pc; bonferroni_six; Mbar=0; seconds=2.5; CI=[-175.4, 71.531]
+HonestDiD: security_pc; bonferroni_six; Mbar=0.5; grid=1000; expansion=0
+Completed security_pc; bonferroni_six; Mbar=0.5; seconds=3.1; CI=[-302.78, 187.16]
+HonestDiD: security_pc; bonferroni_six; Mbar=1; grid=1000; expansion=0
+Completed security_pc; bonferroni_six; Mbar=1; seconds=3.6; CI=[-451.73, 345.9]
+HonestDiD: security_pc; bonferroni_six; Mbar=2; grid=1000; expansion=0
+Completed security_pc; bonferroni_six; Mbar=2; seconds=4.8; CI=[-780.97, 692.78]
+HonestDiD: inegi_homicide; marginal; Mbar=0; grid=1000; expansion=0
+Completed inegi_homicide; marginal; Mbar=0; seconds=2.5; CI=[-35.872, 10.082]
+HonestDiD: inegi_homicide; marginal; Mbar=0.5; grid=1000; expansion=0
+Completed inegi_homicide; marginal; Mbar=0.5; seconds=2.8; CI=[-53.222, 22.742]
+HonestDiD: inegi_homicide; marginal; Mbar=1; grid=1000; expansion=0
+Completed inegi_homicide; marginal; Mbar=1; seconds=3; CI=[-75.26, 39.154]
+HonestDiD: inegi_homicide; marginal; Mbar=2; grid=1000; expansion=0
+Completed inegi_homicide; marginal; Mbar=2; seconds=3.9; CI=[-120.28, 72.916]
+HonestDiD: inegi_homicide; bonferroni_six; Mbar=0; grid=1000; expansion=0
+Completed inegi_homicide; bonferroni_six; Mbar=0; seconds=2.7; CI=[-43.843, 18.053]
+HonestDiD: inegi_homicide; bonferroni_six; Mbar=0.5; grid=1000; expansion=0
+Completed inegi_homicide; bonferroni_six; Mbar=0.5; seconds=3; CI=[-65.413, 38.216]
+HonestDiD: inegi_homicide; bonferroni_six; Mbar=1; grid=1000; expansion=0
+Completed inegi_homicide; bonferroni_six; Mbar=1; seconds=3.3; CI=[-92.61, 62.6]
+HonestDiD: inegi_homicide; bonferroni_six; Mbar=2; grid=1000; expansion=0
+Completed inegi_homicide; bonferroni_six; Mbar=2; seconds=4.3; CI=[-147.94, 111.84]
+HonestDiD: sesnsp_homicide; marginal; Mbar=0; grid=1000; expansion=0
+Completed sesnsp_homicide; marginal; Mbar=0; seconds=2.5; CI=[-22.878, -0.11613]
+HonestDiD: sesnsp_homicide; marginal; Mbar=0.5; grid=1000; expansion=0
+Completed sesnsp_homicide; marginal; Mbar=0.5; seconds=3; CI=[-41.458, 5.4581]
+HonestDiD: sesnsp_homicide; marginal; Mbar=1; grid=1000; expansion=0
+Completed sesnsp_homicide; marginal; Mbar=1; seconds=3.7; CI=[-63.059, 24.968]
+HonestDiD: sesnsp_homicide; marginal; Mbar=2; grid=1000; expansion=0
+Completed sesnsp_homicide; marginal; Mbar=2; seconds=5.1; CI=[-105.79, 67.239]
+HonestDiD: sesnsp_homicide; bonferroni_six; Mbar=0; grid=1000; expansion=0
+Completed sesnsp_homicide; bonferroni_six; Mbar=0; seconds=2.8; CI=[-26.826, 4.0645]
+HonestDiD: sesnsp_homicide; bonferroni_six; Mbar=0.5; grid=1000; expansion=0
+Completed sesnsp_homicide; bonferroni_six; Mbar=0.5; seconds=3.3; CI=[-50.284, 14.284]
+HonestDiD: sesnsp_homicide; bonferroni_six; Mbar=1; grid=1000; expansion=0
+Completed sesnsp_homicide; bonferroni_six; Mbar=1; seconds=4.2; CI=[-76.53, 31.703]
+HonestDiD: sesnsp_homicide; bonferroni_six; Mbar=2; grid=1000; expansion=0
+HonestDiD: sesnsp_homicide; bonferroni_six; Mbar=2; grid=1999; expansion=1
+Completed sesnsp_homicide; bonferroni_six; Mbar=2; seconds=12.4; CI=[-129.6, 83.846]
+HonestDiD: total_crime; marginal; Mbar=0; grid=1000; expansion=0
+Completed total_crime; marginal; Mbar=0; seconds=2.4; CI=[-128.33, 209.2]
+HonestDiD: total_crime; marginal; Mbar=0.5; grid=1000; expansion=0
+Completed total_crime; marginal; Mbar=0.5; seconds=2.9; CI=[-297.1, 328.74]
+HonestDiD: total_crime; marginal; Mbar=1; grid=1000; expansion=0
+Completed total_crime; marginal; Mbar=1; seconds=3.3; CI=[-539.7, 557.28]
+HonestDiD: total_crime; marginal; Mbar=2; grid=1000; expansion=0
+Completed total_crime; marginal; Mbar=2; seconds=4.6; CI=[-1049.5, 1060.1]
+HonestDiD: total_crime; bonferroni_six; Mbar=0; grid=1000; expansion=0
+Completed total_crime; bonferroni_six; Mbar=0; seconds=2.5; CI=[-184.59, 268.97]
+HonestDiD: total_crime; bonferroni_six; Mbar=0.5; grid=1000; expansion=0
+Completed total_crime; bonferroni_six; Mbar=0.5; seconds=3; CI=[-406.09, 409.61]
+HonestDiD: total_crime; bonferroni_six; Mbar=1; grid=1000; expansion=0
+Completed total_crime; bonferroni_six; Mbar=1; seconds=3.6; CI=[-711.98, 697.92]
+HonestDiD: total_crime; bonferroni_six; Mbar=2; grid=1000; expansion=0
+Completed total_crime; bonferroni_six; Mbar=2; seconds=5.3; CI=[-1365.9, 1341.3]
+HonestDiD: narcomenudeo; marginal; Mbar=0; grid=1000; expansion=0
+Completed narcomenudeo; marginal; Mbar=0; seconds=2.5; CI=[-25.435, 48.212]
+HonestDiD: narcomenudeo; marginal; Mbar=0.5; grid=1000; expansion=0
+Completed narcomenudeo; marginal; Mbar=0.5; seconds=2.7; CI=[-51.249, 54.286]
+HonestDiD: narcomenudeo; marginal; Mbar=1; grid=1000; expansion=0
+Completed narcomenudeo; marginal; Mbar=1; seconds=2.8; CI=[-84.656, 74.786]
+HonestDiD: narcomenudeo; marginal; Mbar=2; grid=1000; expansion=0
+Completed narcomenudeo; marginal; Mbar=2; seconds=3.4; CI=[-156.03, 143.12]
+HonestDiD: narcomenudeo; bonferroni_six; Mbar=0; grid=1000; expansion=0
+Completed narcomenudeo; bonferroni_six; Mbar=0; seconds=2.6; CI=[-37.583, 61.12]
+HonestDiD: narcomenudeo; bonferroni_six; Mbar=0.5; grid=1000; expansion=0
+Completed narcomenudeo; bonferroni_six; Mbar=0.5; seconds=2.8; CI=[-72.508, 74.786]
+HonestDiD: narcomenudeo; bonferroni_six; Mbar=1; grid=1000; expansion=0
+Completed narcomenudeo; bonferroni_six; Mbar=1; seconds=3.1; CI=[-117.3, 93.767]
+HonestDiD: narcomenudeo; bonferroni_six; Mbar=2; grid=1000; expansion=0
+Completed narcomenudeo; bonferroni_six; Mbar=2; seconds=3.8; CI=[-209.93, 181.08]
+Wrote models/rd_event_sensitivity_confidence_sets (48 rows, 25 cols)
+Wrote models/rd_event_sensitivity_confidence_grid (48999 rows, 7 cols)
+Wrote models/rd_event_sensitivity_confidence_components (48 rows, 8 cols)
+Wrote models/rd_event_sensitivity_grid_attempts (49 rows, 14 cols)
+Wrote models/rd_event_sensitivity_original_intervals (12 rows, 12 cols)
+HonestDiD completed for requested outcomes; see full confidence-set status and grid audit.
+Warning message:
+In .ARP_computeCI(betahat = betahat, sigma = sigma, numPrePeriods = numPrePeriods,  :
+  CI is open at one of the endpoints; CI length may not be accurate

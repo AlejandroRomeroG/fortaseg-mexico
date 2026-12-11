@@ -1,0 +1,304 @@
+Loading required package: coda
+Linked to JAGS 4.3.2
+Loaded modules: basemod,bugs
+
+MODEL state_re_1: OK
+$`bugs::ConjugateNormal`
+[1] "z_state[8]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[7]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[6]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[5]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[4]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[3]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[2]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[1]"
+
+$`bugs::ConjugateNormal`
+[1] "a3r"
+
+$`bugs::ConjugateNormal`
+[1] "a2r"
+
+$`bugs::ConjugateNormal`
+[1] "a3l"
+
+$`bugs::ConjugateNormal`
+[1] "a2l"
+
+$`base::RealSlicer`
+[1] "sigma_state"
+
+$`base::RealSlicer`
+[1] "sigma1l"
+
+$`base::RealSlicer`
+[1] "tau2pl"
+
+$`base::RealSlicer`
+[1] "kl"
+
+$`bugs::ConjugateNormal`
+[1] "a0l"
+
+$`bugs::ConjugateNormal`
+[1] "a1l"
+
+$`base::RealSlicer`
+[1] "sigma1r"
+
+$`base::RealSlicer`
+[1] "tau2pr"
+
+$`base::RealSlicer`
+[1] "kr"
+
+$`bugs::ConjugateNormal`
+[1] "a0r"
+
+$`bugs::ConjugateNormal`
+[1] "a1r"
+
+
+MODEL state_re_0_5: OK
+$`bugs::ConjugateNormal`
+[1] "z_state[8]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[7]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[6]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[5]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[4]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[3]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[2]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[1]"
+
+$`bugs::ConjugateNormal`
+[1] "a3r"
+
+$`bugs::ConjugateNormal`
+[1] "a2r"
+
+$`bugs::ConjugateNormal`
+[1] "a3l"
+
+$`bugs::ConjugateNormal`
+[1] "a2l"
+
+$`base::RealSlicer`
+[1] "sigma_state"
+
+$`base::RealSlicer`
+[1] "sigma1l"
+
+$`base::RealSlicer`
+[1] "tau2pl"
+
+$`base::RealSlicer`
+[1] "kl"
+
+$`bugs::ConjugateNormal`
+[1] "a0l"
+
+$`bugs::ConjugateNormal`
+[1] "a1l"
+
+$`base::RealSlicer`
+[1] "sigma1r"
+
+$`base::RealSlicer`
+[1] "tau2pr"
+
+$`base::RealSlicer`
+[1] "kr"
+
+$`bugs::ConjugateNormal`
+[1] "a0r"
+
+$`bugs::ConjugateNormal`
+[1] "a1r"
+
+
+MODEL state_re_2: OK
+$`bugs::ConjugateNormal`
+[1] "z_state[8]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[7]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[6]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[5]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[4]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[3]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[2]"
+
+$`bugs::ConjugateNormal`
+[1] "z_state[1]"
+
+$`bugs::ConjugateNormal`
+[1] "a3r"
+
+$`bugs::ConjugateNormal`
+[1] "a2r"
+
+$`bugs::ConjugateNormal`
+[1] "a3l"
+
+$`bugs::ConjugateNormal`
+[1] "a2l"
+
+$`base::RealSlicer`
+[1] "sigma_state"
+
+$`base::RealSlicer`
+[1] "sigma1l"
+
+$`base::RealSlicer`
+[1] "tau2pl"
+
+$`base::RealSlicer`
+[1] "kl"
+
+$`bugs::ConjugateNormal`
+[1] "a0l"
+
+$`bugs::ConjugateNormal`
+[1] "a1l"
+
+$`base::RealSlicer`
+[1] "sigma1r"
+
+$`base::RealSlicer`
+[1] "tau2pr"
+
+$`base::RealSlicer`
+[1] "kr"
+
+$`bugs::ConjugateNormal`
+[1] "a0r"
+
+$`bugs::ConjugateNormal`
+[1] "a1r"
+
+
+MODEL iid_matched: OK
+$`bugs::ConjugateNormal`
+[1] "a3r"
+
+$`bugs::ConjugateNormal`
+[1] "a2r"
+
+$`bugs::ConjugateNormal`
+[1] "a3l"
+
+$`bugs::ConjugateNormal`
+[1] "a2l"
+
+$`base::RealSlicer`
+[1] "sigma1l"
+
+$`base::RealSlicer`
+[1] "tau2pl"
+
+$`base::RealSlicer`
+[1] "kl"
+
+$`bugs::ConjugateNormal`
+[1] "a0l"
+
+$`bugs::ConjugateNormal`
+[1] "a1l"
+
+$`base::RealSlicer`
+[1] "sigma1r"
+
+$`base::RealSlicer`
+[1] "tau2pr"
+
+$`base::RealSlicer`
+[1] "kr"
+
+$`bugs::ConjugateNormal`
+[1] "a0r"
+
+$`bugs::ConjugateNormal`
+[1] "a1r"
+
+
+MODEL iid_author: OK
+$`bugs::ConjugateNormal`
+[1] "a3r"
+
+$`bugs::ConjugateNormal`
+[1] "a2r"
+
+$`bugs::ConjugateNormal`
+[1] "a3l"
+
+$`bugs::ConjugateNormal`
+[1] "a2l"
+
+$`base::RealSlicer`
+[1] "tau1l"
+
+$`base::RealSlicer`
+[1] "tau2pl"
+
+$`base::RealSlicer`
+[1] "kl"
+
+$`bugs::ConjugateNormal`
+[1] "a0l"
+
+$`bugs::ConjugateNormal`
+[1] "a1l"
+
+$`base::RealSlicer`
+[1] "tau1r"
+
+$`base::RealSlicer`
+[1] "tau2pr"
+
+$`base::RealSlicer`
+[1] "kr"
+
+$`bugs::ConjugateNormal`
+[1] "a0r"
+
+$`bugs::ConjugateNormal`
+[1] "a1r"
+

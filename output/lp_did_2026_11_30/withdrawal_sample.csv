@@ -1,0 +1,133 @@
+cve_ent,cvegeo,municipality,group,eligible,population_fixed,train_observed
+"02","02001","Ensenada","assigned_2020",TRUE,527584,4
+"02","02002","Mexicali","assigned_2020",TRUE,1069676,4
+"02","02003","Tecate","assigned_2020",TRUE,112147,4
+"02","02004","Tijuana","assigned_2020",TRUE,1763197,4
+"02","02005","Playas de Rosarito","assigned_2020",TRUE,105957,4
+"02","02006","San Quintín","never_assigned",FALSE,NA,0
+"02","02007","San Felipe","never_assigned",FALSE,NA,0
+"03","03001","Comondú","assigned_2020",TRUE,81620,4
+"03","03002","Mulegé","assigned_2020",TRUE,66852,4
+"03","03003","La Paz","assigned_2020",TRUE,296751,4
+"03","03008","Los Cabos","assigned_2020",TRUE,321758,4
+"03","03009","Loreto","never_assigned",TRUE,21138,4
+"06","06001","Armería","never_assigned",TRUE,31935,4
+"06","06002","Colima","assigned_2020",TRUE,166773,4
+"06","06003","Comala","never_assigned",TRUE,23606,4
+"06","06004","Coquimatlán","never_assigned",TRUE,21891,4
+"06","06005","Cuauhtémoc","never_assigned",TRUE,32357,4
+"06","06006","Ixtlahuacán","never_assigned",TRUE,5998,4
+"06","06007","Manzanillo","assigned_2020",TRUE,199691,4
+"06","06008","Minatitlán","never_assigned",TRUE,9536,4
+"06","06009","Tecomán","assigned_2020",TRUE,132639,4
+"06","06010","Villa de Álvarez","assigned_2020",TRUE,148416,4
+"09","09002","Azcapotzalco","assigned_2020",FALSE,409860,0
+"09","09003","Coyoacán","assigned_2020",FALSE,623683,0
+"09","09004","Cuajimalpa de Morelos","assigned_2020",FALSE,199380,0
+"09","09005","Gustavo A. Madero","assigned_2020",FALSE,1180729,0
+"09","09006","Iztacalco","assigned_2020",FALSE,394448,0
+"09","09007","Iztapalapa","assigned_2020",FALSE,1823468,0
+"09","09008","La Magdalena Contreras","assigned_2020",FALSE,245375,0
+"09","09009","Milpa Alta","assigned_2020",FALSE,139035,0
+"09","09010","Álvaro Obregón","assigned_2020",FALSE,755620,0
+"09","09011","Tláhuac","assigned_2020",FALSE,367406,0
+"09","09012","Tlalpan","assigned_2020",FALSE,681728,0
+"09","09013","Xochimilco","assigned_2020",FALSE,419426,0
+"09","09014","Benito Juárez","assigned_2020",FALSE,430354,0
+"09","09015","Cuauhtémoc","assigned_2020",FALSE,547703,0
+"09","09016","Miguel Hidalgo","assigned_2020",FALSE,378708,0
+"09","09017","Venustiano Carranza","assigned_2020",FALSE,434290,0
+"11","11001","Abasolo","past_only",FALSE,94843,4
+"11","11002","Acámbaro","assigned_2020",TRUE,118172,4
+"11","11003","San Miguel de Allende","assigned_2020",TRUE,181232,4
+"11","11004","Apaseo el Alto","past_only",FALSE,71665,4
+"11","11005","Apaseo el Grande","assigned_2020",TRUE,97922,4
+"11","11006","Atarjea","never_assigned",TRUE,5536,4
+"11","11007","Celaya","assigned_2020",TRUE,526166,4
+"11","11008","Manuel Doblado","never_assigned",TRUE,40360,4
+"11","11009","Comonfort","past_only",FALSE,86525,4
+"11","11010","Coroneo","never_assigned",FALSE,12896,3
+"11","11011","Cortazar","assigned_2020",TRUE,100521,4
+"11","11012","Cuerámaro","never_assigned",TRUE,29733,4
+"11","11013","Doctor Mora","never_assigned",TRUE,25441,4
+"11","11014","Dolores Hidalgo Cuna de la Independencia Nacional","assigned_2020",TRUE,159882,4
+"11","11015","Guanajuato","assigned_2020",TRUE,196104,4
+"11","11016","Huanímaro","never_assigned",TRUE,22442,4
+"11","11017","Irapuato","assigned_2020",TRUE,604778,4
+"11","11018","Jaral del Progreso","never_assigned",TRUE,40743,4
+"11","11019","Jerécuaro","never_assigned",TRUE,51244,4
+"11","11020","León","assigned_2020",TRUE,1663404,4
+"11","11021","Moroleón","past_only",FALSE,53960,4
+"11","11022","Ocampo","never_assigned",TRUE,24587,4
+"11","11023","Pénjamo","assigned_2020",TRUE,159111,4
+"11","11024","Pueblo Nuevo","never_assigned",TRUE,12493,4
+"11","11025","Purísima del Rincón","past_only",FALSE,84709,4
+"11","11026","Romita","never_assigned",TRUE,62193,4
+"11","11027","Salamanca","assigned_2020",TRUE,290737,4
+"11","11028","Salvatierra","assigned_2020",TRUE,106199,4
+"11","11029","San Diego de la Unión","never_assigned",FALSE,41274,3
+"11","11030","San Felipe","assigned_2020",TRUE,117537,4
+"11","11031","San Francisco del Rincón","assigned_2020",TRUE,125119,4
+"11","11032","San José de Iturbide","past_only",FALSE,82620,4
+"11","11033","San Luis de la Paz","assigned_2020",TRUE,126739,4
+"11","11034","Santa Catarina","never_assigned",TRUE,5542,4
+"11","11035","Santa Cruz de Juventino Rosas","never_assigned",TRUE,87900,4
+"11","11036","Santiago Maravatío","never_assigned",TRUE,7255,4
+"11","11037","Silao de la Victoria","assigned_2020",TRUE,198812,4
+"11","11038","Tarandacuao","never_assigned",TRUE,12849,4
+"11","11039","Tarimoro","never_assigned",TRUE,36430,4
+"11","11040","Tierra Blanca","never_assigned",TRUE,20053,4
+"11","11041","Uriangato","past_only",FALSE,66580,4
+"11","11042","Valle de Santiago","assigned_2020",TRUE,151925,4
+"11","11043","Victoria","never_assigned",TRUE,21378,4
+"11","11044","Villagrán","past_only",FALSE,62371,4
+"11","11045","Xichú","never_assigned",TRUE,12205,4
+"11","11046","Yuriria","never_assigned",TRUE,73531,4
+"23","23001","Cozumel","assigned_2020",TRUE,98713,4
+"23","23002","Felipe Carrillo Puerto","past_only",FALSE,91010,4
+"23","23003","Isla Mujeres","past_only",FALSE,22307,4
+"23","23004","Othón P. Blanco","assigned_2020",TRUE,260945,4
+"23","23005","Benito Juárez","assigned_2020",TRUE,825647,4
+"23","23006","José María Morelos","past_only",FALSE,41962,4
+"23","23007","Lázaro Cárdenas","past_only",FALSE,30678,4
+"23","23008","Playa del Carmen","assigned_2020",TRUE,233341,4
+"23","23009","Tulum","past_only",FALSE,36012,4
+"23","23010","Bacalar","never_assigned",TRUE,43926,4
+"23","23011","Puerto Morelos","never_assigned",FALSE,NA,0
+"25","25001","Ahome","assigned_2020",TRUE,476240,4
+"25","25002","Angostura","never_assigned",TRUE,50111,4
+"25","25003","Badiraguato","never_assigned",TRUE,32057,4
+"25","25004","Concordia","never_assigned",TRUE,29270,4
+"25","25005","Cosalá","never_assigned",TRUE,17215,4
+"25","25006","Culiacán","assigned_2020",TRUE,955340,4
+"25","25007","Choix","never_assigned",TRUE,34467,4
+"25","25008","Elota","past_only",FALSE,58770,4
+"25","25009","Escuinapa","never_assigned",TRUE,62109,4
+"25","25010","El Fuerte","assigned_2020",TRUE,107393,4
+"25","25011","Guasave","assigned_2020",TRUE,313977,4
+"25","25012","Mazatlán","assigned_2020",TRUE,527505,4
+"25","25013","Mocorito","past_only",FALSE,48098,4
+"25","25014","Rosario","never_assigned",TRUE,56477,4
+"25","25015","Salvador Alvarado","past_only",FALSE,86399,4
+"25","25016","San Ignacio","never_assigned",TRUE,22369,4
+"25","25017","Sinaloa","never_assigned",TRUE,94317,4
+"25","25018","Navolato","assigned_2020",TRUE,158898,4
+"25","25019","Eldorado","never_assigned",FALSE,NA,0
+"25","25020","Juan José Ríos","never_assigned",FALSE,NA,0
+"27","27001","Balancán","past_only",FALSE,63743,4
+"27","27002","Cárdenas","assigned_2020",TRUE,273605,4
+"27","27003","Centla","assigned_2020",TRUE,116653,4
+"27","27004","Centro","assigned_2020",TRUE,731028,4
+"27","27005","Comalcalco","assigned_2020",TRUE,215303,4
+"27","27006","Cunduacán","assigned_2020",FALSE,146380,3
+"27","27007","Emiliano Zapata","past_only",FALSE,32691,4
+"27","27008","Huimanguillo","assigned_2020",TRUE,198847,4
+"27","27009","Jalapa","past_only",FALSE,40857,4
+"27","27010","Jalpa de Méndez","past_only",FALSE,93213,4
+"27","27011","Jonuta","past_only",FALSE,32586,4
+"27","27012","Macuspana","assigned_2020",TRUE,175315,4
+"27","27013","Nacajuca","assigned_2020",TRUE,146592,4
+"27","27014","Paraíso","assigned_2020",TRUE,100672,4
+"27","27015","Tacotalpa","never_assigned",TRUE,51639,4
+"27","27016","Teapa","assigned_2020",TRUE,61796,4
+"27","27017","Tenosique","assigned_2020",TRUE,63452,4

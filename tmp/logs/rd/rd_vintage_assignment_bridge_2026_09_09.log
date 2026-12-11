@@ -1,0 +1,29 @@
+Datos/processed/diagnostics/rd_vintage_assignment_bridge_2026_09_09.csv
+Datos/processed/diagnostics/rd_vintage_assignment_bridge_2026_09_09_summary.csv
+Datos/processed/diagnostics/rd_vintage_assignment_bridge_2026_09_09_cross.csv
+Datos/processed/diagnostics/rd_vintage_assignment_bridge_2026_09_09_support.csv
+Datos/processed/diagnostics/rd_vintage_assignment_bridge_2026_09_09_sources.csv
+PASS: 2457 municipalities, four population series, assignment contracts, two-order decomposition; no outcomes read.
+{'score_year': 2020, 'h_population': 30000, 'measure': 'population_rule_switch', 'n': 143, 'down': 3, 'unchanged': 134, 'up': 6}
+{'score_year': 2020, 'h_population': 30000, 'measure': 'growth_threshold_switch_old_vintage', 'n': 143, 'down': 0, 'unchanged': 141, 'up': 2}
+{'score_year': 2020, 'h_population': 30000, 'measure': 'revision_threshold_switch_at_2019', 'n': 143, 'down': 5, 'unchanged': 132, 'up': 6}
+{'score_year': 2020, 'h_population': 30000, 'measure': 'revision_threshold_switch_at_2018', 'n': 143, 'down': 3, 'unchanged': 138, 'up': 2}
+{'score_year': 2020, 'h_population': 30000, 'measure': 'growth_threshold_switch_new_vintage', 'n': 143, 'down': 0, 'unchanged': 139, 'up': 4}
+{'score_year': 2020, 'h_population': 30000, 'measure': 'receipt_change', 'n': 143, 'down': 5, 'unchanged': 110, 'up': 28}
+{'score_year': 2020, 'h_population': 'full_universe', 'measure': 'population_rule_switch', 'n': 2457, 'down': 3, 'unchanged': 2447, 'up': 7}
+{'score_year': 2020, 'h_population': 'full_universe', 'measure': 'growth_threshold_switch_old_vintage', 'n': 2457, 'down': 0, 'unchanged': 2455, 'up': 2}
+{'score_year': 2020, 'h_population': 'full_universe', 'measure': 'revision_threshold_switch_at_2019', 'n': 2457, 'down': 5, 'unchanged': 2445, 'up': 7}
+{'score_year': 2020, 'h_population': 'full_universe', 'measure': 'revision_threshold_switch_at_2018', 'n': 2457, 'down': 3, 'unchanged': 2451, 'up': 3}
+{'score_year': 2020, 'h_population': 'full_universe', 'measure': 'growth_threshold_switch_new_vintage', 'n': 2457, 'down': 0, 'unchanged': 2453, 'up': 4}
+{'score_year': 2020, 'h_population': 'full_universe', 'measure': 'receipt_change', 'n': 2457, 'down': 10, 'unchanged': 2403, 'up': 44}
+Population-component switches:
+{'cvegeo': '05027', 'municipality_name': 'Ramos Arizpe', 'state_name': 'Coahuila de Zaragoza', 'population_rule_switch': 1, 'receipt_2019': 0, 'receipt_2020': 1, 'growth_threshold_switch_old_vintage': 0, 'revision_threshold_switch_at_2019': 1, 'running_rule_2020': 825.0}
+{'cvegeo': '11011', 'municipality_name': 'Cortazar', 'state_name': 'Guanajuato', 'population_rule_switch': 1, 'receipt_2019': 0, 'receipt_2020': 1, 'growth_threshold_switch_old_vintage': 0, 'revision_threshold_switch_at_2019': 1, 'running_rule_2020': 521.0}
+{'cvegeo': '15045', 'municipality_name': 'Jilotepec', 'state_name': 'México', 'population_rule_switch': -1, 'receipt_2019': 1, 'receipt_2020': 1, 'growth_threshold_switch_old_vintage': 0, 'revision_threshold_switch_at_2019': -1, 'running_rule_2020': -6248.0}
+{'cvegeo': '15108', 'municipality_name': 'Tultepec', 'state_name': 'México', 'population_rule_switch': 1, 'receipt_2019': 0, 'receipt_2020': 1, 'growth_threshold_switch_old_vintage': 0, 'revision_threshold_switch_at_2019': 1, 'running_rule_2020': 58680.0}
+{'cvegeo': '15124', 'municipality_name': 'San José del Rincón', 'state_name': 'México', 'population_rule_switch': -1, 'receipt_2019': 1, 'receipt_2020': 0, 'growth_threshold_switch_old_vintage': 0, 'revision_threshold_switch_at_2019': -1, 'running_rule_2020': -1769.0}
+{'cvegeo': '17008', 'municipality_name': 'Emiliano Zapata', 'state_name': 'Morelos', 'population_rule_switch': 1, 'receipt_2019': 0, 'receipt_2020': 1, 'growth_threshold_switch_old_vintage': 0, 'revision_threshold_switch_at_2019': 1, 'running_rule_2020': 4829.0}
+{'cvegeo': '19041', 'municipality_name': 'Pesquería', 'state_name': 'Nuevo León', 'population_rule_switch': 1, 'receipt_2019': 0, 'receipt_2020': 1, 'growth_threshold_switch_old_vintage': 0, 'revision_threshold_switch_at_2019': 1, 'running_rule_2020': 8796.0}
+{'cvegeo': '24037', 'municipality_name': 'Tamazunchale', 'state_name': 'San Luis Potosí', 'population_rule_switch': -1, 'receipt_2019': 1, 'receipt_2020': 0, 'growth_threshold_switch_old_vintage': 0, 'revision_threshold_switch_at_2019': -1, 'running_rule_2020': -402.0}
+{'cvegeo': '27014', 'municipality_name': 'Paraíso', 'state_name': 'Tabasco', 'population_rule_switch': 1, 'receipt_2019': 1, 'receipt_2020': 1, 'growth_threshold_switch_old_vintage': 0, 'revision_threshold_switch_at_2019': 1, 'running_rule_2020': 672.0}
+{'cvegeo': '30175', 'municipality_name': 'Tihuatlán', 'state_name': 'Veracruz de Ignacio de la Llave', 'population_rule_switch': 1, 'receipt_2019': 0, 'receipt_2020': 1, 'growth_threshold_switch_old_vintage': 0, 'revision_threshold_switch_at_2019': 1, 'running_rule_2020': 234.0}

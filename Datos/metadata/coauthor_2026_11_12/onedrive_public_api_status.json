@@ -1,0 +1,8 @@
+{
+  "http_status": 503,
+  "reason": "RequestQueueFull for Global API Queue:",
+  "authentication": "none",
+  "cookies": false,
+  "request_route": "GET https://api.onedrive.com/v1.0/shares/<encoded-original-sharing-link>/driveItem?$expand=children",
+  "attempts_at_this_route": 2
+}

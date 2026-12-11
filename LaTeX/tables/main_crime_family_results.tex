@@ -1,0 +1,26 @@
+\begin{table}[H]
+\centering
+\caption{Recorded-crime outcome family using direct 2020 FORTASEG loss}
+\label{tab:crime-family-results}
+\small
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{1.55in}>{\raggedright\arraybackslash}p{1.15in}rrrrr}
+\toprule
+Outcome & Family & Est. & Std. est. & \(p\) & BH \(q\) & Pre-trend \(p\) \\
+\midrule
+Femicide records & Lethal violence & -0.006 & -0.002 & 0.825 & 0.825 & 0.842 \\
+Homicide deaths by occurrence & Lethal violence & -0.231 & -0.006 & 0.755 & 0.825 & 0.004 \\
+Intentional homicide records & Lethal violence & -0.618 & -0.019 & 0.319 & 0.426 & 0.013 \\
+Vehicle theft records & Property crime & -15.642 & -0.183 & $<0.001$ & $<0.001$ & $<0.001$ \\
+Extortion records & Reported crime & 0.343 & 0.053 & 0.016 & 0.042 & 0.006 \\
+Kidnapping records & Reported crime & -0.093 & -0.033 & 0.034 & 0.069 & 0.136 \\
+Recorded retail-drug offenses & Enforcement-sensitive & 4.836 & 0.114 & 0.001 & 0.005 & 0.326 \\
+Total recorded offenses & All recorded crime & -15.253 & -0.023 & 0.182 & 0.292 & $<0.001$ \\
+\bottomrule
+\end{tabular}
+\vspace{0.35em}
+\begin{minipage}{0.96\textwidth}
+\footnotesize
+Notes: Each row estimates the preferred direct-loss DID for one recorded-crime outcome rate per 100,000 residents. The standardized estimate divides the raw coefficient by the pre-2021 standard deviation of the outcome in the direct-loss sample. BH \(q\)-values apply the Benjamini-Hochberg adjustment across the displayed crime-family outcomes. Business robbery records were attempted but are not displayed because the current panel variable is constant and cannot be estimated with fixed effects. All models include municipality and state-year fixed effects with municipality-clustered standard errors.
+\end{minipage}
+\end{table}

@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Exploratory heterogeneous-slopes withdrawal pilot}
+\label{tab:wooldridge-pilot}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+Outcome & Municipalities & Recipients & Contrast & WCR 95\% CI & WCR $p$ & Holm $p$ & Pretrend $p$ \\
+\midrule
+Recorded retail-drug offenses & 1970 & 258 & 6.999 & [-2.410, 17.248] & 0.1393 & 0.1393 & 0.1959 \\
+Public security spending & 1673 & 247 & -0.560 & [-1.011, -0.081] & 0.0275 & 0.0550 & 0.0305 \\
+\bottomrule
+\end{tabular}}
+\begin{minipage}{0.98\textwidth}\footnotesize
+Contrast: mean 2021--2024 minus mean 2017--2020, averaged over retained recipients. Spending is in log points; drug-offense records are rates per 100,000. All models retain the same outcome-specific balanced panel and complete 2015 covariates. Inference: state WCR Webb, 9,999 draws; intervals by test inversion. Holm adjusts across the two outcomes for this contrast. Pretrend is the restricted joint max-$|t|$ test of the three recipient-average leads. Population overlap is severely limited. These conditional contrasts require assumptions on counterfactual continuation and selection on gains for causal interpretation.
+\end{minipage}
+\end{table}

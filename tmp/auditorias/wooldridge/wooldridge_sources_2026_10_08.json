@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "contrastes-referencia",
+      "title": "Contrastes del modelo de pendientes heterogéneas",
+      "queries": [
+        {
+          "id": "resumenes-wcr",
+          "source": {
+            "filters": [
+              "Periodo: 2017–2024",
+              "Receptores: asignación FORTASEG2020 positiva",
+              "Comparación: nunca receptores2016–2020",
+              "Covariables2015: población, marginación e ingreso real per cápita completos"
+            ],
+            "caveats": [
+              "La exposición mide asignación; no acredita ministración ni ejecución.",
+              "Los contrastes dependen de un contrafactual de continuación del paquete2020 y de supuestos de selección sobre ganancias."
+            ],
+            "label": "Estimaciones reproducibles del piloto",
+            "files": [
+              {
+                "label": "Datos/processed/models/wooldridge_pilot_estimates.csv"
+              },
+              {
+                "label": "Codigo/04_analysis/69_wooldridge_heterogeneous_slopes_pilot.R"
+              }
+            ],
+            "metricDefinitions": [
+              {
+                "label": "Contraste entre ventanas",
+                "definition": "El contraste entre ventanas es la media2021–2024 menos la media2017–2020, estandarizada sobre los receptores retenidos."
+              },
+              {
+                "label": "Intervalos",
+                "definition": "Los intervalos95% usan inversión de pruebas wild cluster estatales con multiplicadores Webb y9999 réplicas."
+              }
+            ]
+          },
+          "reportingPeriod": "Pre2017–2020; post2021–2024",
+          "rows": [
+            {
+              "outcome_id": "security_spending",
+              "contrast": "post_average_vs_2020",
+              "estimate": -1.05933728283438,
+              "wild_ci_low": -1.99990734421766,
+              "wild_ci_high": -0.211632572191439,
+              "wild_p": 0.0178017801780178,
+              "holm_two_outcomes": 0.0198019801980198
+            },
+            {
+              "outcome_id": "security_spending",
+              "contrast": "post_minus_pre",
+              "estimate": -0.560438321611149,
+              "wild_ci_low": -1.01074698294312,
+              "wild_ci_high": -0.0810957701572856,
+              "wild_p": 0.0275027502750275,
+              "holm_two_outcomes": 0.055005500550055
+            },
+            {
+              "outcome_id": "narcomenudeo",
+              "contrast": "post_average_vs_2020",
+              "estimate": 10.0758160957337,
+              "wild_ci_low": 2.8074643675279,
+              "wild_ci_high": 18.0851890243388,
+              "wild_p": 0.0099009900990099,
+              "holm_two_outcomes": 0.0198019801980198
+            },
+            {
+              "outcome_id": "narcomenudeo",
+              "contrast": "post_minus_pre",
+              "estimate": 6.99916995796534,
+              "wild_ci_low": -2.40958816542166,
+              "wild_ci_high": 17.2479715448745,
+              "wild_p": 0.139313931393139,
+              "holm_two_outcomes": 0.139313931393139
+            }
+          ],
+          "columns": [
+            "outcome_id",
+            "contrast",
+            "estimate",
+            "wild_ci_low",
+            "wild_ci_high",
+            "wild_p",
+            "holm_two_outcomes"
+          ]
+        },
+        {
+          "id": "diagnosticos-previos",
+          "source": {
+            "label": "Pruebas conjuntas previas",
+            "files": [
+              {
+                "label": "Datos/processed/models/wooldridge_pilot_pretrend_tests.csv"
+              }
+            ],
+            "metricDefinitions": [
+              {
+                "label": "Prueba previa",
+                "definition": "La prueba restringida max-t evalúa conjuntamente los tres contrastes promedio2017–2019 relativos a2020."
+              }
+            ],
+            "caveats": [
+              "No rechazar una prueba previa no demuestra identificación causal."
+            ]
+          },
+          "rows": [
+            {
+              "outcome_id": "security_spending",
+              "wild_p": 0.0305
+            },
+            {
+              "outcome_id": "narcomenudeo",
+              "wild_p": 0.1959
+            }
+          ],
+          "columns": [
+            "outcome_id",
+            "wild_p"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soporte-poblacional",
+      "title": "Soporte para comparar receptores con controles",
+      "queries": [
+        {
+          "id": "extrapolacion",
+          "source": {
+            "label": "Auditoría del soporte poblacional",
+            "files": [
+              {
+                "label": "Datos/processed/models/wooldridge_pilot_covariate_support.csv"
+              },
+              {
+                "label": "Datos/processed/models/wooldridge_pilot_sample_summary.csv"
+              }
+            ],
+            "filters": [
+              "Periodo: 2017–2024",
+              "Receptores: asignación FORTASEG2020 positiva",
+              "Comparación: nunca receptores2016–2020",
+              "Covariables2015: población, marginación e ingreso real per cápita completos"
+            ],
+            "caveats": [
+              "Los conteos fuera del rango estatal excluyen los receptores que carecen de controles en su estado.",
+              "La estimación sobre receptores mayores que todos los controles exige extrapolación funcional."
+            ]
+          },
+          "rows": [
+            {
+              "outcome_id": "security_spending",
+              "receptores": 247,
+              "fuera_rango_nacional": 215,
+              "fuera_rango_estatal": 223,
+              "sin_controles_estatales": 13
+            },
+            {
+              "outcome_id": "narcomenudeo",
+              "receptores": 258,
+              "fuera_rango_nacional": 221,
+              "fuera_rango_estatal": 240,
+              "sin_controles_estatales": 5
+            }
+          ],
+          "columns": [
+            "outcome_id",
+            "receptores",
+            "fuera_rango_nacional",
+            "fuera_rango_estatal",
+            "sin_controles_estatales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verificacion",
+      "title": "Validaciones ejecutadas y protección de fuentes",
+      "queries": [
+        {
+          "id": "oracles",
+          "source": {
+            "label": "Pruebas independientes ejecutadas",
+            "files": [
+              {
+                "label": "Codigo/tests/11_validate_wooldridge_pilot.R"
+              },
+              {
+                "label": "Codigo/tests/10_validate_wooldridge_wild_pretrend.R"
+              },
+              {
+                "label": "Datos/metadata/wooldridge_protected_files_2026_10_08.json"
+              }
+            ],
+            "caveats": [
+              "Las validaciones numéricas y de archivos no prueban los supuestos identificadores."
+            ]
+          },
+          "rows": [
+            {
+              "comprobacion": "Piloto independiente",
+              "aprobadas": 563,
+              "total": 563
+            },
+            {
+              "comprobacion": "WCR sintético",
+              "aprobadas": 44,
+              "total": 44
+            },
+            {
+              "comprobacion": "Archivos previos intactos",
+              "aprobadas": 288,
+              "total": 288
+            }
+          ],
+          "columns": [
+            "comprobacion",
+            "aprobadas",
+            "total"
+          ]
+        }
+      ]
+    }
+  ]
+}

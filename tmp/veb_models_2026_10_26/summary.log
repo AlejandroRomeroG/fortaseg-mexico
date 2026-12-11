@@ -1,0 +1,50 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: fixest
+Loading required package: fwildclusterboot
+
+Please cite as: 
+
+ Fischer & Roodman. (2021). fwildclusterboot: Fast Wild Cluster.
+ Bootstrap Inference for Linear Regression Models.
+ Available from https://cran.r-project.org/package=fwildclusterboot/.
+Loading required package: dqrng
+Loading required package: contdid
+Loading required package: rdrobust
+Loading required package: jsonlite
+Loading required package: digest
+                       outcome     family      estimate       ci_low
+                        <char>     <char>         <num>        <num>
+ 1:              mayor_attacks Wooldridge  0.0043475148 -0.001807521
+ 2:              mayor_attacks   CGBS_CCK  0.0015972524 -0.001749645
+ 3:              mayor_attacks         RD -0.0052304398 -0.016312944
+ 4:              mayor_murders Wooldridge  0.0035471456 -0.001262077
+ 5:              mayor_murders   CGBS_CCK  0.0002433801 -0.001445698
+ 6:              mayor_murders         RD -0.0052304398 -0.016312944
+ 7:       all_political_events Wooldridge  0.3381459728  0.121221290
+ 8:       all_political_events   CGBS_CCK  0.5151533332  0.346827919
+ 9:       all_political_events         RD -0.3264939899 -0.927021265
+10: mayor_attacks_any_category Wooldridge  0.0013296513 -0.001905117
+11: mayor_attacks_any_category   CGBS_CCK  0.0002079107 -0.004267447
+12: mayor_attacks_any_category         RD -0.0052304398 -0.016312944
+        ci_high      p_value     wild_p p_holm_primary_12
+          <num>        <num>      <num>             <num>
+ 1: 0.010502550 1.595137e-01 0.47684768      1.000000e+00
+ 2: 0.004944150 3.496023e-01         NA      1.000000e+00
+ 3: 0.005852065 3.549585e-01         NA      1.000000e+00
+ 4: 0.008356368 1.424428e-01 0.46774677      1.000000e+00
+ 5: 0.001932459 7.776276e-01         NA      1.000000e+00
+ 6: 0.005852065 3.549585e-01         NA      1.000000e+00
+ 7: 0.555070656 3.378896e-03 0.00770077      8.470847e-02
+ 8: 0.683478748 1.992798e-09         NA      2.391358e-08
+ 9: 0.274033285 2.866086e-01         NA      1.000000e+00
+10: 0.004564420 4.078425e-01 0.36543654      1.000000e+00
+11: 0.004683268 9.274500e-01         NA      1.000000e+00
+12: 0.005852065 3.549585e-01         NA      1.000000e+00

@@ -1,0 +1,237 @@
+[
+  {
+    "file": "cngmd2025_program.html",
+    "url": "https://www.inegi.org.mx/programas/cngmd/2025/",
+    "final_url": "https://www.inegi.org.mx/programas/cngmd/2025/",
+    "status": 200,
+    "content_type": "text/html",
+    "bytes": 4045,
+    "sha256": "bcec03c2f39cda7adc7d8af3a5742a2d7a52db6488998fd04c28ae82cdcf47b1"
+  },
+  {
+    "file": "cngmd2025_rnm_catalog.html",
+    "url": "https://www.inegi.org.mx/rnm/index.php/catalog/1151",
+    "final_url": "https://www.inegi.org.mx/rnm/index.php/catalog/1151",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 157675,
+    "sha256": "1b7b98b69867c3f29a290c209026c99bf05582988f3197e28952160dcd2d5ca6"
+  },
+  {
+    "file": "cngmd2025_rnm_dictionary.html",
+    "url": "https://www.inegi.org.mx/rnm/index.php/catalog/1151/data-dictionary",
+    "final_url": "https://www.inegi.org.mx/rnm/index.php/catalog/1151/data-dictionary",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 850167,
+    "sha256": "8a3d0ecf93cf7d8886e62c480784957b40f8dbd7ee0f000e9db49f291fdfc52e"
+  },
+  {
+    "file": "cngmd2025_rnm_materials.html",
+    "url": "https://www.inegi.org.mx/rnm/index.php/catalog/1151/related-materials",
+    "final_url": "https://www.inegi.org.mx/rnm/index.php/catalog/1151/related-materials",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 328954,
+    "sha256": "743e0028c2b8ea5ad1af1b9341924eb0cfe71071504cfa8b21a57309e289e752"
+  },
+  {
+    "file": "cngmd2025_m3s1_questionnaire.pdf",
+    "url": "https://inegi.org.mx/contenidos/programas/cngmd/2025/doc/cngmd_2025_m3s1.pdf",
+    "final_url": "https://inegi.org.mx/contenidos/programas/cngmd/2025/doc/cngmd_2025_m3s1.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 4067980,
+    "sha256": "59706a6eb49f10ccf963127c1b5ab3052d37022b469dba9f07c410058dc26bf3"
+  },
+  {
+    "file": "cngmd2025_pestanadata_current.js",
+    "url": "https://www.inegi.org.mx/programas/cngmd/2025/data/pestana/pestanadata.js",
+    "final_url": "https://www.inegi.org.mx/programas/cngmd/2025/data/pestana/pestanadata.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "bytes": 1997,
+    "sha256": "2e00ce94345be5c425c53fff0250933db8b50ab4e733564bec26c25d89cd5e86"
+  },
+  {
+    "file": "inegi_descargaMasivaV2_current.js",
+    "url": "https://www.inegi.org.mx/componentes/descargaMasiva/js/descargaMasivaV2.min.js",
+    "final_url": "https://www.inegi.org.mx/componentes/descargaMasiva/js/descargaMasivaV2.min.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "bytes": 94469,
+    "sha256": "ea5672bdee832fa1cb5e2d7134b310574564b5a1b1d174ef662e76f8e0d0053e"
+  },
+  {
+    "file": "cngmd2025_rnm_P124.html",
+    "url": "https://www.inegi.org.mx/rnm/index.php/catalog/1151/data-dictionary/F808?file_name=M3S1P124",
+    "final_url": "https://www.inegi.org.mx/rnm/index.php/catalog/1151/data-dictionary/F808?file_name=M3S1P124",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "bytes": 238988,
+    "sha256": "330b9d359767e87db6edf1002888dd8249d281814d97916d26eea5edc181e649"
+  },
+  {
+    "file": "cngmd2025_open_data_api.json",
+    "url": "https://www.inegi.org.mx/app/api/descarga/componente/descargamasiva/lista/archivoscompaginacion?tema=0&subtema=0&areaGeografica=0&proyecto=3430&anio=0&tipodocto=12&agrupacion=VG9kYXM%3D&idBiinegi=0&desde=1&hasta=1000&textoBuscar=&ordenar=orden&ingles=0&datosAbiertos=0&orden=",
+    "final_url": "https://www.inegi.org.mx/app/api/descarga/componente/descargamasiva/lista/archivoscompaginacion?tema=0&subtema=0&areaGeografica=0&proyecto=3430&anio=0&tipodocto=12&agrupacion=VG9kYXM%3D&idBiinegi=0&desde=1&hasta=1000&textoBuscar=&ordenar=orden&ingles=0&datosAbiertos=0&orden=",
+    "status": 200,
+    "content_type": "application/json",
+    "bytes": 77,
+    "sha256": "9d00ad96d41ac85965d1b70f3cfa558a98cc9dca16736a3d6ba3e53c551c8a40"
+  },
+  {
+    "file": "cngmd2025_open_data_api_biinegi3430.json",
+    "url": "https://www.inegi.org.mx/app/api/descarga/componente/descargamasiva/lista/archivoscompaginacion?tema=0&subtema=0&areaGeografica=0&proyecto=0&anio=0&tipodocto=12&agrupacion=VG9kYXM%3D&idBiinegi=3430&desde=1&hasta=1000&textoBuscar=&ordenar=orden&ingles=0&datosAbiertos=0&orden=",
+    "final_url": "https://www.inegi.org.mx/app/api/descarga/componente/descargamasiva/lista/archivoscompaginacion?tema=0&subtema=0&areaGeografica=0&proyecto=0&anio=0&tipodocto=12&agrupacion=VG9kYXM%3D&idBiinegi=3430&desde=1&hasta=1000&textoBuscar=&ordenar=orden&ingles=0&datosAbiertos=0&orden=",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 65032,
+    "sha256": "31dfeaf2250f694327e743f7207b3ff018268bb6cd10b9981f5ef19eb6ce171e"
+  },
+  {
+    "file": "conjunto_de_datos_aplicabilidad_m3s1_cngmd2025_csv.zip",
+    "url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2025/datosabiertos/conjunto_de_datos_aplicabilidad_m3s1_cngmd2025_csv.zip",
+    "final_url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2025/datosabiertos/conjunto_de_datos_aplicabilidad_m3s1_cngmd2025_csv.zip",
+    "status": 200,
+    "content_type": "application/x-zip-compressed",
+    "bytes": 1945251,
+    "sha256": "8c79f0b41400a1306a64e5e7dcfe123994f81314c7e01c43e3ef0519326fdd22",
+    "source_api_id": "3643764",
+    "zip_member_count": 20,
+    "zip_test_error": null
+  },
+  {
+    "file": "conjunto_de_datos_estruc_orga_infra_sp_cngmd2025_csv.zip",
+    "url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2025/datosabiertos/conjunto_de_datos_estruc_orga_infra_sp_cngmd2025_csv.zip",
+    "final_url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2025/datosabiertos/conjunto_de_datos_estruc_orga_infra_sp_cngmd2025_csv.zip",
+    "status": 200,
+    "content_type": "application/x-zip-compressed",
+    "bytes": 5116479,
+    "sha256": "4a8af2912f06cf2bf427b0bcb8612e75cbb5c047ccf59d79b7d4fbb3ee4f8abd",
+    "source_api_id": "3643765",
+    "zip_member_count": 65,
+    "zip_test_error": null
+  },
+  {
+    "file": "conjunto_de_datos_rec_huma_sp_cngmd2025_csv.zip",
+    "url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2025/datosabiertos/conjunto_de_datos_rec_huma_sp_cngmd2025_csv.zip",
+    "final_url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2025/datosabiertos/conjunto_de_datos_rec_huma_sp_cngmd2025_csv.zip",
+    "status": 200,
+    "content_type": "application/x-zip-compressed",
+    "bytes": 9928948,
+    "sha256": "331f50607e44ca96ff0223c2d316b3d090a547e9bddb4374f1bef50710212176",
+    "source_api_id": "3643766",
+    "zip_member_count": 57,
+    "zip_test_error": null
+  },
+  {
+    "file": "conjunto_de_datos_fortalec_polic_cngmd2025_csv.zip",
+    "url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2025/datosabiertos/conjunto_de_datos_fortalec_polic_cngmd2025_csv.zip",
+    "final_url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2025/datosabiertos/conjunto_de_datos_fortalec_polic_cngmd2025_csv.zip",
+    "status": 200,
+    "content_type": "application/x-zip-compressed",
+    "bytes": 5314006,
+    "sha256": "29e4b8ed57729f3ce1f00f1a8babee244d0fe16ed47a2e4d54629a61fe93d540",
+    "source_api_id": "3643767",
+    "zip_member_count": 33,
+    "zip_test_error": null
+  },
+  {
+    "file": "conjunto_de_datos_rec_presu_sp_cngmd2025_csv.zip",
+    "url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2025/datosabiertos/conjunto_de_datos_rec_presu_sp_cngmd2025_csv.zip",
+    "final_url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2025/datosabiertos/conjunto_de_datos_rec_presu_sp_cngmd2025_csv.zip",
+    "status": 200,
+    "content_type": "application/x-zip-compressed",
+    "bytes": 2455476,
+    "sha256": "800e44b848f94818354ead373a24d92893276eac2b1680d991ca9cf8da0ecafc",
+    "source_api_id": "3643779",
+    "zip_member_count": 23,
+    "zip_test_error": null
+  },
+  {
+    "file": "edr_microdata_api_current.json",
+    "url": "https://www.inegi.org.mx/app/api/descarga/componente/descargamasiva/lista/archivoscompaginacion?tema=0&subtema=0&areaGeografica=0&proyecto=0&anio=0&tipodocto=4&agrupacion=VG9kYXM%3D&idBiinegi=3358&desde=1&hasta=1000&textoBuscar=&ordenar=orden&ingles=0&datosAbiertos=0&orden=",
+    "final_url": "https://www.inegi.org.mx/app/api/descarga/componente/descargamasiva/lista/archivoscompaginacion?tema=0&subtema=0&areaGeografica=0&proyecto=0&anio=0&tipodocto=4&agrupacion=VG9kYXM%3D&idBiinegi=3358&desde=1&hasta=1000&textoBuscar=&ordenar=orden&ingles=0&datosAbiertos=0&orden=",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 4698,
+    "sha256": "8d8c71bc66fc6d6da77f8774739ff55cc2841d01ab6f4eedf9ff830e4a814db3"
+  },
+  {
+    "file": "cngmd2021_m3s1_questionnaire.pdf",
+    "url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2021/doc/cngmd_2021_m3s1.pdf",
+    "final_url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2021/doc/cngmd_2021_m3s1.pdf",
+    "status": 200,
+    "content_type": "text/html",
+    "bytes": 2263,
+    "sha256": "fed624b555d1816d475bc5533ed9cca2b25539b0bb3891112ee9f871db8446e5",
+    "note": "Not a PDF: HTTP200 text/html. Failed guessed legacy path retained as evidence; use cngmd2021_m3_questionnaire.pdf discovered from official document tree."
+  },
+  {
+    "file": "cngmd2023_m3s1_questionnaire.pdf",
+    "url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2023/doc/cngmd_2023_m3s1.pdf",
+    "final_url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2023/doc/cngmd_2023_m3s1.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 3228424,
+    "sha256": "86b7a4d97510e192ef4ff11ae7e4457ebc7d0b33d34ef9fbb24b51defd76b2a5"
+  },
+  {
+    "file": "cngmd2021_document_tree.json",
+    "url": "https://www.inegi.org.mx/programas/cngmd/2021/data/arbol/arbolData.js",
+    "final_url": "https://www.inegi.org.mx/programas/cngmd/2021/data/arbol/arbolData.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "bytes": 7590,
+    "sha256": "6b3a6020707027663305f4d55cba9f07ac014aff1b7259f3a623df484afcf5d2"
+  },
+  {
+    "file": "cngmd2021_m3_questionnaire.pdf",
+    "url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2021/doc/cngmd_2021_m3.pdf",
+    "final_url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2021/doc/cngmd_2021_m3.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 1833468,
+    "sha256": "adde5c9603e9248fb62b70942ea24c9c093cc4d776b2b3a657c2c4c0be3c1d8e"
+  },
+  {
+    "file": "edr_open_data_api_current.json",
+    "url": "https://www.inegi.org.mx/app/api/descarga/componente/descargamasiva/lista/archivoscompaginacion?tema=0&subtema=0&areaGeografica=0&proyecto=0&anio=0&tipodocto=12&agrupacion=VG9kYXM%3D&idBiinegi=3358&desde=1&hasta=1000&textoBuscar=&ordenar=orden&ingles=0&datosAbiertos=0&orden=",
+    "bytes": 6099,
+    "sha256": "6555505fbe0fd7d9a772bd45f563c5dad281bd1b55986887917743f23b1bbd58",
+    "note": "Downloaded successfully in parallel fetch; request metadata not retained because another URL raised SSL hostname error."
+  },
+  {
+    "file": "edr_current_pestanadata.js",
+    "url": "https://www.inegi.org.mx/programas/edr/data/pestana/pestanadata.js",
+    "bytes": 6125,
+    "sha256": "8a446d7cb0b71460e8aa89883b1646950ee0c91a805d532dee27c4517a46d727",
+    "note": "Downloaded successfully in parallel fetch; request metadata not retained because another URL raised SSL hostname error."
+  },
+  {
+    "file": "edr2025_olap_availability.html",
+    "url": "https://www.inegi.org.mx/sistemas/olap/Proyectos/bd/continuas/mortalidad/MortalidadGeneral.asp",
+    "bytes": 37626,
+    "sha256": "b1b4041e8364e761112b3dc4bdb446eaa29b2dc913f29e9a3d09e6752e040f0f",
+    "note": "Downloaded successfully in parallel fetch; request metadata not retained because another URL raised SSL hostname error."
+  },
+  {
+    "file": "cngmd2019_document_tree.json",
+    "url": "https://www.inegi.org.mx/programas/cngmd/2019/data/arbol/arbolData.js",
+    "final_url": "https://www.inegi.org.mx/programas/cngmd/2019/data/arbol/arbolData.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "bytes": 4883,
+    "sha256": "4ecd643ddf9c09dfa6d448188b5836951f00945505e6dff4ef105107dd0f17d4"
+  },
+  {
+    "file": "cngmd2019_m3_questionnaire.pdf",
+    "url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2019/doc/cngmd_2019_m3.pdf",
+    "final_url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2019/doc/cngmd_2019_m3.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 2925268,
+    "sha256": "fab8446616ea9dcfc629b7528184ec5679e4d06f278afa107ced16b38aa55e62"
+  }
+]

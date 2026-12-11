@@ -1,0 +1,101 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: jsonlite
+Loading required package: rjags
+Loading required package: coda
+Linked to JAGS 4.3.2
+Loaded modules: basemod,bugs
+Loading required package: posterior
+This is posterior version 1.7.0
+
+Attaching package: ‘posterior’
+
+The following objects are masked from ‘package:stats’:
+
+    mad, sd, var
+
+The following objects are masked from ‘package:base’:
+
+    %in%, match
+
+Wrote models/lotta_withdrawal_estimates (30 rows, 24 cols)
+Wrote models/lotta_withdrawal_diagnostics (2584 rows, 12 cols)
+Wrote models/lotta_withdrawal_attempts (74 rows, 17 cols)
+Wrote models/lotta_withdrawal_drift_scenarios (420 rows, 17 cols)
+Wrote models/lotta_withdrawal_ppc (390 rows, 15 cols)
+Summarized 30 of 30 fixed models; all statuses and scenarios retained.
+         outcome_id     model_id        status       median   cri95_low
+             <char>       <char>        <char>        <num>       <num>
+ 1:    security_log   state_re_1     converged  -0.47202858   -1.455750
+ 2:    security_log state_re_0_5     converged  -0.46168038   -1.462581
+ 3:    security_log   state_re_2     converged  -0.48084798   -1.470610
+ 4:    security_log  iid_matched     converged  -0.09709167   -1.216351
+ 5:    security_log   iid_author not_converged   0.02764200   -1.629231
+ 6:     security_pc   state_re_1     converged -20.84807378  -71.566155
+ 7:     security_pc state_re_0_5 not_converged -20.49162650  -70.821779
+ 8:     security_pc   state_re_2     converged -21.15405987  -71.479341
+ 9:     security_pc  iid_matched     converged -11.54683285  -63.704298
+10:     security_pc   iid_author not_converged -17.97060960  -99.569143
+11:  inegi_homicide   state_re_1     converged  -9.35564932  -20.271729
+12:  inegi_homicide state_re_0_5     converged  -9.40972753  -20.362770
+13:  inegi_homicide   state_re_2     converged  -9.34790316  -20.142466
+14:  inegi_homicide  iid_matched     converged  -9.32520814  -20.009254
+15:  inegi_homicide   iid_author not_converged -15.17405804  -29.775806
+16: sesnsp_homicide   state_re_1     converged  -6.60334169  -14.285184
+17: sesnsp_homicide state_re_0_5     converged  -6.64501815  -14.331303
+18: sesnsp_homicide   state_re_2     converged  -6.52806436  -14.244577
+19: sesnsp_homicide  iid_matched     converged  -7.37307329  -15.112815
+20: sesnsp_homicide   iid_author not_converged -11.16759826  -21.062323
+21:     total_crime   state_re_1 not_converged  21.46161242 -110.932142
+22:     total_crime state_re_0_5 not_converged  22.34090662 -110.346875
+23:     total_crime   state_re_2 not_converged  20.57591717 -111.989637
+24:     total_crime  iid_matched not_converged  53.64000385 -112.845341
+25:     total_crime   iid_author not_converged  16.21816244 -195.985088
+26:    narcomenudeo   state_re_1 not_converged  13.04220030  -16.186929
+27:    narcomenudeo state_re_0_5 not_converged  13.06036199  -16.163463
+28:    narcomenudeo   state_re_2 not_converged  12.76045413  -16.270589
+29:    narcomenudeo  iid_matched not_converged  11.18786304  -19.615254
+30:    narcomenudeo   iid_author not_converged  -8.30513312  -54.849445
+         outcome_id     model_id        status       median   cri95_low
+             <char>       <char>        <char>        <num>       <num>
+     cri95_high cri_family_low cri_family_high probability_positive
+          <num>          <num>           <num>                <num>
+ 1:   0.5035239      -1.809814       0.8451946           0.17093125
+ 2:   0.5226906      -1.803384       0.8608627           0.17668125
+ 3:   0.5008968      -1.821833       0.8449103           0.16565000
+ 4:   1.0061867      -1.609983       1.4028326           0.43147500
+ 5:   1.6355617      -2.167566       2.2424554           0.51337500
+ 6:  31.8535773     -89.492998      51.6571527           0.21423125
+ 7:  32.8671679     -89.614967      51.8293554           0.21953125
+ 8:  31.3512409     -89.394488      50.8398420           0.21101250
+ 9:  42.4852116     -82.211214      63.4038353           0.33209375
+10:  72.8754371    -132.624578     109.1178612           0.33305000
+11:   1.3796437     -24.496797       5.4254466           0.04417500
+12:   1.3040773     -24.267613       5.2879609           0.04385000
+13:   1.6238381     -23.831317       5.7841776           0.04625000
+14:   1.7159314     -23.365570       5.7072763           0.04867500
+15:  -0.8354389     -35.332568       4.8387825           0.01931875
+16:   1.3848350     -16.814741       4.2513117           0.05265000
+17:   1.8341603     -16.978793       5.1535202           0.05712500
+18:   1.5751434     -17.213884       4.6140436           0.05577500
+19:   0.7451129     -17.777594       3.9105024           0.03775000
+20:  -0.9351009     -24.891008       3.0175001           0.01695000
+21: 157.7008337    -157.247445     206.8623447           0.62465000
+22: 157.1530642    -158.874390     205.4679606           0.63015000
+23: 154.2632549    -157.221661     200.7258837           0.62090000
+24: 220.9890372    -169.983572     280.7298031           0.73774375
+25: 214.3368721    -284.830351     287.6504041           0.56346875
+26:  43.6209755     -26.549125      54.8464635           0.80939375
+27:  43.3614480     -26.487839      54.1032493           0.80708125
+28:  43.2993835     -26.495619      54.3197511           0.80384375
+29:  42.8308068     -30.394969      54.4925919           0.76368750
+30:  37.9261365     -72.632860      54.5494483           0.35845000
+     cri95_high cri_family_low cri_family_high probability_positive
+          <num>          <num>           <num>                <num>

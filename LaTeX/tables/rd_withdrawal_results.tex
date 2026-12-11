@@ -1,0 +1,24 @@
+\begin{table}[H]
+\centering
+\caption{Exploratory difference-in-discontinuities around the 2021 withdrawal}
+\label{tab:rd-withdrawal-results}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Outcome & Estimate & Robust 95\% CI & $p$ & Holm $p$ & $N_-$ & $N_+$ \\
+\midrule
+Security spending, log(1+pc) & -0.21 & [-1.71, 1.29] & 0.780 & 1.000 & 81 & 49 \\
+Security spending, pesos pc & -12.02 & [-80.50, 56.47] & 0.731 & 1.000 & 81 & 49 \\
+INEGI homicide deaths & -13.01 & [-27.37, 1.35] & 0.076 & 0.379 & 91 & 52 \\
+SESNSP intentional homicide & -8.97 & [-17.02, -0.93] & 0.029 & 0.173 & 89 & 52 \\
+Total recorded crime & 1.70 & [-177.56, 180.97] & 0.985 & 1.000 & 89 & 52 \\
+Recorded retail-drug offenses & 5.29 & [-36.56, 47.13] & 0.804 & 1.000 & 89 & 52 \\
+\bottomrule
+\end{tabular}
+\vspace{0.35em}
+\begin{minipage}{0.99\textwidth}
+\footnotesize
+Notes: Mean 2021--2022 minus mean 2019--2020, requiring all four annual observations. The running variable is the historical population used in the 2020 rule, centered at 100,000. Local linear triangular-kernel estimates use $h=30,000$, quadratic bias correction with $b=45,000$, and nearest-neighbor robust inference. Estimates are bias corrected; confidence intervals are pointwise. Holm adjusts jointly over all six outcomes. $N_-$ and $N_+$ count municipalities inside the estimation bandwidth; all samples span 29 states. Spending is in real-2020 pesos per capita; crime and mortality are annual counts per 100,000 fixed-rule residents. These are population-threshold contrasts, not validated FORTASEG-specific causal effects.
+\end{minipage}
+\end{table}

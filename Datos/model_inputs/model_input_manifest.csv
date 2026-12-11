@@ -1,0 +1,13 @@
+﻿file,rows,cols,size_mb
+fiscal_adjustment_panel.parquet,27258,229,19.28
+fortaseg_population_rd_rule_year_panel.parquet,4914,29,0.16
+fortaseg_timevarying_treatment_panel.parquet,27258,32,1.15
+municipality_year_analysis_panel.parquet,27258,160,10.64
+rd_cngmd2024_panel.parquet,14742,19,0.66
+rd_population_outcome_contrasts.parquet,339066,22,2.42
+rd_temporal_2019_monthly_panel.parquet,147420,24,1
+rd_temporal_2019_quarter_contrasts.parquet,29484,28,1.28
+rd_temporal_2019_quarter_yoy_contrasts.parquet,39312,26,1.56
+rd_temporal_q4_exploratory_contrasts.parquet,29484,23,0.49
+rd_withdrawal_2021_contrasts.parquet,110565,16,1.55
+rd_withdrawal_2021_panel.parquet,19656,31,1.28

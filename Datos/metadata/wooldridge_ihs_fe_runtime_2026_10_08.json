@@ -1,0 +1,51 @@
+{
+  "signature": {
+    "md5": ["5f1c870f5a67293e837ea0aed7b7eeb0", "d9a3cf162cfa4f8adc1160dae488cf98", "1dee9a80fc44134533ce57837666ad70", "179d57846698f3052ad932dd3e696344", "45403f3d45dd283121d1f66ff6337d0f", "ebefb9cd091cdd4456b5cb957c99eb40", "89f72a581dc8232121051bec8c69e668", "f6792e3d0b2ae29a9a1dde5afa91a306", "cd3c27ed94ad57b8f646c5a3491135ac", "43755781e225ce7284f43e6df3a56193", "723d9b12b69ef04ec1f1dc0d256742b7", "24734bf6611a22deaccf47cadbfca7bc", "1a41f5bc87c5a056da7707d7421ba44c"],
+    "versions": ["1.18.2.1", "23.0.1.2", "0.14.0", "0.14.3", "0.4.1"],
+    "B": 9999,
+    "seed": 20261018
+  },
+  "R": "R version 4.5.3 (2026-03-11)",
+  "session": ["R version 4.5.3 (2026-03-11)", "Platform: aarch64-apple-darwin20", "Running under: macOS 27.0.1", "", "Matrix products: default", "BLAS:   /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRblas.0.dylib ", "LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1", "", "locale:", "[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8", "", "time zone: America/Mexico_City", "tzcode source: internal", "", "attached base packages:", "[1] stats     graphics  grDevices utils     datasets  methods   base     ", "", "other attached packages:", "[1] digest_0.6.39           jsonlite_2.0.0          dqrng_0.4.1            ", "[4] fwildclusterboot_0.14.3 fixest_0.14.0           arrow_23.0.1.2         ", "[7] data.table_1.18.2.1    ", "", "loaded via a namespace (and not attached):", " [1] vctrs_0.7.3          stringmagic_1.2.0    nlme_3.1-168        ", " [4] cli_3.6.6            rlang_1.2.0          Formula_1.2-5       ", " [7] purrr_1.2.2          generics_0.1.4       assertthat_0.2.1    ", "[10] gtools_3.9.5         glue_1.8.1           zoo_1.8-15          ", "[13] bit_4.6.0            grid_4.5.3           MASS_7.3-65         ", "[16] lifecycle_1.0.5      JuliaConnectoR_1.1.5 numDeriv_2016.8-1.1 ", "[19] compiler_4.5.3       sandwich_3.1-1       Rcpp_1.1.1-1.1      ", "[22] summclust_0.7.0      dreamerr_1.5.0       lattice_0.22-9      ", "[25] collapse_2.1.6       R6_2.6.1             tidyselect_1.2.1    ", "[28] parallel_4.5.3       magrittr_2.0.5       Matrix_1.7-4        ", "[31] tools_4.5.3          bit64_4.8.0         "],
+  "configs": [
+    {
+      "config_id": "security_log1p_state_year",
+      "outcome_id": "security_spending",
+      "transformation": "log1p",
+      "fe_id": "municipal_plus_state_year"
+    },
+    {
+      "config_id": "security_ihs_state_year",
+      "outcome_id": "security_spending",
+      "transformation": "asinh",
+      "fe_id": "municipal_plus_state_year"
+    },
+    {
+      "config_id": "security_log1p_year",
+      "outcome_id": "security_spending",
+      "transformation": "log1p",
+      "fe_id": "municipal_plus_year"
+    },
+    {
+      "config_id": "security_ihs_year",
+      "outcome_id": "security_spending",
+      "transformation": "asinh",
+      "fe_id": "municipal_plus_year"
+    },
+    {
+      "config_id": "narcomenudeo_state_year",
+      "outcome_id": "narcomenudeo",
+      "transformation": "level",
+      "fe_id": "municipal_plus_state_year"
+    },
+    {
+      "config_id": "narcomenudeo_year",
+      "outcome_id": "narcomenudeo",
+      "transformation": "level",
+      "fe_id": "municipal_plus_year"
+    }
+  ],
+  "inference": "State WCR Webb; municipal-only absorption plus explicit year nuisance for global year FE",
+  "plan": "Datos/metadata/wooldridge_ihs_fe_analysis_plan_2026_10_08.md",
+  "protected_files": 329
+}

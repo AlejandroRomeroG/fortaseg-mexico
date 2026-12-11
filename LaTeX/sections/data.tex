@@ -1,0 +1,104 @@
+\section{Data}
+
+The analysis uses an annual municipality-level panel for Mexico. Municipalities are local governments nested within states; they provide local public services and, in many places, participate directly in policing and public security. Mexico is a fiscally centralized federation, so municipal budgets depend heavily on transfers from higher levels of government. This institutional setting matters because FORTASEG was not a general-purpose transfer. It was an earmarked federal public-security grant administered through Mexico's National Public Security System and tied to police professionalization, equipment, technology, infrastructure, prevention programs, emergency systems, and related security investments \citep{dof2020fortaseg,sesnsp_fortaseg}.
+
+The policy shock is the disappearance of FORTASEG after 2020. The program operated during 2016--2020 as the successor to the earlier SUBSEMUN municipal security subsidy. Because beneficiaries and amounts were selected annually through administrative rules, formulas, rankings, and agreements, FORTASEG exposure was not randomly assigned. The empirical design therefore treats the elimination as a national policy change whose fiscal intensity varied across municipalities with different pre-abolition allocations.
+
+The national exposure specifications use two model-facing panels. The local RD extensions join these outcomes to a separate municipality-by-rule-year file containing the historical population score and observed grant receipt. Table~\ref{tab:model-inputs} summarizes their role in the analysis.
+
+\input{tables/model_inputs_summary}
+
+\subsection{Sources}
+
+FORTASEG allocation records come from public program materials released by Mexico's Executive Secretariat of the National Public Security System. Municipal public finance data come from INEGI's \emph{Estadistica de Finanzas Publicas Estatales y Municipales} (EFIPEM), which reports annual public revenue and expenditure for state and municipal governments \citep{inegi_efipem}. Reported crime outcomes come from the municipal crime incidence files of SESNSP \citep{sesnsp_crime}. Population denominators come from CONAPO \citep{conapo_population}, and monetary variables are expressed in 2020 pesos using national consumer price deflators.
+
+All sources are harmonized to INEGI municipality identifiers and collapsed to the municipality-year level. Records that do not correspond to a specific municipality, such as state-government transfer rows or unspecified crime records, are excluded from the estimating panels. This keeps the unit of analysis aligned with municipality fixed effects and with the municipal fiscal exposure measure.
+
+\input{tables/fortaseg_treatment_audit}
+
+Table~\ref{tab:fortaseg-treatment-audit} audits the FORTASEG treatment records used in the project. The cleaned allocation panel integrates 308 unique recipients in 2016, 300 in 2017, 300 in 2018, 252 in 2019, and 286 in 2020, with all beneficiary records matched to municipality identifiers. The 2016 count combines 300 principal recipients and 84 complementary awards tied to pending SUBSEMUN commitments; 76 complementary recipients overlap with the principal list and eight are additional municipalities. The exposure variable uses the allocation or convened amount rather than paid or exercised resources, because the former is closer to an intent-to-treat measure of the transfer at risk when the program disappeared. Execution information is much richer in 2020: Anexo A reports modified, committed, accrued, and paid amounts. In that year, paid resources sum to 3.49 billion nominal pesos, about 89 percent of the convened amount. The 2020 rules also required beneficiaries to contribute a municipal coparticipation equal to 20 percent of the assigned amount \citep{dof2020fortaseg}. We can therefore construct the required matching obligation for 2020, but we do not observe municipality-level deposits or executed matching expenditures in the cleaned public files. Comparable execution and coparticipation fields are not yet observed consistently for the full 2016--2020 panel, so they remain part of the official data request rather than part of the preferred exposure definition.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/main_fortaseg_timeline.png}
+  \caption{FORTASEG funding and beneficiaries before abolition}
+  \label{fig:fortaseg-timeline}
+\end{figure}
+
+Figure~\ref{fig:fortaseg-timeline} summarizes the institutional timing behind the research design. FORTASEG operated as an annually allocated municipal public-security grant during 2016--2020 and then disappeared in 2021. The figure also separates the 2020 federal allocation from the required matching obligation implied by the coparticipation rule. This distinction matters because the preferred exposure is the federal transfer at risk, while the matching obligation is a fiscal-incidence diagnostic rather than observed municipal execution.
+
+Table~\ref{tab:fortaseg-rd-blockers} documents remaining gaps in the full administrative eligibility record, including underlying inputs and special-selection routes. The 2020 selection rule combines component sets rather than an overall scalar ranking; missing inputs concern those components and their application. The separate population threshold published in the 2019 and 2020 rules can nevertheless be reconstructed. The current pipeline reproduces the 252-member 2019 beneficiary set by combining 234 municipalities qualifying through population with the 18 published special-selection records. For 2020, the population component identifies 238 of 286 recipients with no false positives; the other 48 recipients remain in an explicit roster for further documentary review.
+
+The population RD uses the historical CONAPO information available for each rule: projected 2018 population from the 2010--2030 vintage for 2019, and projected 2019 population from the 2015--2030 vintage for 2020. The reference cutoff is 100,000 inhabitants. This is an observed component of a set-union rule, not an estimated final ranking threshold. Missing special-selection inputs therefore limit interpretation and reconstruction of the entire allocation process, rather than making every RD calculation infeasible.
+
+\input{tables/fortaseg_2020_eligibility_rd_blockers}
+
+A feasibility study available through the official SESNSP website provides a specific lead for recovering earlier administrative records. Its evaluators report examining 2016--2018 Excel databases covering 2,458 municipalities, including component scores, eligibility cutoffs, beneficiaries, and transferred resources; its source inventory names the 2018 eligibility, distribution, and substitute-municipality databases \citep[pp.~52, 61, 70]{ccrc2018fortaseg}. This documents the historical existence of potentially useful files, rather than current access to their underlying observations. The recovered report does not supply those workbooks. It supports a targeted archival request for the 2016--2018 records, while providing no basis to assume that the different 2020 set-union rule used an overall ranking.
+
+\subsection{FORTASEG Exposure}
+
+The preferred exposure measure is the direct fiscal loss implied by the last active FORTASEG allocation:
+\begin{equation}
+D_m^{2020}
+=100\times
+\frac{FORTASEG_{m,2020}^{real}}
+{\frac{1}{3}\sum_{r=2017}^{2019}
+Revenue_{mr}^{real,\,excl.\ FORTASEG}}.
+\end{equation}
+The numerator is the municipality's 2020 FORTASEG allocation in 2020 pesos. The denominator is average real municipal revenue during 2017--2019 after subtracting FORTASEG, so the scale is not mechanically affected by the pandemic year and does not include the grant being withdrawn. Coefficients using this exposure are interpreted per one percentage point of pre-COVID non-FORTASEG revenue.
+
+This definition is intentionally narrower than the earlier historical-dependence measure. A municipality that received FORTASEG in 2016 or 2017 but not in 2020 had historical exposure to the program, but it did not lose an active 2020 transfer when the program disappeared in 2021. The preferred estimating sample therefore compares 2020 recipients with municipalities that never received FORTASEG during 2016--2020. Past-only recipients are documented separately and excluded from the preferred direct-loss sample.
+
+\input{tables/recipient_history_exposure}
+
+Table~\ref{tab:recipient-history} shows the resulting exposure groups. There are 286 2020 recipients, 84 past-only recipients, and 2,108 municipalities that never received FORTASEG during 2016--2020. Twenty-four 2020 recipients lack the pre-COVID revenue denominator needed for the preferred direct-loss exposure and therefore fall out of the main direct-loss regressions. Among 2020 recipients with valid denominators, the direct-loss exposure is typically small as a share of the municipal budget, but substantively meaningful for an earmarked security grant. The table also reports the 2020 federal allocation per resident and the federal allocation plus the required 20 percent matching obligation. This latter quantity is a diagnostic measure of the budgetary package attached to the grant, not an observed measure of municipal own-source effort.
+
+The historical exposure measure remains in the project as a secondary comparison:
+\begin{equation}
+Dep_m^{hist}=
+\frac{1}{5}\sum_{t=2016}^{2020}
+\frac{FORTASEG_{mt}}{Revenue_{mt}}.
+\end{equation}
+This variable captures repeated selection into the program and average reliance over the full 2016--2020 period. It is useful descriptively, but it is less tightly aligned with the 2021 fiscal loss than \(D_m^{2020}\). Its measurement is also more sensitive to remaining documentary gaps in 2016 and 2019.
+
+\subsection{Municipal Finance}
+
+The fiscal outcome is based on EFIPEM expenditure records. Because public security spending is not always identified by a single consistently named category, the project uses an auditable manual dictionary of expenditure descriptions at the partida and subpartida levels. The retained log outcome is \(\log(1+\) conservative broad public security spending per capita\()\), measured in 2020 pesos. We also estimate level pass-through specifications in which the exposure is 2020 FORTASEG per capita and the outcomes include gross public-security spending, allocation-net public-security spending, non-security municipal expenditure, the total municipal budget, own-source revenue, federal transfers, and FORTAMUN transfers. In the current EFIPEM panel, total revenue and total expenditure are balanced mechanically, so we report one combined total-budget margin. These equations are easier to interpret as fiscal incidence and substitution diagnostics: pesos of post-2021 fiscal outcome per peso of withdrawn 2020 FORTASEG.
+
+\input{tables/efipem_security_measurement_audit}
+
+Table~\ref{tab:security-measurement-audit} reports measurement diagnostics for the manually classified fiscal-security outcome. In the preferred direct-loss sample, 52.2 percent of pre-abolition municipality-year observations with fiscal data record zero conservative broad public-security spending; this rises to 62.4 percent after 2020. Mean gross public-security spending per capita also falls from 26.9 to 10.4 pesos. These zeros may reflect true absence of spending, reporting practices, or classification limitations in EFIPEM, so the log specification should be interpreted as a reduced-form spending measure rather than as a complete measure of service provision.
+
+The current fiscal data do not yet separate gross security spending into own-financed spending, federal FORTASEG-financed spending, and municipal matching contributions. As a diagnostic, we also construct an allocation-net measure that subtracts the municipality-year FORTASEG allocation from gross public-security spending. This measure is useful for checking whether the gross-spending result is mechanically tied to the grant flow, but it is not a clean own-source spending measure because the allocation files do not fully trace execution, reclassifications, matching funds, or other financing sources. For this reason, the fiscal estimates should not be interpreted as direct evidence that municipalities reduced their own fiscal effort. They show how reported security spending moved with the withdrawn grant exposure.
+
+The same table clarifies why the allocation-net variable is only diagnostic. Among FORTASEG-positive observations in the preferred direct-loss sample before abolition, 80.7 percent have gross broad public-security spending below the contemporaneous FORTASEG allocation. In those cases, subtracting the allocation mechanically produces a negative value. That pattern is not substantively plausible as negative own-source effort; it reveals that the annual allocation file, the EFIPEM spending classification, and actual financing/execution channels are not fully reconciled in the current public data.
+
+\subsection{Municipal-Census Resources and Capacity}
+
+The 2021, 2023 and 2025 editions of INEGI's \emph{Censo Nacional de Gobiernos Municipales y Demarcaciones Territoriales de la Ciudad de M\'exico} (CNGMD) provide a separate measure of the municipal public-security institution \citep{inegi_cngmd2021,inegi_cngmd2023,inegi_cngmd2025}. Fiscal questions jointly cover 2019--2024, while personnel and certification refer to the ends of 2020, 2022 and 2024. The 2025 edition therefore supplies a 2024 capacity observation, not a 2025 outcome. Municipal keys are joined to the historical 2020-rule universe; newly created municipalities are not reassigned to their parents by assumption.
+
+Exercised security spending includes contributions from other levels of government and external sources. It is neither own-financed spending nor a measure to which FORTASEG or other contributions should be added again. Chapter 1000 measures personnel expenditure, including remuneration and benefits. Total institutional staff includes operational, command, administrative and support personnel. Valid CUP counts measure certification status rather than the quality of policing. General-training totals count each person once even if that person completed several courses during the preceding three years; this convention is explicit in all three questionnaires. We use those totals rather than summing topic-specific counts, which can repeat people. The training windows overlap across census waves, limiting interpretation as separate annual training flows.
+
+Raw response codes are retained alongside derived values. Unavailable, unidentified and confidential responses remain missing; documented structural non-applicability can yield a derived zero only under an applicable institutional response. The 2024 audit corrected 180 such derived values across 45 municipalities whose institutional status was unidentified, leaving them missing. Those municipalities lie outside both reference RD bandwidths, so the six reference estimates are unchanged. This correction applies to the 2024 records and is not imposed retrospectively on earlier years. Explicit reported zeros remain distinct from missing values. Outcome-specific complete-case requirements and availability discontinuities are documented because reporting selection can affect the local comparison.
+
+Published monetary extremes are preserved and flagged. In particular, Escuinapa reports security expenditure of 5.25 and 5.43 billion pesos for 2023 and 2024. Its audited municipal financial statements report total expenses and other losses of 278.34 and 273.64 million pesos \citep[p.~4]{asesinaloa2025escuinapa}. The accounting concepts differ, so this substantial scale discrepancy cannot establish a corrected security-spending amount. It motivates a documented influence analysis rather than an assumed rescaling of the microdata.
+
+\subsection{Recorded Crime}
+
+The retained crime outcome is the annual rate of recorded retail-drug offenses per 100,000 inhabitants. In Mexican criminal statistics this category is reported as \emph{narcomenudeo}, referring to small-scale drug retail, possession, or distribution offenses recorded by authorities. We use the English label ``recorded retail-drug offenses'' to emphasize that the outcome is administrative.
+
+SESNSP records measure reported and registered offenses, not latent offending. Narcomenudeo can increase because underlying retail-drug activity increases, because police detect more incidents, because prosecutors classify more cases under this category, or because recording practices change. We therefore interpret this outcome as recorded drug-related criminal justice activity. A positive estimate is not, by itself, proof that underlying drug-market activity increased.
+
+\input{tables/sesnsp_measurement_audit}
+
+Table~\ref{tab:sesnsp-measurement-audit} documents the coverage and source-file exclusions for the recorded-crime outcome. The all-municipality panel contains SESNSP records for 2,463 municipalities during 2015--2020 and for the full 2,478-municipality crosswalk during 2021--2025. In the preferred direct-loss sample, the corresponding counts are 2,355 municipalities before abolition and 2,370 afterward, because municipalities with no finite direct-loss exposure are excluded. Nonmunicipal or unspecified SESNSP rows are quantitatively small in this file: they account for 0.46 percent of all recorded offenses during 2015--2020 and 0.28 percent during 2021--2025; for recorded retail-drug offenses, the corresponding shares are 0.14 percent and 0.02 percent.
+
+The same audit reinforces the administrative nature of the retail-drug outcome. More than half of municipality-year observations record zero retail-drug offenses in both the full panel and the preferred direct-loss sample. The mean recorded retail-drug rate rises after 2020, from 13.2 to 21.1 per 100,000 residents in the preferred direct-loss sample, but this descriptive change combines true offending, enforcement intensity, prosecutorial classification, and reporting practices. The DID estimates below therefore study differential changes in recorded offenses, not directly observed illicit-market activity.
+
+Homicide outcomes from INEGI mortality records and other SESNSP crime categories remain available in the analysis panel. Municipal-census resources and capacity form a separate six-outcome extension through 2024. They are distinct from both the six-outcome fiscal and crime withdrawal contrast and the earlier program-period mechanism audit.
+
+\subsection{Estimation Samples}
+
+The preferred CGBS estimates use outcome-specific balanced samples observed in every year from 2017 through 2024, comparing 2020 recipients with never recipients. The longer 2015--2024 fiscal and 2015--2025 crime windows are retained only for the linear TWFE and complementary models; EFIPEM fiscal data are not yet available for 2025 in the model input. Historical-reliance specifications likewise use the full municipality panel as a secondary linear comparison.
+
+The population-threshold withdrawal analysis uses a distinct local sample and a shorter horizon: the mean for 2021--2022 minus the mean for 2019--2020, requiring all four years for each outcome. It rebuilds per-capita outcomes from their numerators using fixed projected 2019 population from the 2020-rule vintage, including in the alternative-score analysis. Monetary numerators are in 2020 pesos; the log-spending contrast averages annual \(\log(1+\text{spending per capita})\), rather than logging a period average. SESNSP annual totals require twelve valid monthly observations and exclude reporting shutdowns identified in the source audit. Receipt below the population cutoff is retained. The sample is therefore not restricted to never recipients and 2020 recipients, and its estimates are not directly comparable to the national CGBS averages.

@@ -1,0 +1,30 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: stringi
+Loading required package: rddensity
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_capital_roster (47 rows, 6 cols)
+Reading the immutable December2025 SESNSP revision; no NA-to-zero imputation.
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_excluded_raw_keys (24 rows, 4 cols)
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_crime_basket (98 rows, 6 cols)
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_negative_raw_values (2 rows, 10 cols)
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_monthly_crime_proxy (59097 rows, 14 cols)
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_period_crime_proxy (2463 rows, 19 cols)
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_national_references (2 rows, 12 cols)
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_membership_before_assignment (14742 rows, 32 cols)
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_local_attrition (36 rows, 9 cols)
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_candidate_assignment_audit (1962 rows, 39 cols)
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_discrepancies (0 rows, 39 cols)
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_classification (24 rows, 4 cols)
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_attrition (6 rows, 9 cols)
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_support (72 rows, 12 cols)
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_status (6 rows, 18 cols)
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_density (12 rows, 13 cols)
+Wrote diagnostics/rd_sharp_structural_gate_2026_09_09_sources (6 rows, 3 cols)
+Completed the six frozen assignment-only variants; no outcomes estimated.

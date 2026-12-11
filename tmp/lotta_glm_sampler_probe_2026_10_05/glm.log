@@ -1,0 +1,137 @@
+Loading required package: coda
+Linked to JAGS 4.3.2
+Loaded modules: basemod,bugs
+module glm loaded
+
+MODEL state_re_1: OK
+$`base::RealSlicer`
+[1] "sigma_state"
+
+$`base::RealSlicer`
+[1] "sigma1l"
+
+$`base::RealSlicer`
+[1] "tau2pl"
+
+$`base::RealSlicer`
+[1] "kl"
+
+$`base::RealSlicer`
+[1] "sigma1r"
+
+$`base::RealSlicer`
+[1] "tau2pr"
+
+$`base::RealSlicer`
+[1] "kr"
+
+$`glm::Generic`
+ [1] "a1r"        "a0r"        "a1l"        "a0l"        "a2l"       
+ [6] "a3l"        "a2r"        "a3r"        "z_state[1]" "z_state[2]"
+[11] "z_state[3]" "z_state[4]" "z_state[5]" "z_state[6]" "z_state[7]"
+[16] "z_state[8]"
+
+
+MODEL state_re_0_5: OK
+$`base::RealSlicer`
+[1] "sigma_state"
+
+$`base::RealSlicer`
+[1] "sigma1l"
+
+$`base::RealSlicer`
+[1] "tau2pl"
+
+$`base::RealSlicer`
+[1] "kl"
+
+$`base::RealSlicer`
+[1] "sigma1r"
+
+$`base::RealSlicer`
+[1] "tau2pr"
+
+$`base::RealSlicer`
+[1] "kr"
+
+$`glm::Generic`
+ [1] "a1r"        "a0r"        "a1l"        "a0l"        "a2l"       
+ [6] "a3l"        "a2r"        "a3r"        "z_state[1]" "z_state[2]"
+[11] "z_state[3]" "z_state[4]" "z_state[5]" "z_state[6]" "z_state[7]"
+[16] "z_state[8]"
+
+
+MODEL state_re_2: OK
+$`base::RealSlicer`
+[1] "sigma_state"
+
+$`base::RealSlicer`
+[1] "sigma1l"
+
+$`base::RealSlicer`
+[1] "tau2pl"
+
+$`base::RealSlicer`
+[1] "kl"
+
+$`base::RealSlicer`
+[1] "sigma1r"
+
+$`base::RealSlicer`
+[1] "tau2pr"
+
+$`base::RealSlicer`
+[1] "kr"
+
+$`glm::Generic`
+ [1] "a1r"        "a0r"        "a1l"        "a0l"        "a2l"       
+ [6] "a3l"        "a2r"        "a3r"        "z_state[1]" "z_state[2]"
+[11] "z_state[3]" "z_state[4]" "z_state[5]" "z_state[6]" "z_state[7]"
+[16] "z_state[8]"
+
+
+MODEL iid_matched: OK
+$`base::RealSlicer`
+[1] "sigma1l"
+
+$`base::RealSlicer`
+[1] "tau2pl"
+
+$`base::RealSlicer`
+[1] "kl"
+
+$`base::RealSlicer`
+[1] "sigma1r"
+
+$`base::RealSlicer`
+[1] "tau2pr"
+
+$`base::RealSlicer`
+[1] "kr"
+
+$`glm::Generic`
+[1] "a1r" "a0r" "a1l" "a0l" "a2l" "a3l" "a2r" "a3r"
+
+
+MODEL iid_author: OK
+$`base::RealSlicer`
+[1] "tau1l"
+
+$`base::RealSlicer`
+[1] "tau2pl"
+
+$`base::RealSlicer`
+[1] "kl"
+
+$`base::RealSlicer`
+[1] "tau1r"
+
+$`base::RealSlicer`
+[1] "tau2pr"
+
+$`base::RealSlicer`
+[1] "kr"
+
+$`glm::Generic`
+[1] "a1r" "a0r" "a1l" "a0l" "a2l" "a3l" "a2r" "a3r"
+

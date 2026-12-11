@@ -1,0 +1,44 @@
+\subsection{Annual Discontinuities and Sensitivity to Drift}
+\label{sec:rd-event-results}
+
+Figure~\ref{fig:rd-event-trajectory} displays the annual changes in the population discontinuity relative to 2020 on balanced 2017--2024 samples. Earlier coefficients describe changes during program operation and provide information about the stability restriction in Section~\ref{sec:rd-temporal-sensitivity}. They cannot isolate a unique counterfactual path after abolition. The local samples contain 72 municipalities below and 48 above the cutoff for spending, 91 and 52 for INEGI homicide, and 86 and 52 for SESNSP outcomes, with 28--29 states within the estimation bandwidth.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/rd_event_discontinuity_trajectory.png}
+  \caption{Annual changes in the population discontinuity relative to 2020}
+  \label{fig:rd-event-trajectory}
+\end{figure}
+
+For the mean 2021--2022 relative to 2020 contrast, the SESNSP homicide estimate is \(-11.41\) per 100,000, with an original marginal interval of \([-22.78,-0.04]\). Its original Bonferroni interval is \([-26.71,3.90]\). The other five original family-adjusted intervals also include zero. Allowing counterfactual drift with \(\bar M=0.5\) makes every marginal 95 percent sensitivity set include zero; for SESNSP homicide, the Bonferroni set spans \([-50.28,14.28]\). No outcome excludes zero under the six-outcome adjustment at any of the four examined sensitivity values.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/rd_event_honestdid_bonferroni.png}
+  \caption{Sensitivity to changes in the counterfactual discontinuity}
+  \label{fig:rd-event-honestdid}
+\end{figure}
+
+Figure~\ref{fig:rd-event-honestdid} shows how inference changes with the allowable drift. These results do not establish a zero effect: sizable changes of either sign remain compatible with the restrictions and sampling uncertainty. They show that the negative homicide indication depends on a restrictive continuation counterfactual. The method uses a joint normal approximation to the estimated RD coefficients; the modest number of effective state clusters and local-polynomial approximation remain relevant.\footnote{The replication files are \path{Datos/processed/models/rd_event_sensitivity_*}. The joint covariance matrices are positive definite without eigenvalue modification, and their linear contrasts reproduce direct bias-corrected RD variances. The numerical audit retains confidence-set components and grid-boundary checks.}
+
+\subsection{Security Resources and Capacity Through 2024}
+\label{sec:rd-cngmd-results}
+
+The municipal-census extension measures the security institution's reported resources directly, complementing the EFIPEM classification. Table~\ref{tab:rd-cngmd2024} reports all six reference outcomes. The estimated change in the discontinuity is \(0.79\) log points for exercised spending and \(137.77\) pesos per capita in levels, with respective 95 percent intervals \([-0.58,2.15]\) and \([-203.03,478.57]\). Personnel expenditure changes by \(-25.25\) pesos per capita, with interval \([-243.02,192.53]\). These estimates do not establish either a contraction or fiscal replacement.
+
+\input{tables/rd_cngmd2024_results}
+
+For capacity, the estimates are \(11.69\) additional institutional staff per 100,000 residents, \(-23.00\) staff with a valid CUP, and \(-10.73\) people completing training. Their intervals are \([-19.50,42.89]\), \([-84.72,38.71]\), and \([-81.84,60.38]\), respectively. All reference Holm-adjusted \(p\)-values equal one. None of the 36 estimates across the specified bandwidth, variance and timing checks excludes zero at the nominal five-percent level, and every Holm value over that full family equals one. The results therefore provide no statistically resolved chain from grant withdrawal through lower staffing or professionalization to crime.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/rd_cngmd2024_intervals.png}
+  \caption{Municipal-census resources and capacity after withdrawal}
+  \label{fig:rd-cngmd2024-intervals}
+\end{figure}
+
+Precision and sample retention differ materially across outcomes. Among the 91 municipalities below and 52 above the cutoff in the historical-score window, complete budget observations remain for 62 and 35; personnel-expenditure observations remain for 52 and 22. The corresponding counts are 89 and 51 for staff, 86 and 51 for CUP, and 81 and 38 for training. The reference allocation first stages remain positive in these exact samples, but that does not explain away selection into complete reporting. Availability discontinuities are imprecise, with particularly wide intervals for monetary outcomes. Neither their non-rejection nor positive first stages establishes ignorable missingness.
+
+The 2020-minus-2019 monetary diagnostics on the same complete samples also include zero, but constitute only one earlier annual change. They offer limited information about counterfactual dynamics. Published extreme amounts and chapter discrepancies were retained and flagged. Although the Tepic and Uni\'on de San Antonio records lie outside the reference estimation and bias bandwidths, Escuinapa lies inside the bias bandwidth and affects its correction. An exhaustive diagnostic, added after the original estimates, omits each municipality within the bias bandwidth in turn for all three monetary outcomes. None of the 428 omission estimates excludes zero at 95 percent. Omitting Escuinapa moves spending per capita from \(137.77\) to \(252.44\), with interval \([-3.16,508.04]\), but hardly changes the log estimate. This is not the largest absolute coefficient influence, and no omission becomes a replacement reference specification.\footnote{All omissions and the external accounting comparison are documented in \path{Datos/metadata/rd_cngmd2024_quality_addendum_2026_09_09.md}. These are post-estimation measurement diagnostics, not additional confirmatory tests.}
+
+The 2018 census records have been located but are not used in these estimates because their institutional coverage needs a separate comparability assessment. The mechanism results are an additional, imperfect measurement check; they do not establish that all dimensions of municipal capacity were unaffected.

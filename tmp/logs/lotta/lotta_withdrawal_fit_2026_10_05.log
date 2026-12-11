@@ -1,0 +1,51 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: jsonlite
+Loading required package: rjags
+Loading required package: coda
+Linked to JAGS 4.3.2
+Loaded modules: basemod,bugs
+Loading required package: posterior
+This is posterior version 1.7.0
+
+Attaching package: ‘posterior’
+
+The following objects are masked from ‘package:stats’:
+
+    mad, sd, var
+
+The following objects are masked from ‘package:base’:
+
+    %in%, match
+
+Fitting inegi_homicide__iid_author; attempt 0; retained/chain=10000
+Fitting inegi_homicide__iid_matched; attempt 0; retained/chain=10000
+Completed inegi_homicide__iid_matched: converged
+Fitting inegi_homicide__state_re_0_5; attempt 0; retained/chain=10000
+Fitting inegi_homicide__iid_author; attempt 1; retained/chain=20000
+Completed inegi_homicide__state_re_0_5: converged
+Fitting inegi_homicide__state_re_1; attempt 0; retained/chain=10000
+Fitting inegi_homicide__iid_author; attempt 2; retained/chain=40000
+Completed inegi_homicide__state_re_1: converged
+Fitting inegi_homicide__state_re_2; attempt 0; retained/chain=10000
+Completed inegi_homicide__state_re_2: converged
+Fitting narcomenudeo__iid_author; attempt 0; retained/chain=10000
+Fitting narcomenudeo__iid_author; attempt 1; retained/chain=20000
+Completed inegi_homicide__iid_author: not_converged
+Fitting narcomenudeo__iid_matched; attempt 0; retained/chain=10000
+Fitting narcomenudeo__iid_author; attempt 2; retained/chain=40000
+Fitting narcomenudeo__iid_matched; attempt 1; retained/chain=20000
+Fitting narcomenudeo__iid_matched; attempt 2; retained/chain=40000
+Completed narcomenudeo__iid_author: not_converged
+Fitting narcomenudeo__state_re_0_5; attempt 0; retained/chain=10000
+Fitting narcomenudeo__state_re_0_5; attempt 1; retained/chain=20000
+Completed narcomenudeo__iid_matched: not_converged
+Fitting narcomenudeo__state_re_0_5; attempt 2; retained/chain=40000
+Completed narcomenudeo__state_re_0_5: not_converged

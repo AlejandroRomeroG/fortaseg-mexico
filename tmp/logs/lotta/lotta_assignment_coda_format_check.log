@@ -1,0 +1,3 @@
+default ostream precision: 6
+CODA-style stream: 1.23457e-07 1
+full precision: 1.2345678909999999e-07 0.99999993827160549

@@ -1,0 +1,19 @@
+{
+  "municipalities": 370,
+  "cells": 1850,
+  "positive_cells": 1446,
+  "zero_cells": 404,
+  "annual_counts": [
+    308,
+    300,
+    300,
+    252,
+    286
+  ],
+  "source_sha256": "54f59c7dbb37d941ce305aa0e6f1db377dfd6ed9ed08ca5ddd50230d734ff04e",
+  "fragment_bytes": 52868,
+  "fragment_sha256": "55590973d7a2f9336a24e781c1da71927fc74953acd8e11ea3ef1fcb92607b9e",
+  "rendered_cells_observed": 1850,
+  "visual_qa": "Inspected in Edge sandbox preview: names, years, values, legend, zero cells and scrolling matrix visible.",
+  "interaction_observed": "Aguascalientes2016 selected, showing MXN68755827.00."
+}

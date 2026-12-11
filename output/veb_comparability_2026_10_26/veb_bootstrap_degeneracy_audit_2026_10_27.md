@@ -1,0 +1,15 @@
+# Auditoría posterior de degeneración bootstrap
+
+La revisión de las distribuciones guardadas detectó un fallo inferencial real después de estimar la cuadrícula. No se cambian muestras, ventanas, especificaciones, semillas, coeficientes ni los ajustes RDS; la corrección se aplica uniformemente en el script86 al preparar las tablas.
+
+Se revisan las160 pruebas escalares boottest guardadas. Se exige9999 réplicas finitas y se declara distribución degenerada si el rango de |t*| es menor o igual que `1e-8*(1+abs(t_observado))`. Se conserva el p original del paquete en `p_package` y `wild_p_raw_package`; para distribuciones degeneradas, `wild_p` y `p_declared` quedanNA y `bootstrap_status` explica la falla. Las filas permanecen en las familias Holm con su tamaño planificado.
+
+Se detectan tres casos: CGBS agregado estatal de ataques a alcaldes, ataques a alcaldes en cualquier categoría y asesinatos de alcaldes, todos en la muestra emparejada. Los cambios no nulos proceden de un solo estado, Veracruz. Como tratamiento/control están balanceados por estado, cambiar el peso Webb del único estado con contraste no nulo escala numerador y error estándar por igual. Todas las réplicas tienen el mismo |t*| que el observado, salvo diferencias de redondeo del orden de1e-16. Los p originales0,0 y0.3325333 no representan información inferencial fiable.
+
+La implementación instalada de `fwildclusterboot::get_bootstrap_pvalue` usa comparación estricta `abs(t_observado) < abs(t_boot)`, verificada contra el código fuente: https://github.com/s3alfisc/fwildclusterboot/blob/master/R/get_bootstrap_pvalue.R . Esta convención vuelve sensibles al redondeo los casos descritos. Se guarda la distribución original para reproducir el diagnóstico.
+
+En distribuciones no degeneradas se conserva el p del procedimiento original. Como sensibilidad se presentan las frecuencias `|t*| > |t| + tolerancia` y `|t*| >= |t| - tolerancia`, además del número de empates. No se elige la convención por su significancia. Un p numérico0 sin empates se presenta como ausencia de excedencias en9999 réplicas, con resolución aproximada0.0001; no como probabilidad exactamente cero ni como límite estadístico poblacional. Los p Holm numéricos0 se etiquetan por separado, sin reutilizar ese umbral crudo.
+
+Los IC t de las filas degeneradas se conservan como diagnósticos bajo una aproximación frágil con nueve estados; no sustituyen la prueba bootstrap fallida. El problema de pocos conglomerados y escasa variación sustantiva tampoco se resuelve aumentando mecánicamente el número de réplicas. Referencia metodológica primaria: MacKinnon y Webb, The Wild Bootstrap for Few (Treated) Clusters, https://www.econ.queensu.ca/sites/econ.queensu.ca/files/qed_wp_1364.pdf .
+
+Esta auditoría es posterior a observar resultados, se declara como tal y no altera el plan de identificación. Corrige la entrega de p-valores degenerados, sin sustituirlos por un método que produzca una conclusión deseada. Los resultados originales del análisis anterior permanecen intactos.

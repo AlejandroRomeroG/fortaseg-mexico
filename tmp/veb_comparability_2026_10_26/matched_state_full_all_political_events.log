@@ -1,0 +1,22 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: fixest
+Loading required package: fwildclusterboot
+
+Please cite as: 
+
+ Fischer & Roodman. (2021). fwildclusterboot: Fast Wild Cluster.
+ Bootstrap Inference for Linear Regression Models.
+ Available from https://cran.r-project.org/package=fwildclusterboot/.
+Loading required package: dqrng
+Loading required package: contdid
+Loading required package: jsonlite
+Loading required package: digest
+Reuse all_political_events

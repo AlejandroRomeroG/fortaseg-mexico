@@ -1,0 +1,4 @@
+path,sha256
+"Datos/model_inputs/fiscal_adjustment_panel.parquet","1522a4515df9120c5936750bf114a0e41fe42cc08a98beacb8f9fcf330b6905e"
+"Datos/model_inputs/fortaseg_population_rd_rule_year_panel.parquet","714f92484dd43a4ad6b1c00d8634557f6c718a3ab61ee825a6b84c832401b6da"
+"Datos/model_inputs/rd_withdrawal_2021_panel.parquet","c60edfb254a56562cd407ad11aaf4fc3cc2d2cabbb15638bb44fa4ad7b37db71"

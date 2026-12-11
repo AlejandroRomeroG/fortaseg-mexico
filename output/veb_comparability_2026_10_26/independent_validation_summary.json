@@ -1,0 +1,15 @@
+{
+  "partial": false,
+  "planned_bundles": 20,
+  "inspected_bundles": 20,
+  "pending_bundles": [],
+  "summary_tables_checked": true,
+  "checks": 2527,
+  "passed": 2527,
+  "failed": [],
+  "protected_files": 131,
+  "scalar_bootstrap_distributions": 160,
+  "joint_pretest_distributions": 104,
+  "raw_sha256": "893d73659bb5313f5923e6a700b7eb7d62163fc9a7fe33ccfc1e370ae37a46fa",
+  "validator_sha256": "7d36977b4d5851d640d49bc19e25f7391b20af694dd4b484faae52f422ca25fd"
+}

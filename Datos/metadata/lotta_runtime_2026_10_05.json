@@ -1,0 +1,20 @@
+{
+  "installed_utc": "2026-10-05 23:00:01 UTC",
+  "R": "R version 4.5.3 (2026-03-11)",
+  "platform": "aarch64-apple-darwin20",
+  "library": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/R_libs_lotta",
+  "jags_runtime": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/lotta_runtime_build_2026_10_05/jags_runtime",
+  "runtime_ascii_alias": "/Users/ale_romero/.local/share/fortaseg-lotta/project/tmp/lotta_runtime_build_2026_10_05/jags_runtime",
+  "jags_version": "4.3.2",
+  "LoTTA_commit": "1fc3a9204828502e0f6ceb3aa03d412d2b1bdbc3",
+  "package_versions": {
+    "coda": "0.19.4.1",
+    "posterior": "1.7.0",
+    "ggpubr": "1.0.0",
+    "rjags": "4.17",
+    "runjags": "2.2.2.5",
+    "LoTTA": "0.1.0"
+  },
+  "source_packages": ["rjags", "runjags", "LoTTA"],
+  "binary_packages": ["coda", "posterior", "ggpubr"]
+}

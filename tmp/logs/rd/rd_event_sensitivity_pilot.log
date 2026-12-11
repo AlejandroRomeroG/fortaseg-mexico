@@ -1,0 +1,33 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: rdrobust
+Loading required package: HonestDiD
+HonestDiD: security_log; marginal; Mbar=0; grid=1000; expansion=0
+Completed security_log; marginal; Mbar=0; seconds=3.1; CI=[-3.1892, 0.85463]
+HonestDiD: security_log; marginal; Mbar=0.5; grid=1000; expansion=0
+Completed security_log; marginal; Mbar=0.5; seconds=2.8; CI=[-4.8151, 2.1053]
+HonestDiD: security_log; marginal; Mbar=1; grid=1000; expansion=0
+Completed security_log; marginal; Mbar=1; seconds=3.2; CI=[-7.1914, 4.3982]
+HonestDiD: security_log; marginal; Mbar=2; grid=1000; expansion=0
+Completed security_log; marginal; Mbar=2; seconds=4.3; CI=[-12.319, 9.4426]
+HonestDiD: security_log; bonferroni_six; Mbar=0; grid=1000; expansion=0
+Completed security_log; bonferroni_six; Mbar=0; seconds=2.7; CI=[-3.9396, 1.5633]
+HonestDiD: security_log; bonferroni_six; Mbar=0.5; grid=1000; expansion=0
+Completed security_log; bonferroni_six; Mbar=0.5; seconds=3; CI=[-5.8573, 2.9808]
+HonestDiD: security_log; bonferroni_six; Mbar=1; grid=1000; expansion=0
+Completed security_log; bonferroni_six; Mbar=1; seconds=3.5; CI=[-8.7756, 5.7323]
+HonestDiD: security_log; bonferroni_six; Mbar=2; grid=1000; expansion=0
+Completed security_log; bonferroni_six; Mbar=2; seconds=5; CI=[-15.029, 11.902]
+Wrote models/rd_event_sensitivity_confidence_sets (8 rows, 25 cols)
+Wrote models/rd_event_sensitivity_confidence_grid (8000 rows, 7 cols)
+Wrote models/rd_event_sensitivity_confidence_components (8 rows, 8 cols)
+Wrote models/rd_event_sensitivity_grid_attempts (8 rows, 14 cols)
+Wrote models/rd_event_sensitivity_original_intervals (12 rows, 12 cols)
+HonestDiD completed for requested outcomes; see full confidence-set status and grid audit.

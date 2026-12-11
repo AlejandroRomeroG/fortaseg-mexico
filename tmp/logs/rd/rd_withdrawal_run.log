@@ -1,0 +1,34 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: rdrobust
+Wrote model input rd_withdrawal_2021_contrasts (110565 rows, 16 cols)
+Wrote models/rd_withdrawal_outcome_dictionary (6 rows, 3 cols)
+Wrote models/rd_withdrawal_estimates (189 rows, 32 cols)
+Wrote models/rd_withdrawal_first_stages (84 rows, 29 cols)
+Wrote models/rd_withdrawal_missingness (50 rows, 27 cols)
+Wrote models/rd_withdrawal_decomposition (18 rows, 24 cols)
+Wrote models/rd_withdrawal_support (45 rows, 9 cols)
+        outcome_id estimate_bc     ci_low     ci_high    p_value p_holm_block
+            <char>       <num>      <num>       <num>      <num>        <num>
+1:    security_log  -0.2134796   -1.71444   1.2874809 0.78042671    1.0000000
+2:     security_pc -12.0153269  -80.50196  56.4713061 0.73095383    1.0000000
+3:  inegi_homicide -13.0120700  -27.37388   1.3497424 0.07577183    0.3788592
+4: sesnsp_homicide  -8.9731531  -17.01712  -0.9291897 0.02878876    0.1727326
+5:     total_crime   1.7045614 -177.56307 180.9721907 0.98513127    1.0000000
+6:    narcomenudeo   5.2859974  -36.56015  47.1321439 0.80445762    1.0000000
+   n_left n_right clusters_h
+    <int>   <int>      <int>
+1:     81      49         29
+2:     81      49         29
+3:     91      52         29
+4:     89      52         29
+5:     89      52         29
+6:     89      52         29
+Exploratory withdrawal RD complete; full scan retained, no significance-based selection.

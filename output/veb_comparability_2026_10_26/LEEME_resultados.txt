@@ -1,0 +1,132 @@
+FORTASEG y Votar entre Balas: comparabilidad municipal y cambios de captura
+
+Diseño fijado el 26 de octubre de 2026; ejecución y verificación completadas en la continuación del 27 de octubre.
+Extensión exploratoria posterior a conocer los resultados originales. No es un prerregistro ni una búsqueda de especificación significativa.
+
+HALLAZGO PRINCIPAL
+Para el registro amplio, Wooldridge baja de 0.338 a 0.067 y CGBS de 0.515 a 0.039 en los pares; Holm8 = 0.3048 y 1.0000, respectivamente.
+La señal amplia original pierde estabilidad al exigir comparabilidad observada. Esto no demuestra ausencia de efecto: cambia la población objetivo y hay pocos eventos.
+
+MUESTRAS Y ALCANCE
+Original: 258 asignados en 2020 y 1712 nunca asignados en 2016–2020. Soporte común: 36 y 86. Pares: 17 y 17 en nueve estados.
+Los pares son del mismo estado, sin reemplazo, con razón de poblaciones 2015 <=1.25 y diferencias medias estandarizadas <=0.10 usando SD fijas del soporte común.
+Se maximiza el número de pares y después se minimiza la suma de distancias de Mahalanobis al cuadrado, con población, marginación e ingreso de 2015. No se utilizan resultados para seleccionar.
+Sólo se retienen 17/258 (6.59%) beneficiarios originales, con población 2015 de 48177 a 91903. El efecto objetivo cambia a estos municipios.
+Los 221 beneficiarios originales por encima del máximo de población de los controles carecen de ese soporte observado. No se extrapola el resultado emparejado al conjunto nacional.
+Mejora el balance de medias; la razón de varianzas de marginación sigue en 2.41. Estado de México aporta cinco de los 17 pares (29.4%).
+
+REFERENCIAS PARA TODOS LOS EVENTOS REGISTRADOS
+Previo 2018–2020; posterior 2021–2024. IC t al 95% con clustering estatal; p bootstrap Webb restringido, 9999 réplicas.
+Holm de las siguientes líneas corresponde a las 24 referencias planificadas: tres muestras x cuatro resultados x dos métodos.
+marginal_support / full / CGBS_aggregate_state: -0.013620; IC95% [-0.168840, 0.141600]; p bootstrap=0.8716; Holm=1.0000; estado=estimated/estimated.
+marginal_support / full / Wooldridge: -0.025189; IC95% [-0.240170, 0.189791]; p bootstrap=0.8263; Holm=1.0000; estado=estimated/estimated.
+matched_state / full / CGBS_aggregate_state: 0.039216; IC95% [-0.102781, 0.181212]; p bootstrap=0.6118; Holm=1.0000; estado=estimated/estimated.
+matched_state / full / Wooldridge: 0.066874; IC95% [-0.002607, 0.136355]; p bootstrap=0.0381; Holm=0.8383; estado=estimated/estimated.
+original / full / CGBS_aggregate_state: 0.515153; IC95% [0.243968, 0.786339]; p bootstrap=0/9999 excedencias; resolución aproximada 0.0001; Holm=0 numérico a la resolución bootstrap; no es p exacto; estado=estimated/estimated.
+original / full / Wooldridge: 0.338146; IC95% [0.121221, 0.555071]; p bootstrap=0.0077; Holm=0.1771; estado=estimated/estimated.
+
+Referencias principales emparejadas; Holm entre ocho referencias:
+all_political_events
+matched_state / full / CGBS_aggregate_state: 0.039216; IC95% [-0.102781, 0.181212]; p bootstrap=0.6118; Holm=1.0000; estado=estimated/estimated.
+all_political_events
+matched_state / full / Wooldridge: 0.066874; IC95% [-0.002607, 0.136355]; p bootstrap=0.0381; Holm=0.3048; estado=estimated/estimated.
+mayor_attacks
+matched_state / full / CGBS_aggregate_state: 0.034314; IC95% [-0.041529, 0.110156]; p bootstrap=NA; Holm=NA; estado=estimated/degenerate_abs_t_distribution.
+mayor_attacks
+matched_state / full / Wooldridge: 0.014591; IC95% [-0.013889, 0.043071]; p bootstrap=0.3842; Holm=1.0000; estado=estimated/estimated.
+mayor_attacks_any_category
+matched_state / full / CGBS_aggregate_state: 0.034314; IC95% [-0.041529, 0.110156]; p bootstrap=NA; Holm=NA; estado=estimated/degenerate_abs_t_distribution.
+mayor_attacks_any_category
+matched_state / full / Wooldridge: 0.014591; IC95% [-0.013889, 0.043071]; p bootstrap=0.3913; Holm=1.0000; estado=estimated/estimated.
+mayor_murders
+matched_state / full / CGBS_aggregate_state: 0.019608; IC95% [-0.023731, 0.062946]; p bootstrap=NA; Holm=NA; estado=estimated/degenerate_abs_t_distribution.
+mayor_murders
+matched_state / full / Wooldridge: 0.010022; IC95% [-0.009400, 0.029444]; p bootstrap=0.2877; Holm=1.0000; estado=estimated/estimated.
+
+DESCOMPOSICIÓN TEMPORAL
+Mismo previo 2018–2020. Holm6 sólo para las seis referencias emparejadas; NA en la muestra original.
+matched_state / early_2021 / CGBS_aggregate_state: 0.215686; IC95% [-0.364938, 0.796311]; p bootstrap=0.6674; Holm=1.0000; estado=estimated/estimated.
+matched_state / early_2021 / Wooldridge: 0.263410; IC95% [-0.160609, 0.687428]; p bootstrap=0.4318; Holm=1.0000; estado=estimated/estimated.
+matched_state / full / CGBS_aggregate_state: 0.039216; IC95% [-0.102781, 0.181212]; p bootstrap=0.6118; Holm=1.0000; estado=estimated/estimated.
+matched_state / full / Wooldridge: 0.066874; IC95% [-0.002607, 0.136355]; p bootstrap=0.0381; Holm=0.2286; estado=estimated/estimated.
+matched_state / late_2022_2024 / CGBS_aggregate_state: -0.019608; IC95% [-0.179043, 0.139828]; p bootstrap=0.7710; Holm=1.0000; estado=estimated/estimated.
+matched_state / late_2022_2024 / Wooldridge: 0.001362; IC95% [-0.142590, 0.145315]; p bootstrap=0.9894; Holm=1.0000; estado=estimated/estimated.
+original / early_2021 / CGBS_aggregate_state: 0.114632; IC95% [0.033504, 0.195761]; p bootstrap=0.0071; Holm=NA; estado=estimated/estimated.
+original / early_2021 / Wooldridge: 0.120012; IC95% [0.031289, 0.208734]; p bootstrap=0.0086; Holm=NA; estado=estimated/estimated.
+original / full / CGBS_aggregate_state: 0.515153; IC95% [0.243968, 0.786339]; p bootstrap=0/9999 excedencias; resolución aproximada 0.0001; Holm=NA; estado=estimated/estimated.
+original / full / Wooldridge: 0.338146; IC95% [0.121221, 0.555071]; p bootstrap=0.0077; Holm=NA; estado=estimated/estimated.
+original / late_2022_2024 / CGBS_aggregate_state: 0.648660; IC95% [0.299921, 0.997399]; p bootstrap=0/9999 excedencias; resolución aproximada 0.0001; Holm=NA; estado=estimated/estimated.
+original / late_2022_2024 / Wooldridge: 0.410857; IC95% [0.122373, 0.699341]; p bootstrap=0.0164; Holm=NA; estado=estimated/estimated.
+
+CONTRASTE DIRECTO 2022–2024 MENOS 2021 (Holm4; no es efecto causal de captura)
+matched_state / full / Wooldridge: -0.262047; IC95% [-0.806900, 0.282806]; p bootstrap=0.6367; Holm=1.0000; estado=estimated/estimated.
+matched_state / full / capture_gap_state: -0.235294; IC95% [-0.901359, 0.430770]; p bootstrap=0.6352; Holm=1.0000; estado=estimated/estimated.
+original / full / Wooldridge: 0.290846; IC95% [-0.013162, 0.594853]; p bootstrap=0.1136; Holm=0.3408; estado=estimated/estimated.
+original / full / capture_gap_state: 0.534028; IC95% [0.213046, 0.855010]; p bootstrap=0/9999 excedencias; resolución aproximada 0.0001; Holm=0 numérico a la resolución bootstrap; no es p exacto; estado=estimated/estimated.
+
+COMPOSICIÓN DEL REGISTRO (Holm8)
+registry_lethal
+matched_state / full / CGBS_aggregate_state: -0.009804; IC95% [-0.153077, 0.133469]; p bootstrap=0.9097; Holm=1.0000; estado=estimated/estimated.
+registry_lethal
+matched_state / full / Wooldridge: 0.018243; IC95% [-0.094809, 0.131294]; p bootstrap=0.7850; Holm=1.0000; estado=estimated/estimated.
+registry_severe
+matched_state / full / CGBS_aggregate_state: -0.024510; IC95% [-0.154330, 0.105310]; p bootstrap=0.6773; Holm=1.0000; estado=estimated/estimated.
+registry_severe
+matched_state / full / Wooldridge: -0.019214; IC95% [-0.093217, 0.054788]; p bootstrap=0.4559; Holm=1.0000; estado=estimated/estimated.
+registry_lethal
+original / full / CGBS_aggregate_state: 0.357758; IC95% [0.138930, 0.576586]; p bootstrap=0/9999 excedencias; resolución aproximada 0.0001; Holm=0 numérico a la resolución bootstrap; no es p exacto; estado=estimated/estimated.
+registry_lethal
+original / full / Wooldridge: 0.223358; IC95% [0.046664, 0.400051]; p bootstrap=0.0239; Holm=0.1195; estado=estimated/estimated.
+registry_severe
+original / full / CGBS_aggregate_state: 0.413078; IC95% [0.173968, 0.652189]; p bootstrap=0/9999 excedencias; resolución aproximada 0.0001; Holm=0 numérico a la resolución bootstrap; no es p exacto; estado=estimated/estimated.
+registry_severe
+original / full / Wooldridge: 0.263799; IC95% [0.066259, 0.461339]; p bootstrap=0.0192; Holm=0.1152; estado=estimated/estimated.
+
+CAPTURA Y MEDICIÓN
+La metodología documenta reconstrucción retrospectiva de 2018–2021 en 2022, monitoreo mensual desde 2022 y cambio de Twitter a Google News desde marzo de 2023.
+En la muestra original, eventos de 2021 a 2022: tratados 74 a 199; controles 54 a 136. Con víctimas de seguridad: tratados 3 a 103; controles 2 a 58.
+La participación de víctimas de seguridad sube de 4.1% a 51.8% en tratados y de 3.7% a 42.6% en controles. El cambio de composición es material.
+El incremento de eventos con víctimas de seguridad equivale aritméticamente al 80% del incremento tratado y 68.3% del control. No es una descomposición causal del sesgo de captura.
+Un cambio proporcional parecido en captura puede producir una diferencia aditiva cuando los niveles iniciales son distintos. Ni efectos fijos estado-año ni matching garantizan eliminar ese problema.
+La exportación carece de fecha de ingreso/publicación, medio, URL e historial de versiones. No se identifica qué fracción del aumento es violencia real o mejor registro.
+Los pares acumulan sólo 34 eventos amplios en siete años (23 en tratados y 11 en controles). Desagregar por rol o tipo vuelve la evidencia particularmente escasa.
+registry_lethal reúne eventos con alguna etiqueta Asesinato o Ataque armado; registry_severe añade Atentado. Ataque armado incluye muertes según metodología.
+No se altera el filtro original de alcaldes (Asesinato/Atentado). Las etiquetas de un evento pueden ser múltiples; las participaciones no necesariamente suman 100%.
+
+INTERPRETACIÓN
+La comparación emparejada mejora soporte y balance observado; no establece tendencias paralelas contrafactuales, ausencia de interferencia o estabilidad diferencial de medición.
+Los métodos usan los mismos eventos: su concordancia no es evidencia independiente. La diferencia entre muestras combina composición, población objetivo y estimación, no una prueba causal de sesgo original.
+Los tres años previos y los eventos raros limitan los pretests. Nueve estados hacen frágil la aproximación inferencial. No rechazar un pretest no demuestra validez.
+Los IC t y los p bootstrap son procedimientos distintos. No se selecciona el que produzca significancia.
+La auditoría de 160 pruebas bootstrap detectó tres distribuciones degeneradas: los agregados estatales de los tres resultados de alcaldes en la muestra emparejada.
+Sus únicos cambios no nulos se concentran en Veracruz; numerador y error estándar se escalan juntos. Las 9999 réplicas tienen el mismo |t*|, dentro de tolerancia 1e-8*(1+|t observado|).
+Los p crudos 0/0/0.3325 responden a redondeo en una comparación estricta, no a evidencia inferencial. Se conservan en p_package/wild_p_raw_package, pero wild_p y p_declared son NA; siguen contando en Holm8/Holm24.
+Para distribuciones no degeneradas se conserva el procedimiento original y se reportan p_gt_tolerance/p_ge_tolerance y número de empates como sensibilidad, sin escoger según significancia.
+Los coeficientes y los IC t de esas tres filas se conservan como diagnósticos muy frágiles; no sustituyen una prueba bootstrap válida.
+La tabla conserva NA y fallas de identificación/convergencia; coeficientes PPML no convergentes no se presentan como inferencia válida.
+Holm corrige multiplicidad dentro de las familias declaradas, no selección, medición ni violaciones de identificación. Las estimaciones corresponden a eventos registrados por municipio-año, no porcentajes.
+El contrafactual para un efecto de retirar FORTASEG sería su continuación. La exposición es asignación 2020 / ingreso previo a COVID; no es gasto ejercido.
+2017, 2025 y 2026 no entran en esta extensión. El RD previo conserva su propio diseño y muestra. Se preservan datos crudos, estimaciones anteriores y manuscrito.
+
+ARCHIVOS Y REPRODUCCIÓN
+matched_pairs_readable.csv: municipios y sus contrapartes; sample_membership.csv: llaves y pertenencia; covariate_balance.csv: balance completo.
+primary_references.csv: 24 referencias, Holm24 y Holm8 emparejado. temporal_references.csv: ventanas y Holm6 emparejado.
+composition_references.csv: definiciones alternativas y Holm8. capture_gap_references.csv: contraste directo temporal y Holm4.
+all_estimates.csv: cuadrícula completa, incluyendo especificaciones secundarias, DiD binario, PPML y CGBS con IF municipal como sensibilidad.
+p_declared usa p bootstrap para Wooldridge, DiD binario y agregados estatales; usa p_value para las demás familias. p_value siempre conserva el p original de cada ajuste.
+Las referencias CGBS conservan el punto original y añaden clustering estatal. El IC antiguo IF municipal sólo se conserva en all_estimates.csv.
+Los ajustes Holm incluyen los fallos NA en el tamaño planificado. Las figuras muestran intervalos puntuales sin corrección simultánea.
+pretests.csv, support.csv, failures.csv, warnings.csv y leave_one_state.csv permiten examinar escasez, fallas y concentración.
+bootstrap_audit.csv conserva todas las distribuciones auditadas; veb_bootstrap_degeneracy_audit_2026_10_27.md documenta la corrección posterior a la estimación.
+1. Rscript Codigo/03_build_panel/83_veb_comparable_samples.R
+2. Rscript Codigo/04_analysis/84_veb_capture_audit.R
+3. python3 Codigo/04_analysis/85_run_veb_comparable_models.py
+4. Rscript Codigo/05_figures_tables/86_veb_comparability_results.R
+5. Ejecutar Codigo/tests/14_validate_veb_comparability.R con las instrucciones de su cabecera.
+Las firmas verifican datos, selección, plan y código; un cambio invalida la caché. Las validaciones independientes se guardan en la carpeta diagnostics correspondiente.
+
+VERIFICACIÓN INDEPENDIENTE
+2527/2527 comprobaciones aprobadas sobre20 ajustes guardados;131 archivos previos intactos.
+Se reconstruyeron seis resultados desde los datos crudos, muestras, matrices, coeficientes, CRV1, contrastes y ajustes Holm.
+Se auditaron160 distribuciones bootstrap escalares y104 pretests. La degeneración de tres pruebas se reprodujo mediante simulación independiente.
+La validación respalda los cálculos; no establece los supuestos de identificación causal.

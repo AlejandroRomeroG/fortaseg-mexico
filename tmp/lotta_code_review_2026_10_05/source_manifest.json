@@ -1,0 +1,28 @@
+[
+  {
+    "repo": "LoTTA",
+    "commit": "1fc3a9204828502e0f6ceb3aa03d412d2b1bdbc3",
+    "date": "2025-06-10T20:42:29Z",
+    "url": "https://codeload.github.com/JuliaMKowalska/LoTTA/zip/1fc3a9204828502e0f6ceb3aa03d412d2b1bdbc3",
+    "sha256": "1a7ac062fb780cf42caab5ba003706f5ed6494949ca8cd6259c07e34606d110d"
+  },
+  {
+    "repo": "RDD_unknown_cutoff",
+    "commit": "ade681e9baf62cd4b0e63cca7cde4e74c27c7733",
+    "date": "2025-11-10T00:58:47Z",
+    "url": "https://codeload.github.com/JuliaMKowalska/RDD_unknown_cutoff/zip/ade681e9baf62cd4b0e63cca7cde4e74c27c7733",
+    "sha256": "f7ec3c66c8006ae5cb88a90534805ae8a76323650948595dde7b503216a8158d"
+  },
+  {
+    "file": "paper.html",
+    "url": "https://arxiv.org/html/2406.11585v3",
+    "sha256": "85ca97d225a8766432fd2251988f7a175addee789f54832fadef75c56b42d92e",
+    "bytes": 520958
+  },
+  {
+    "file": "paper.pdf",
+    "url": "https://arxiv.org/pdf/2406.11585v3",
+    "sha256": "783b262955c5f6755f019128939258d904fe010975d445b9ac78f50cbfafacac",
+    "bytes": 1481824
+  }
+]

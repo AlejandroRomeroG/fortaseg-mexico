@@ -1,0 +1,18 @@
+{
+  "ucdp_complete_events": 25714,
+  "ucdp_complete_best": 149132,
+  "ucdp_municipal_events": 24400,
+  "ucdp_municipal_best": 56110,
+  "veb_index_only_rows": 374,
+  "veb_event_victim_rows": 3005,
+  "narrow_events": 59,
+  "narrow_history": {
+    "assigned_2020": 6,
+    "never_assigned_2016_2020": 49,
+    "past_only_2016_2019": 4
+  },
+  "veb_first_date": "2017-12-29",
+  "veb_last_date": "2026-07-29",
+  "passed": 26,
+  "checks": 26
+}

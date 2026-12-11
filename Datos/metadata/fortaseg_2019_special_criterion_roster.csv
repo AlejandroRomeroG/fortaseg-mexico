@@ -1,0 +1,19 @@
+criterion_code,cvegeo,state_name,municipality_name,population_2018_official,border_flag,port_flag,tourism_specialization_index,antisocial_pct,source_pdf_page
+MF,27001,Tabasco,Balancán,59696,1,0,,96.60,39
+MF,27017,Tabasco,Tenosique,62127,1,0,,95.01,39
+MPto,07097,Chiapas,Tonalá,93222,0,1,,91.66,40
+MPto,20079,Oaxaca,Salina Cruz,88767,0,1,,89.86,40
+MPto,27014,Tabasco,Paraíso,93721,0,1,,93.44,40
+MET,01003,Aguascalientes,Calvillo,59538,0,0,1.20,90.41,41
+MET,15062,México,Ocoyoacac,73207,0,0,1.65,92.74,41
+MET,15082,México,Tejupilco,83110,0,0,1.12,92.74,41
+MET,17004,Morelos,Ayala,88724,0,0,1.20,93.30,41
+MET,20385,Oaxaca,Santa Cruz Xoxocotlán,89249,0,0,1.17,90.92,41
+MET,20390,Oaxaca,Santa Lucía del Camino,50604,0,0,1.33,90.16,41
+MET,21043,Puebla,Cuetzalan del Progreso,50557,0,0,1.38,100.00,41
+MET,21085,Puebla,Izúcar de Matamoros,78822,0,0,1.32,90.89,41
+MET,24050,San Luis Potosí,Villa de Reyes,52402,0,0,1.11,90.20,41
+MET,27016,Tabasco,Teapa,57702,0,0,1.27,97.63,41
+MET,30038,Veracruz,Coatepec,93440,0,0,1.16,95.55,41
+MET,30068,Veracruz,Fortín,65842,0,0,1.56,91.11,41
+MET,30183,Veracruz,Tlapacoyan,62269,0,0,1.31,92.59,41

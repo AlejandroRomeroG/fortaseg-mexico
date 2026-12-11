@@ -1,0 +1,199 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: rdrobust
+Key: <cvegeo>
+   cvegeo value_org value_rank
+   <char>     <num>      <num>
+1:  20565        NA         81
+    sitopemu_b
+        <char>
+ 1:          0
+ 2:          1
+ 3:          2
+ 4:          3
+ 5:          4
+ 6:          5
+ 7:          6
+ 8:          7
+ 9:          9
+10:         96
+11:         97
+12:         98
+                                                                                                                                                                                                                                                                                                                                                                                                                      descrip
+                                                                                                                                                                                                                                                                                                                                                                                                                       <char>
+ 1:                                                                                                                                                                                                                                                                                                                                                                                                                 No aplica
+ 2:                                                                                                                                                                                   Contaba con una institución municipal formalmente constituida encargada del ejercicio de la función de seguridad pública, misma que operaba conforme a sus atribuciones legales establecidas en las disposiciones normativas aplicables
+ 3: Contaba con una institución municipal formalmente constituida encargada del ejercicio de la función de seguridad pública, misma que operaba conforme a sus atribuciones legales establecidas en las disposiciones normativas aplicables. Adicionalmente, otra(s) institución(es) de seguridad y/o cuerpos de seguridad comunales participaban conjuntamente con la institución municipal en el desarrollo de esta función
+ 4:                                                                                                                                                               No contaba con una institución municipal formalmente constituida que se haya encargado del ejercicio de la función de seguridad pública. En consecuencia, otra(s) institución(es) de seguridad realizaba(n) la función de seguridad pública en su municipio
+ 5:                                                                                                                                     No contaba con una institución municipal formalmente constituida que se haya encargado del ejercicio de la función de seguridad pública. En consecuencia, cuerpos de seguridad comunales organizados de manera autogestiva realizaban la función de seguridad pública en su municipio
+ 6:                                                               No contaba con una institución municipal formalmente constituida que se haya encargado del ejercicio de la función de seguridad pública. En consecuencia, cuerpos de seguridad comunales adscritos a alguna institución, unidad administrativa o área de la Administración Pública del municipio realizaban la función de seguridad pública en su municipio
+ 7:                                                                                                                                  No contaba con una institución municipal formalmente constituida que se haya encargado del ejercicio de la función de seguridad pública. No obstante, ninguna otra institución de seguridad ni cuerpos de seguridad comunales realizaban la función de seguridad pública en su municipio
+ 8:                                                                                                                                                                                                                                                                                                                                                                                                  Otra situación operativa
+ 9:                                                                                                                                                                                                                                                                                                                                                                                                           No identificado
+10:                                                                                                                                                                                                                                                                                                                                           No publicable por el principio de confidencialidad o por reserva de información
+11:                                                                                                                                                                                                                                                                                                                                                                                    No cuenta con elementos para responder
+12:                                                                                                                                                                                                                                                                                                                                                                                                 Información no disponible
+   orgapoli_i graojtt
+       <char>  <char>
+1:         11     NSS
+2:         12     NSS
+3:         13     NSS
+4:         14     NSS
+5:         21     NSS
+6:         22     NSS
+7:         30     NSS
+8:         40      81
+9:         99        
+    gradorga_b sexostt
+        <char>  <char>
+ 1:         11       0
+ 2:         12       0
+ 3:         13       0
+ 4:         21       0
+ 5:         22       0
+ 6:         23       0
+ 7:         31       0
+ 8:         32       0
+ 9:         33       0
+10:         41       0
+11:         42       0
+12:         43       0
+13:         44      81
+14:         50       0
+15:         60       0
+16:         70       0
+   cvegeo population_fixed running_2020 receipt_2020 allocation_2020 cve_ent
+   <char>            <num>        <num>        <num>           <num>  <char>
+1:  20565            46036       -53964            0               0      20
+ [1] "catalogos/institsp_b_cngmd2023.csv"                                       
+ [2] "catalogos/instregu_c_cngmd2023.csv"                                       
+ [3] "catalogos/instregu_d_cngmd2023.csv"                                       
+ [4] "catalogos/rnsnni1_cngmd2023.csv"                                          
+ [5] "catalogos/sitopemu_a_cngmd2023.csv"                                       
+ [6] "catalogos/ubicageo_f_cngmd2023.csv"                                       
+ [7] "conjunto_de_datos/0_indice_cngmd2023.csv"                                 
+ [8] "conjunto_de_datos/m3s1p1a_cngmd2023.csv"                                  
+ [9] "conjunto_de_datos/m3s1p1b_cngmd2023.csv"                                  
+[10] "conjunto_de_datos/m3s1p1c_cngmd2023.csv"                                  
+[11] "conjunto_de_datos/m3s1p1d_cngmd2023.csv"                                  
+[12] "diccionario_de_datos/diccionario_de_datos_m3s1p1a_cngmd2023.csv"          
+[13] "diccionario_de_datos/diccionario_de_datos_m3s1p1b_cngmd2023.csv"          
+[14] "diccionario_de_datos/diccionario_de_datos_m3s1p1c_cngmd2023.csv"          
+[15] "diccionario_de_datos/diccionario_de_datos_m3s1p1d_cngmd2023.csv"          
+[16] "diccionario_de_datos/readme.txt"                                          
+[17] "metadatos/metadatos_cngmd_2023.txt"                                       
+[18] "modelo_entidad_relacion/modelo_er_sit_oper_ejec_func_segpub_cngmd2023.png"
+[19] "readme.txt"                                                               
+[1] "catalogos/sitopemu_a_cngmd2023.csv"
+   sitopemu_a
+       <char>
+1:          0
+2:          1
+3:          2
+4:          3
+5:          4
+6:          9
+                                                                                                                                                                                                                                          descrip
+                                                                                                                                                                                                                                           <char>
+1:                                                                                                                                                                                                                                      No aplica
+2:        Contaba con una institución municipal formalmente constituida encargada del ejercicio de la función de seguridad pública, misma que operaba conforme a sus atribuciones legales establecidas en las disposiciones normativas aplicables
+3: No contaba con una institución municipal formalmente constituida que se haya encargado del ejercicio de la función de seguridad pública. En consecuencia, otra(s) institución(es) realizaba(n) la función de seguridad pública en su municipio
+4:       No contaba con una institución municipal formalmente constituida que se haya encargado del ejercicio de la función de seguridad pública. No obstante, ninguna otra institución realizaba la función de seguridad pública en su municipio
+5:                                                                                                                                                                                                                       Otra situación operativa
+6:                                                                                                                                                                                                                                No identificado
+[1] "conjunto_de_datos/0_indice_cngmd2023.csv"
+   ARCHIVO
+    <char>
+1: m3s1p1a
+2: m3s1p1b
+3: m3s1p1c
+4: m3s1p1d
+                                                                                                                                                                                                                                                                                                     CONTENIDO
+                                                                                                                                                                                                                                                                                                        <char>
+1:                                                                                                                                                                                Situación operativa que mejor describe el ejercicio de la función de seguridad pública en el municipio, durante el año 2022.
+2:                                                                                                                    Asociaciones en materia de Mando Único Policial u homólogo de la institución encargada de la función de seguridad pública con el Gobierno de la entidad federativa, durante el año 2022.
+3: Asociaciones en materia de Mando Único Policial u homólogo de la institución encargada de la función de seguridad pública con el Gobierno de la entidad federativa, tipo de instrumento regulatorio establecido , año de entrada en vigor, año de vencimiento y aspectos comprendidos, durante el año 2022.
+4:                                                                   Participación de instituciones en el ejercicio de la función de seguridad pública en el municipio, tipo de instrumento regulatorio, año de entrada en operaciones y año de cierre de operaciones, según institución, durante el año 2022.
+[1] "conjunto_de_datos/m3s1p1a_cngmd2023.csv"
+   ubicageo_f sitopemu_a cvegeo
+       <char>     <char> <char>
+1:       1001          1  01001
+2:       1002          1  01002
+3:       1003          1  01003
+4:       1004          1  01004
+5:       1005          1  01005
+6:       1006          1  01006
+[1] "conjunto_de_datos/m3s1p1b_cngmd2023.csv"
+   ubicageo_f rnsnni1 totalca1 cvegeo
+       <char>  <char>   <char> <char>
+1:       1001       2       NA  01001
+2:       1002       2       NA  01002
+3:       1003       1        1  01003
+4:       1004       1        1  01004
+5:       1005       2       NA  01005
+6:       1006       1        1  01006
+[1] "conjunto_de_datos/m3s1p1c_cngmd2023.csv"
+   ubicageo_f numeral
+       <char>  <char>
+1:       1001       1
+2:       1002       1
+3:       1003       1
+4:       1004       1
+5:       1005       1
+6:       1006       1
+                                                        nombre1 instregu_c
+                                                         <char>     <char>
+1:                                                    NO APLICA          0
+2:                                                    NO APLICA          0
+3:                         COORDINACION DE POLICIAS MUNICIPALES          1
+4:                                              MANDO UNIFICADO          1
+5:                                                    NO APLICA          0
+6: SECRETARIA DE SEGURIDAD PUBLICA DEL ESTADO DE AGUASCALIENTES          1
+   anios_a anios_b indefini aspect1 aspect2 aspect3 aspect4 aspect5 aspect6
+    <char>  <char>   <char>  <char>  <char>  <char>  <char>  <char>  <char>
+1:      NA      NA       NA      NA      NA      NA      NA      NA      NA
+2:      NA      NA       NA      NA      NA      NA      NA      NA      NA
+3:    2021    2022       NA                                       1        
+4:    2022      NA        1       1       1       1                        
+5:      NA      NA       NA      NA      NA      NA      NA      NA      NA
+6:    2021    2022       NA                                                
+   aspect7 aspect8 aspect9 aspect10 aspect11 aspect12 aspect13 aspect14
+    <char>  <char>  <char>   <char>   <char>   <char>   <char>   <char>
+1:      NA      NA      NA       NA       NA       NA       NA       NA
+2:      NA      NA      NA       NA       NA       NA       NA       NA
+3:                                                                     
+4:                                                                     
+5:      NA      NA      NA       NA       NA       NA       NA       NA
+6:                                                                     
+   aspect15 cvegeo
+     <char> <char>
+1:       NA  01001
+2:       NA  01002
+3:           01003
+4:           01004
+5:       NA  01005
+6:        1  01006
+[1] "conjunto_de_datos/m3s1p1d_cngmd2023.csv"
+   ubicageo_f institsp_b rnsnni1 instregu_d anio_a indefi_a anio_b indefi_b
+       <char>     <char>  <char>     <char> <char>   <char> <char>   <char>
+1:       1001          1       0          0     NA       NA     NA       NA
+2:       1001          2       0          0     NA       NA     NA       NA
+3:       1001          3       0          0     NA       NA     NA       NA
+4:       1001          4       0          0     NA       NA     NA       NA
+5:       1001          5       0          0     NA       NA     NA       NA
+6:       1002          1       0          0     NA       NA     NA       NA
+   cvegeo
+   <char>
+1:  01001
+2:  01001
+3:  01001
+4:  01001
+5:  01001
+6:  01002

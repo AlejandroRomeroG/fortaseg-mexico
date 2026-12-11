@@ -1,0 +1,7 @@
+recipient_history,cdmx,included_fe,municipalities,mayor_attacks,mayor_murders,all_political_events,mayor_attacks_any_category
+assigned_2020,FALSE,TRUE,258,2,0,883,3
+never_assigned_2016_2020,FALSE,TRUE,1712,28,24,646,31
+never_assigned_2016_2020,FALSE,FALSE,396,9,6,182,9
+past_only_2016_2019,FALSE,FALSE,84,2,1,109,2
+assigned_2020,TRUE,FALSE,16,0,0,18,0
+assigned_2020,FALSE,FALSE,12,1,1,66,1

@@ -1,0 +1,28 @@
+\begin{table}[H]
+\centering
+\caption{CGBS dose-specific level effects within the direct-loss support}
+\label{tab:substantive-effects}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{1.7in}rrrrr}
+\toprule
+Outcome & Dose pct. & Dose & ATT\((d\mid d)\) & Uniform low & Uniform high \\
+\midrule
+Public security spending & p10 & 0.66 & 0.18 & -1.29 & 1.65 \\
+Public security spending & p25 & 0.98 & -0.71 & -2.40 & 0.98 \\
+Public security spending & p50 & 1.56 & -0.87 & -2.61 & 0.87 \\
+Public security spending & p75 & 2.13 & -0.55 & -1.75 & 0.65 \\
+Public security spending & p90 & 3.30 & -0.89 & -2.43 & 0.65 \\
+Recorded retail-drug offenses & p10 & 0.67 & 22.49 & -24.66 & 69.65 \\
+Recorded retail-drug offenses & p25 & 0.99 & 16.41 & -9.29 & 42.10 \\
+Recorded retail-drug offenses & p50 & 1.59 & 11.04 & -8.80 & 30.89 \\
+Recorded retail-drug offenses & p75 & 2.23 & 11.87 & -13.85 & 37.58 \\
+Recorded retail-drug offenses & p90 & 3.35 & 21.51 & -20.74 & 63.76 \\
+\bottomrule
+\end{tabular}
+\vspace{0.35em}
+\begin{minipage}{0.96\textwidth}
+\footnotesize
+Notes: Dose is the 2020 FORTASEG allocation divided by mean 2017--2019 non-FORTASEG revenue, in percentage points. Rows evaluate the data-adaptive CCK curve near selected quantiles of the positive-dose distribution. ATT\((d\mid d)\) is a level effect of dose \(d\) relative to zero for municipalities observed at \(d\), identified under standard parallel trends. The confidence limits are simultaneous over the curve. Unlike the previous table, no linear TWFE slope is multiplied by an exposure contrast.
+\end{minipage}
+\end{table}

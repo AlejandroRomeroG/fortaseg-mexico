@@ -1,0 +1,5 @@
+outcome,operation,error
+"mayor_attacks","PPML_convergence","PPML did not converge. Numerical coefficients are retained as raw diagnostics, without inferential estimates."
+"mayor_attacks","PPML_target_collinearity","Unidentified target regressors removed by the estimator: post_intensity"
+"mayor_murders","PPML","No finite treatment coefficient: every exposed post-treatment observation has zero recorded events (separation)."
+"mayor_attacks_any_category","PPML_convergence","PPML did not converge. Numerical coefficients are retained as raw diagnostics, without inferential estimates."

@@ -1,0 +1,108 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: fixest
+Loading required package: fwildclusterboot
+
+Please cite as: 
+
+ Fischer & Roodman. (2021). fwildclusterboot: Fast Wild Cluster.
+ Bootstrap Inference for Linear Regression Models.
+ Available from https://cran.r-project.org/package=fwildclusterboot/.
+Loading required package: dqrng
+Loading required package: jsonlite
+Wrote models/wooldridge_pilot_sample_membership (4740 rows, 16 cols)
+Wrote models/wooldridge_pilot_sample_summary (2 rows, 14 cols)
+Wrote models/wooldridge_pilot_centering (6 rows, 5 cols)
+Wrote models/wooldridge_pilot_covariate_support (6 rows, 15 cols)
+Wrote models/wooldridge_pilot_state_support (62 rows, 5 cols)
+security_spending / conditional_intensity / 2017
+Too guarantee reproducibility, don't forget to set a global random seed
+**both** via `set.seed()` and `dqrng::dqset.seed()`.
+This message is displayed once every 8 hours.
+security_spending / conditional_intensity / 2018
+security_spending / conditional_intensity / 2019
+security_spending / conditional_intensity / 2021
+security_spending / conditional_intensity / 2022
+security_spending / conditional_intensity / 2023
+security_spending / conditional_intensity / 2024
+security_spending / conditional_intensity / post_average_vs_2020
+security_spending / conditional_intensity / post_minus_pre
+security_spending / conditional_extensive_intensive / 2017
+security_spending / conditional_extensive_intensive / 2018
+security_spending / conditional_extensive_intensive / 2019
+security_spending / conditional_extensive_intensive / 2021
+security_spending / conditional_extensive_intensive / 2022
+security_spending / conditional_extensive_intensive / 2023
+security_spending / conditional_extensive_intensive / 2024
+security_spending / conditional_extensive_intensive / post_average_vs_2020
+security_spending / conditional_extensive_intensive / post_minus_pre
+security_spending / heterogeneous_slopes / 2017
+security_spending / heterogeneous_slopes / 2018
+security_spending / heterogeneous_slopes / 2019
+security_spending / heterogeneous_slopes / 2021
+security_spending / heterogeneous_slopes / 2022
+security_spending / heterogeneous_slopes / 2023
+security_spending / heterogeneous_slopes / 2024
+security_spending / heterogeneous_slopes / post_average_vs_2020
+security_spending / heterogeneous_slopes / post_minus_pre
+security_spending / heterogeneous_cohort_trend / 2021
+security_spending / heterogeneous_cohort_trend / 2022
+security_spending / heterogeneous_cohort_trend / 2023
+security_spending / heterogeneous_cohort_trend / 2024
+security_spending / heterogeneous_cohort_trend / post_average_vs_2020
+narcomenudeo / conditional_intensity / 2017
+narcomenudeo / conditional_intensity / 2018
+narcomenudeo / conditional_intensity / 2019
+narcomenudeo / conditional_intensity / 2021
+narcomenudeo / conditional_intensity / 2022
+narcomenudeo / conditional_intensity / 2023
+narcomenudeo / conditional_intensity / 2024
+narcomenudeo / conditional_intensity / post_average_vs_2020
+narcomenudeo / conditional_intensity / post_minus_pre
+narcomenudeo / conditional_extensive_intensive / 2017
+narcomenudeo / conditional_extensive_intensive / 2018
+narcomenudeo / conditional_extensive_intensive / 2019
+narcomenudeo / conditional_extensive_intensive / 2021
+narcomenudeo / conditional_extensive_intensive / 2022
+narcomenudeo / conditional_extensive_intensive / 2023
+narcomenudeo / conditional_extensive_intensive / 2024
+narcomenudeo / conditional_extensive_intensive / post_average_vs_2020
+narcomenudeo / conditional_extensive_intensive / post_minus_pre
+narcomenudeo / heterogeneous_slopes / 2017
+narcomenudeo / heterogeneous_slopes / 2018
+narcomenudeo / heterogeneous_slopes / 2019
+narcomenudeo / heterogeneous_slopes / 2021
+narcomenudeo / heterogeneous_slopes / 2022
+narcomenudeo / heterogeneous_slopes / 2023
+narcomenudeo / heterogeneous_slopes / 2024
+narcomenudeo / heterogeneous_slopes / post_average_vs_2020
+narcomenudeo / heterogeneous_slopes / post_minus_pre
+narcomenudeo / heterogeneous_cohort_trend / 2021
+narcomenudeo / heterogeneous_cohort_trend / 2022
+narcomenudeo / heterogeneous_cohort_trend / 2023
+narcomenudeo / heterogeneous_cohort_trend / 2024
+narcomenudeo / heterogeneous_cohort_trend / post_average_vs_2020
+Warning message:
+Please note that the seeding behavior for random number generation for
+`boottest()` has changed with `fwildclusterboot` version 0.13.
+
+It will no longer be possible to exactly reproduce results produced by versions
+lower than 0.13.
+
+If your prior results were produced under sufficiently many bootstrap
+iterations, none of your conclusions will change. For more details about this
+change, please read the notes in
+[news.md](https://cran.r-project.org/web/packages/fwildclusterboot/news/news.html).
+This warning is displayed once per session. 
+Wrote models/wooldridge_pilot_estimates (64 rows, 26 cols)
+Wrote models/wooldridge_pilot_pretrend_tests (14 rows, 10 cols)
+Wrote models/wooldridge_pilot_fit_diagnostics (8 rows, 8 cols)
+Wrote models/wooldridge_pilot_coefficients (388 rows, 8 cols)
+Wrote models/wooldridge_pilot_warnings (1 rows, 4 cols)

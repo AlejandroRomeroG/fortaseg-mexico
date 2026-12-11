@@ -1,0 +1,132 @@
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+                                     check passed
+                                    <char> <lgcl>
+ 1:                      dated_plan_exists   TRUE
+ 2:          withdrawal_annual_source_keys   TRUE
+ 3:            withdrawal_six_outcome_grid   TRUE
+ 4:                 withdrawal_five_models   TRUE
+ 5:                withdrawal_fixed_config   TRUE
+ 6:                     withdrawal_sources   TRUE
+ 7:            withdrawal_fixed_assignment   TRUE
+ 8:       security_log_sample_and_contrast   TRUE
+ 9:           security_log_scale_and_order   TRUE
+10:         security_log_tail_prior_bounds   TRUE
+11:            security_log_support_states   TRUE
+12:    security_log_external_drift_anchors   TRUE
+13:        security_pc_sample_and_contrast   TRUE
+14:            security_pc_scale_and_order   TRUE
+15:          security_pc_tail_prior_bounds   TRUE
+16:             security_pc_support_states   TRUE
+17:     security_pc_external_drift_anchors   TRUE
+18:     inegi_homicide_sample_and_contrast   TRUE
+19:         inegi_homicide_scale_and_order   TRUE
+20:       inegi_homicide_tail_prior_bounds   TRUE
+21:          inegi_homicide_support_states   TRUE
+22:  inegi_homicide_external_drift_anchors   TRUE
+23:    sesnsp_homicide_sample_and_contrast   TRUE
+24:        sesnsp_homicide_scale_and_order   TRUE
+25:      sesnsp_homicide_tail_prior_bounds   TRUE
+26:         sesnsp_homicide_support_states   TRUE
+27: sesnsp_homicide_external_drift_anchors   TRUE
+28:        total_crime_sample_and_contrast   TRUE
+29:            total_crime_scale_and_order   TRUE
+30:          total_crime_tail_prior_bounds   TRUE
+31:             total_crime_support_states   TRUE
+32:     total_crime_external_drift_anchors   TRUE
+33:       narcomenudeo_sample_and_contrast   TRUE
+34:           narcomenudeo_scale_and_order   TRUE
+35:         narcomenudeo_tail_prior_bounds   TRUE
+36:            narcomenudeo_support_states   TRUE
+37:    narcomenudeo_external_drift_anchors   TRUE
+                                     check passed
+                                    <char> <lgcl>
+                                                                                             detail
+                                                                                             <char>
+ 1:                                                       Common plan required before either pilot.
+ 2:                         Annual source checked independently before constructing paired changes.
+ 3:                          All municipalities retained in the sample audit, including exclusions.
+ 4:                   Reference plus both RE scales and both IID references; no selective omission.
+ 5:             Fixed c and reduced-form target; three attempts total and frozen convergence gates.
+ 6:                Prepared sources/model texts and pre-estimation plan agree with recorded hashes.
+ 7:                        Year-repeated assignment reduced to a single fixed row per municipality.
+ 8:                           Independent four-column matrix contrast and missing/domain selection.
+ 9:      Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+10:        Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+11:   Municipalities counted once; state indices preserve geographic groups and special recipients.
+12: Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+13:                           Independent four-column matrix contrast and missing/domain selection.
+14:      Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+15:        Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+16:   Municipalities counted once; state indices preserve geographic groups and special recipients.
+17: Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+18:                           Independent four-column matrix contrast and missing/domain selection.
+19:      Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+20:        Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+21:   Municipalities counted once; state indices preserve geographic groups and special recipients.
+22: Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+23:                           Independent four-column matrix contrast and missing/domain selection.
+24:      Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+25:        Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+26:   Municipalities counted once; state indices preserve geographic groups and special recipients.
+27: Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+28:                           Independent four-column matrix contrast and missing/domain selection.
+29:      Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+30:        Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+31:   Municipalities counted once; state indices preserve geographic groups and special recipients.
+32: Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+33:                           Independent four-column matrix contrast and missing/domain selection.
+34:      Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+35:        Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+36:   Municipalities counted once; state indices preserve geographic groups and special recipients.
+37: Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+                                                                                             detail
+                                                                                             <char>
+      stage      scope
+     <char>     <char>
+ 1: prepare withdrawal
+ 2: prepare withdrawal
+ 3: prepare withdrawal
+ 4: prepare withdrawal
+ 5: prepare withdrawal
+ 6: prepare withdrawal
+ 7: prepare withdrawal
+ 8: prepare withdrawal
+ 9: prepare withdrawal
+10: prepare withdrawal
+11: prepare withdrawal
+12: prepare withdrawal
+13: prepare withdrawal
+14: prepare withdrawal
+15: prepare withdrawal
+16: prepare withdrawal
+17: prepare withdrawal
+18: prepare withdrawal
+19: prepare withdrawal
+20: prepare withdrawal
+21: prepare withdrawal
+22: prepare withdrawal
+23: prepare withdrawal
+24: prepare withdrawal
+25: prepare withdrawal
+26: prepare withdrawal
+27: prepare withdrawal
+28: prepare withdrawal
+29: prepare withdrawal
+30: prepare withdrawal
+31: prepare withdrawal
+32: prepare withdrawal
+33: prepare withdrawal
+34: prepare withdrawal
+35: prepare withdrawal
+36: prepare withdrawal
+37: prepare withdrawal
+      stage      scope
+     <char>     <char>
+
+37/37 checks passed; stage=prepare; scope=withdrawal.

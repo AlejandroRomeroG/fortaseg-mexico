@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\caption{CGBS continuous-treatment DID: average level effects}
+\label{tab:did-results}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.0in}rrrrrr}
+\toprule
+Outcome & ATT$^{loc}$ & SE & \(p\)-value & Pre-trend \(p\) & Munis. & Treated \\
+\midrule
+Public security spending & -0.532 & 0.090 & $<0.001$ & $<0.001$ & 1,777 & 250 \\
+Recorded retail-drug offenses & 16.161 & 3.825 & $<0.001$ & 0.014 & 2,350 & 262 \\
+\bottomrule
+\end{tabular}
+\vspace{0.35em}
+\begin{minipage}{0.96\textwidth}
+\footnotesize
+Notes: ATT$^{loc}$ is the average level effect of the observed positive FORTASEG-loss dose relative to zero dose. The estimator compares the mean 2017--2020 to the mean 2021--2024, requires all eight annual outcomes, and uses never recipients as controls. It equals the positive-dose versus zero-dose DID on the same balanced sample. The pre-trend column reports a 9,999-draw Gaussian multiplier max-$t$ test for 2017--2019 relative to 2020. The official \texttt{contdid} 0.1.0 CCK estimator does not support covariates or state-year fixed effects; the earlier fixed-effects slope is retained only as a benchmark.
+\end{minipage}
+\end{table}

@@ -1,0 +1,176 @@
+[
+  {
+    "path": "Codigo/04_analysis/67_lotta_withdrawal_pilot.R",
+    "bytes": 28487,
+    "md5": "352839235530646b46d83701dcc4bed2",
+    "sha256": "81154ae1573cba6061cfa5ab9f2f2c85990f12c9edf626d3d32a641d2532218d"
+  },
+  {
+    "path": "Datos/processed/models/lotta_withdrawal_model_iid_author.bug",
+    "bytes": 898,
+    "md5": "560f58024dc096712ce3e693e1d32a64",
+    "sha256": "8ccd6c7671297e8cd0a6237e2a68b9050aebc1976c7177dc7f63f05c633d3ae0"
+  },
+  {
+    "path": "Datos/processed/models/lotta_withdrawal_model_iid_matched.bug",
+    "bytes": 900,
+    "md5": "e2e7ea02b996a5eec952a0f7d6e4bfcd",
+    "sha256": "7883a7c6e26681707b99cf5bd45ead94db0c5c6eb11d0a88372ae5830edde6e3"
+  },
+  {
+    "path": "Datos/processed/models/lotta_withdrawal_model_state_re_0_5.bug",
+    "bytes": 1075,
+    "md5": "a782302d2399407c08026a87100aa7b1",
+    "sha256": "dedac584bf311cd1f399a2ebbe3d38f5c36a23cc284ad67cad26971f6575db1f"
+  },
+  {
+    "path": "Datos/processed/models/lotta_withdrawal_model_state_re_1.bug",
+    "bytes": 1075,
+    "md5": "a782302d2399407c08026a87100aa7b1",
+    "sha256": "dedac584bf311cd1f399a2ebbe3d38f5c36a23cc284ad67cad26971f6575db1f"
+  },
+  {
+    "path": "Datos/processed/models/lotta_withdrawal_model_state_re_2.bug",
+    "bytes": 1075,
+    "md5": "a782302d2399407c08026a87100aa7b1",
+    "sha256": "dedac584bf311cd1f399a2ebbe3d38f5c36a23cc284ad67cad26971f6575db1f"
+  },
+  {
+    "path": "R_libs_lotta/runjags/doc/UserGuide.Rtex",
+    "bytes": 79208,
+    "md5": "548248e7e46cc08ba314e67b186ccb4b",
+    "sha256": "fe3a94a7519430f877887a6c8673d9e6a3608d90de93f41f0d77f05de7c53846"
+  },
+  {
+    "path": "R_libs_lotta/runjags/doc/quickjags.Rmd",
+    "bytes": 10357,
+    "md5": "1a28269e76077364ed1d21a6fdb6899e",
+    "sha256": "708febd5f2bc992234165fdc8ed11c479df387c05f4c10a0404e94e1143c26b4"
+  },
+  {
+    "path": "tmp/lotta_code_review_2026_10_05/LoTTA-1fc3a9204828502e0f6ceb3aa03d412d2b1bdbc3/R/functions_main.R",
+    "bytes": 66802,
+    "md5": "8e9c5296f77e0e13b46ba2d07e76096d",
+    "sha256": "dee65e06a57212a9d0f50e198e39972309710c348c2860ca585c958dd1a6bf5a"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/README.md",
+    "bytes": 6820,
+    "md5": "9117aa4b7be7b6c5c3217300137899fd",
+    "sha256": "2ba101c3b626a02b4c6a72cd9df87012bd974db5846eaa6b730d1d8d63247a65"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/base.log",
+    "bytes": 3769,
+    "md5": "480e3cd84170116ce1b5784df4b7b95d",
+    "sha256": "5a798166cece853dff03dae08cd06f0186c4308c8aa91d0df14ab01eece9b9c8"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/base_factories.csv",
+    "bytes": 223,
+    "md5": "ac0c6bf9855c367e66d41d4524349332",
+    "sha256": "b5ae4421de55e8fff5356c0f1c906ad88dcc216dfff603885549e68cc6091155"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/base_probe.rds",
+    "bytes": 2942,
+    "md5": "1c5db35c1c5070f2a63ad7af788829e7",
+    "sha256": "56b45c5ed7b845c6d1c67f65e11af73a5f71cf9eff85acf65565664d40eff0a0"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/base_samplers.csv",
+    "bytes": 5495,
+    "md5": "af7ea5a8a02a6f7eb83b537d0a11cadd",
+    "sha256": "af8182e28b133bd740f89d8a6ddfe3ec189cf03f69f63d031e16c8adb9628a6b"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/base_session.txt",
+    "bytes": 697,
+    "md5": "18baf5021a7ac9ba721eed78338a2753",
+    "sha256": "5b87e41c090eaecc29101f3450db36b142137cb30a71b111145d8946e3003a80"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/compatibility_summary.csv",
+    "bytes": 616,
+    "md5": "01cb6e1cd7e30beeb4cffd0473bbd600",
+    "sha256": "b855a3bce07b4f570cce214c9d6a0612743d7100ad646fd5362ef7bf68dc9b20"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/glm.log",
+    "bytes": 2188,
+    "md5": "61e8fcf6448eb7de0fab67dfa62d5eab",
+    "sha256": "e8560a0ade186750763cb74d0a0006bd3d1d70bf1432707d72ef645a8f83c410"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/glm_factories.csv",
+    "bytes": 317,
+    "md5": "d5eafdf3ceeb0e699da5731be876e280",
+    "sha256": "e5f01c1fd83d50f27c60e49e660686d336f2e3a2dc8c7b5c9558d32870499f6a"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/glm_probe.rds",
+    "bytes": 2949,
+    "md5": "803d834f63930b518eb673a94f405030",
+    "sha256": "2884bfefbee0013f207712d9c54e1c1d2dee64fe6460a831d375bac6509c5e0b"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/glm_samplers.csv",
+    "bytes": 2376,
+    "md5": "e7f789e35b5053b040e9b682b1bc93cb",
+    "sha256": "db9ac56de3355f51a39ade42f35293012c829981ce92894a3ecf922cd7cd28ff"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/glm_session.txt",
+    "bytes": 697,
+    "md5": "18baf5021a7ac9ba721eed78338a2753",
+    "sha256": "5b87e41c090eaecc29101f3450db36b142137cb30a71b111145d8946e3003a80"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/installed_run_jags.R",
+    "bytes": 2419,
+    "md5": "b90f3a7263f018833d0bfbece07b726f",
+    "sha256": "2c5d54f0118e4fa5b3e0b53d0d6e370dfa5763ecb09fd6453340d835d78476fd"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/probe.R",
+    "bytes": 4601,
+    "md5": "b80438eea2aa96a89e2ce22e33668baf",
+    "sha256": "2302cee33670d795136b3713635de430bc42eb07444ac7be27a611c47591798b"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/run_jags_help.txt",
+    "bytes": 22142,
+    "md5": "afca6c7eeaf44abf983b4bc9a4f95dbc",
+    "sha256": "c03e01b903165de94c6a6596ecbb025235d296014c68ef20fb6a4aa4ab8dd429"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/runjags_all_default_options.txt",
+    "bytes": 945,
+    "md5": "04fabf7f97066c867bb30b8c678cd0f6",
+    "sha256": "1563ddc7df0223a7ab8531133b6aa3528550dc5ce67b7b19f88639527a61db18"
+  },
+  {
+    "path": "tmp/lotta_glm_sampler_probe_2026_10_05/runjags_default_options.txt",
+    "bytes": 110,
+    "md5": "91cbfb712aace8c3083747986b25f4b9",
+    "sha256": "c82936879c5b123f937214dcfdcfaa4cf30a2e6a8416610b8c7081bd7da9be6d"
+  },
+  {
+    "path": "tmp/lotta_runtime_build_2026_10_05/JAGS-4.3.2/src/modules/glm/glm.cc",
+    "bytes": 2033,
+    "md5": "4026930b230106ef7ce091a3faf610dd",
+    "sha256": "a2e4ac4a3113d6f79fec5febf2086c90e66518c0080691a230ef8f4a8ff3da9c"
+  },
+  {
+    "path": "tmp/lotta_runtime_build_2026_10_05/JAGS-4.3.2/src/modules/glm/samplers/GLMFactory.cc",
+    "bytes": 12750,
+    "md5": "ce42b00d17521d814260701f13b8ba5b",
+    "sha256": "8b6ca97436c4ee1b51467843ffcda378aedfbb63e8e8b16cd9f4ce64078c23b5"
+  },
+  {
+    "path": "tmp/lotta_runtime_build_2026_10_05/JAGS-4.3.2/src/modules/glm/samplers/GLMGenericFactory.cc",
+    "bytes": 2725,
+    "md5": "d6d486689ca005868cbae2a56ffe3af1",
+    "sha256": "2f27d74a1bc331e307e2db2d4b603ed0088663cc117475c6ba8c49317d169529"
+  }
+]

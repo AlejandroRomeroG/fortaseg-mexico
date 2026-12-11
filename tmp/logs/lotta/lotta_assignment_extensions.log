@@ -1,0 +1,1763 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Wrote models/lotta_assignment_fit_plan (10 rows, 18 cols)
+Wrote diagnostics/lotta_assignment_samples (486 rows, 6 cols)
+Wrote diagnostics/lotta_assignment_input_summary (2 rows, 13 cols)
+Wrote diagnostics/lotta_assignment_source_manifest (65 rows, 3 cols)
+Wrote diagnostics/lotta_assignment_package_versions (10 rows, 3 cols)
+Loading required package: LoTTA
+Loading required package: runjags
+Loading required package: ggplot2
+Loading required package: ggpubr
+Loading required package: posterior
+This is posterior version 1.7.0
+
+Attaching package: ‘posterior’
+
+The following objects are masked from ‘package:stats’:
+
+    mad, sd, var
+
+The following objects are masked from ‘package:base’:
+
+    %in%, match
+
+Loading required package: coda
+Loading required package: bayestestR
+Warning messages:
+1: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+2: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+Wrote diagnostics/lotta_assignment_nojump_models (4 rows, 8 cols)
+Wrote diagnostics/lotta_assignment_nojump_bins (40 rows, 10 cols)
+Wrote diagnostics/lotta_assignment_quantization_smoke (93 rows, 8 cols)
+Starting rule2019_unknown_eta05 attempt 2; seed 20261107
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:10:37 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 3
+   Total graph size: 978
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:10:39 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 9
+   Total graph size: 3901
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 4000
+-------------------------------------------------| 4000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 10000
+-------------------------------------------------| 10000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (11 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (130 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (20 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (110 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (11 rows, 15 cols)
+Finished rule2019_unknown_eta05 attempt 2: diagnostics_failed
+Starting rule2019_unknown_eta05 attempt 3; seed 20261108
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:11:29 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 3
+   Total graph size: 978
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:11:31 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 9
+   Total graph size: 3901
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 8000
+-------------------------------------------------| 8000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 40000
+-------------------------------------------------| 40000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Following the progress of chain 4 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:11:31 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 9
+   Total graph size: 3901
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits4.txt
+. Initializing model
+. Adapting 8000
+-------------------------------------------------| 8000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 40000
+-------------------------------------------------| 40000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (12 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (142 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (22 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (120 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (12 rows, 15 cols)
+Finished rule2019_unknown_eta05 attempt 3: diagnostics_failed
+Starting rule2019_unknown_eta10 attempt 2; seed 20261207
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:13:17 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 3
+   Total graph size: 978
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:13:20 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 9
+   Total graph size: 3901
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 4000
+-------------------------------------------------| 4000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 10000
+-------------------------------------------------| 10000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Identical densities found along different segments of the distribution,
+  choosing rightmost.
+Wrote models/lotta_assignment_attempts (13 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (154 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (24 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (130 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (13 rows, 15 cols)
+Finished rule2019_unknown_eta10 attempt 2: diagnostics_failed
+Starting rule2019_unknown_eta10 attempt 3; seed 20261208
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:14:10 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 3
+   Total graph size: 978
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:14:12 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 9
+   Total graph size: 3901
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 8000
+-------------------------------------------------| 8000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 40000
+-------------------------------------------------| 40000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (14 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (166 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (26 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (140 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (14 rows, 15 cols)
+Finished rule2019_unknown_eta10 attempt 3: diagnostics_failed
+Starting rule2019_unknown_eta20 attempt 2; seed 20261307
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:15:47 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 3
+   Total graph size: 978
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:15:49 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 9
+   Total graph size: 3901
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 4000
+-------------------------------------------------| 4000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 10000
+-------------------------------------------------| 10000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (15 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (178 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (28 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (150 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (15 rows, 15 cols)
+Finished rule2019_unknown_eta20 attempt 2: diagnostics_failed
+Starting rule2019_unknown_eta20 attempt 3; seed 20261308
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:16:40 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 3
+   Total graph size: 978
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:16:42 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 9
+   Total graph size: 3901
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 8000
+-------------------------------------------------| 8000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 40000
+-------------------------------------------------| 40000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Following the progress of chain 2 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:16:42 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 9
+   Total graph size: 3901
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits2.txt
+. Initializing model
+. Adapting 8000
+-------------------------------------------------| 8000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 40000
+-------------------------------------------------| 40000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (16 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (190 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (30 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (160 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (16 rows, 15 cols)
+Finished rule2019_unknown_eta20 attempt 3: diagnostics_failed
+Starting rule2019_fixed_eta10 attempt 2; seed 20261407
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:18:26 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 8
+   Total graph size: 3894
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 4000
+-------------------------------------------------| 4000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 10000
+-------------------------------------------------| 10000
+************************************************** 100%
+. . . . . . . . . . . . Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 11 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (17 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (201 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (31 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (170 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (17 rows, 15 cols)
+Finished rule2019_fixed_eta10 attempt 2: diagnostics_failed
+Starting rule2019_fixed_eta10 attempt 3; seed 20261408
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:19:07 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 8
+   Total graph size: 3894
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 8000
+-------------------------------------------------| 8000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . . . . . . . . . Updating 40000
+-------------------------------------------------| 40000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 11 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (18 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (212 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (32 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (180 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (18 rows, 15 cols)
+Finished rule2019_fixed_eta10 attempt 3: diagnostics_failed
+Starting rule2019_narrow_eta10 attempt 2; seed 20261507
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:20:20 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 3
+   Total graph size: 978
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:20:22 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 9
+   Total graph size: 3901
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 4000
+-------------------------------------------------| 4000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 10000
+-------------------------------------------------| 10000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Following the progress of chain 3 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:20:22 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 9
+   Total graph size: 3901
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits3.txt
+. Initializing model
+. Adapting 4000
+-------------------------------------------------| 4000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 10000
+-------------------------------------------------| 10000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (19 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (224 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (34 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (190 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (19 rows, 15 cols)
+Finished rule2019_narrow_eta10 attempt 2: diagnostics_failed
+Starting rule2019_narrow_eta10 attempt 3; seed 20261508
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:21:09 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 3
+   Total graph size: 978
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:21:11 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 9
+   Total graph size: 3901
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 8000
+-------------------------------------------------| 8000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 40000
+-------------------------------------------------| 40000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Following the progress of chain 3 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:21:11 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 240
+   Unobserved stochastic nodes: 9
+   Total graph size: 3901
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits3.txt
+. Initializing model
+. Adapting 8000
+-------------------------------------------------| 8000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 40000
+-------------------------------------------------| 40000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Identical densities found along different segments of the distribution,
+  choosing rightmost.
+Wrote models/lotta_assignment_attempts (20 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (236 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (36 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (200 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (20 rows, 15 cols)
+Finished rule2019_narrow_eta10 attempt 3: diagnostics_failed
+Starting rule2020_unknown_eta05 attempt 2; seed 20261607
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:22:36 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 3
+   Total graph size: 1002
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:22:38 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 9
+   Total graph size: 3997
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 4000
+-------------------------------------------------| 4000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 10000
+-------------------------------------------------| 10000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (21 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (248 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (38 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (210 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (21 rows, 15 cols)
+Finished rule2020_unknown_eta05 attempt 2: diagnostics_failed
+Starting rule2020_unknown_eta05 attempt 3; seed 20261608
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:23:23 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 3
+   Total graph size: 1002
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:23:25 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 9
+   Total graph size: 3997
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 8000
+-------------------------------------------------| 8000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 40000
+-------------------------------------------------| 40000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (22 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (260 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (40 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (220 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (22 rows, 15 cols)
+Finished rule2020_unknown_eta05 attempt 3: diagnostics_failed
+Starting rule2020_unknown_eta10 attempt 2; seed 20261707
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:24:59 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 3
+   Total graph size: 1002
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:25:01 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 9
+   Total graph size: 3997
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 4000
+-------------------------------------------------| 4000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 10000
+-------------------------------------------------| 10000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (23 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (272 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (42 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (230 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (23 rows, 15 cols)
+Finished rule2020_unknown_eta10 attempt 2: diagnostics_failed
+Starting rule2020_unknown_eta10 attempt 3; seed 20261708
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:25:45 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 3
+   Total graph size: 1002
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:25:47 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 9
+   Total graph size: 3997
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 8000
+-------------------------------------------------| 8000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 40000
+-------------------------------------------------| 40000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Following the progress of chain 2 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:25:47 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 9
+   Total graph size: 3997
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits2.txt
+. Initializing model
+. Adapting 8000
+-------------------------------------------------| 8000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 40000
+-------------------------------------------------| 40000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (24 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (284 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (44 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (240 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (24 rows, 15 cols)
+Finished rule2020_unknown_eta10 attempt 3: diagnostics_failed
+Starting rule2020_unknown_eta20 attempt 2; seed 20261807
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:27:32 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 3
+   Total graph size: 1002
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:27:35 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 9
+   Total graph size: 3997
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 4000
+-------------------------------------------------| 4000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 10000
+-------------------------------------------------| 10000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (25 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (296 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (46 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (250 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (25 rows, 15 cols)
+Finished rule2020_unknown_eta20 attempt 2: diagnostics_failed
+Starting rule2020_unknown_eta20 attempt 3; seed 20261808
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:28:31 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 3
+   Total graph size: 1002
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:28:33 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 9
+   Total graph size: 3997
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 8000
+-------------------------------------------------| 8000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 40000
+-------------------------------------------------| 40000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (26 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (308 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (48 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (260 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (26 rows, 15 cols)
+Finished rule2020_unknown_eta20 attempt 3: diagnostics_failed
+Starting rule2020_fixed_eta10 attempt 2; seed 20261907
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:30:31 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 8
+   Total graph size: 3990
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 4000
+-------------------------------------------------| 4000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 10000
+-------------------------------------------------| 10000
+************************************************** 100%
+. . . . . . . . . . . . Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 11 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (27 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (319 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (49 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (270 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (27 rows, 15 cols)
+Finished rule2020_fixed_eta10 attempt 2: diagnostics_failed
+Starting rule2020_fixed_eta10 attempt 3; seed 20261908
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:31:17 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 8
+   Total graph size: 3990
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 8000
+-------------------------------------------------| 8000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . . . . . . . . . Updating 40000
+-------------------------------------------------| 40000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 11 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (28 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (330 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (50 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (280 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (28 rows, 15 cols)
+Finished rule2020_fixed_eta10 attempt 3: diagnostics_failed
+Starting rule2020_narrow_eta10 attempt 2; seed 20262007
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:32:50 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 3
+   Total graph size: 1002
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:32:53 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 9
+   Total graph size: 3997
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 4000
+-------------------------------------------------| 4000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 10000
+-------------------------------------------------| 10000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (29 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (342 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (52 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (290 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (29 rows, 15 cols)
+Finished rule2020_narrow_eta10 attempt 2: diagnostics_failed
+Starting rule2020_narrow_eta10 attempt 3; seed 20262008
+Running the simulation using the simple method... (output will be
+displayed once the simulation has termianted)
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:33:52 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 3
+   Total graph size: 1002
+
+WARNING: Unused variable(s) in data table:
+ublt
+ubrt
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 100
+-------------------------------------------------| 100
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 1000
+-------------------------------------------------| 1000
+************************************************** 100%
+. . Updating 500
+-------------------------------------------------| 500
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Finished running the simulation
+Calling 4 simulations using the parallel method...
+Following the progress of chain 1 (the program will wait for all chains
+to finish before continuing):
+Welcome to JAGS 4.3.2 on Mon Oct  5 17:33:54 2026
+JAGS is free software and comes with ABSOLUTELY NO WARRANTY
+Loading module: basemod: ok
+Loading module: bugs: ok
+. . Reading data file data.txt
+. Compiling model graph
+   Resolving undeclared variables
+   Allocating nodes
+Graph information:
+   Observed stochastic nodes: 246
+   Unobserved stochastic nodes: 9
+   Total graph size: 3997
+
+WARNING: Unused variable(s) in data table:
+seed
+
+. Reading parameter file inits1.txt
+. Initializing model
+. Adapting 8000
+-------------------------------------------------| 8000
+++++++++++++++++++++++++++++++++++++++++++++++++++ 100%
+Adaptation successful
+. Updating 20000
+-------------------------------------------------| 20000
+************************************************** 100%
+. . . . . . . . . . . . . Updating 40000
+-------------------------------------------------| 40000
+************************************************** 100%
+. . . . Updating 0
+. Deleting model
+. 
+All chains have finished
+Simulation complete.  Reading coda files...
+Coda files loaded successfully
+Calculating summary statistics...
+Calculating the Gelman-Rubin statistic for 12 variables....
+Finished running the simulation
+Wrote models/lotta_assignment_attempts (30 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (354 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (54 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (300 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (30 rows, 15 cols)
+Finished rule2020_narrow_eta10 attempt 3: diagnostics_failed
+There were 20 warnings (use warnings() to see them)
+Wrote models/lotta_assignment_attempts (30 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (354 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (54 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (300 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (30 rows, 15 cols)
+Pilot finished. Inspect statuses and convergence; posterior positivity of j is imposed by its prior.

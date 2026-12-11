@@ -1,0 +1,39 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: rdrobust
+[PASS] input_schema_calendar_and_unique_keys -- rows 19656 municipalities 2457
+[PASS] contrast_schema_and_unique_keys -- rows 110565 outcome/contrast/variant groups 45
+[PASS] assignment_and_denominator_match_historical_sources -- Both score choices use the same 2020 receipt, allocation and fixed denominator.
+[PASS] assignment_is_constant_across_all_eight_years -- No annual denominator or treatment drift.
+[PASS] contrasts_keep_2020_treatment_for_both_scores -- No accidental substitution of 2019 treatment in corroboration.
+[PASS] reception_is_fuzzy_not_sharp -- Recipients below score2020 cutoff: 48
+[PASS] fixed_population_rates_and_annual_log_use_original_numerators -- Real-2020 fiscal numerator, INEGI counts, fixed reference residents; log before averaging.
+[PASS] monthly_calendar_and_blackout_masks_reconcile -- A year with any blackout or missing month is invalid; true homicide zero is retained when other crime is reported.
+[PASS] monthly_counts_reconcile_with_existing_annual_source -- All shared finite municipality-years reconcile for homicide, total and retail-drug counts.
+[PASS] audited_and_reporting_zero_sensitivity_rates_match_sources -- Only reporting coverage distinguishes audited from retain_reporting_zeros.
+[PASS] all_contrasts_complete_sample_and_mean_identities -- 45 independent matrix reconstructions; annual log means included.
+[PASS] short_and_long_common_sample_is_identical -- The common-sample sensitivity isolates horizon changes from attrition.
+[PASS] estimate_grid_is_unique_complete_and_labeled -- estimates 189 first stages 84 primary 6
+[PASS] successful_and_failed_estimates_are_not_maquillaged -- Statuses: ok 189
+[PASS] all_estimate_samples_bandwidth_support_and_effective_clusters_match -- 189 sample/support reconstructions, including selected MSE bandwidths and donuts.
+[PASS] all_conventional_estimates_match_independent_weighted_ols_or_wald -- RF and fuzzy use the same outcome sample; Wald oracle evaluates its first stage at the fuzzy model's actual h.
+[PASS] primary_six_and_cluster_six_match_direct_rdrobust_RBC_oracle -- 12 direct oracle calls; conventional, bias-corrected, robust SE, p and CI all agree.
+[PASS] saved_fixed_bandwidth_first_stages_match_fuzzy_ratio_and_sample -- Fixed-bandwidth ratios checked: 72 ; MSE models have separately selected bandwidths and use the direct OLS oracle above.
+[PASS] saved_MSE_and_fixed_first_stages_match_their_fuzzy_bandwidths -- 84 saved first stages have matching h/b, sample and clusters; all 12 MSE ratios reconcile.
+[PASS] support_manifest_reconciles_universe_attrition_and_exceptions -- 45 support summaries preserve eligible exceptions below the threshold and the full assignment universe.
+[PASS] paired_pre_post_reduced_form_decomposition_is_exact -- Pre and post are estimated on the identical complete municipality sample, preserving covariance by differencing first.
+[PASS] holm_six_family_and_full_post_scan_recompute_exactly -- Block size fixed at 6; full post scan hypotheses: 159
+[PASS] missingness_holm_recomputes -- Missingness diagnostics retain their own six-outcome correction.
+[PASS] approximate_mde_is_only_precision_formula -- MDE is approximate and normal-based; it does not establish equivalence or causal validity.
+[PASS] source_manifest_md5_and_sizes_match_current_inputs -- Datos/model_inputs/fortaseg_population_rd_rule_year_panel.parquet; Datos/model_inputs/fiscal_adjustment_panel.parquet; Datos/processed/sesnsp_crime/sesnsp_selected_outcomes_municipality_month.parquet
+[PASS] input_builder_reproduces_exact_values_without_overwriting_outputs -- Builder19 re-executed with file writers replaced by in-memory capture; no saved model/input changed.
+[PASS] estimator_session_information_is_present -- R and package versions retained by estimator56.
+Wrote diagnostics/rd_withdrawal_validation_checks (27 rows, 3 cols)
+All 27 independent withdrawal RD validation checks passed.

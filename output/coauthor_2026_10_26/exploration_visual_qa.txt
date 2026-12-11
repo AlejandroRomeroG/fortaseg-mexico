@@ -1,0 +1,14 @@
+QA del notebook — 26 de octubre de 2026
+
+El notebook final valida nbformat; ejecutó 14 celdas de código en orden, sin outputs de error y con dos PNG incrustados. Las 26 comprobaciones de datos aprobaron. Las fuentes de las celdas coinciden con el builder final. Los seis archivos de entrada conservan sus hashes. No queda kernelspec temporal y no se instaló kernel global.
+
+La vista HTML fue inspeccionada en Edge a tamaño de lectura mediante capturas del encabezado/resumen, figuras y cierre. Se corrigieron encabezados/listas y truncamiento de rutas. El resumen, tablas y notas coinciden con las salidas ejecutadas; las dos figuras tienen leyendas y fuentes legibles. Sus archivos originales no fueron modificados. Sólo se muestran agregados, sin nombres ni IDs de víctimas.
+
+La última corrección del renderer HTML se aplicó a la vista del notebook ya ejecutado; no alteró celdas ni cálculos. El cuaderno es descriptivo: períodos parciales, cobertura geográfica variable y diferencias de universo siguen explícitos. El servidor y la pestaña usados para revisión fueron temporales.
+
+SHA256 de los artefactos revisados:
+7bbbffacfa740105d5767bcac08e03a5a7eff781bf14ca05f91e309b669d758e  Codigo/05_figures_tables/77_coauthor_exploration_notebook.py
+097b6729e48c290e9f73e1a81d7ca8b1c8454928a610de6db5d3436ac8a8f459  output/coauthor_2026_10_26/exploration.ipynb
+0b682c272611e976e769f80c0a61af42a0704636280344fbcedd038aca9f1829  output/coauthor_2026_10_26/exploration_preview.html
+eb48d560042fe0875fd1b541dea3e2c5e81e1ac4ea902ea058d835bd7c7f9f53  output/coauthor_2026_10_26/ucdp_geographic_coverage_audit.png
+13390e92a17cca1a18e9bf7d6305901e8bbfcfe47dc3df2ceb31bd6ff28294fd  output/coauthor_2026_10_26/political_violence_scope_audit.png

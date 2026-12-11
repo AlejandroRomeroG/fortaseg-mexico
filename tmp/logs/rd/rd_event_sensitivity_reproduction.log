@@ -1,0 +1,77 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: rdrobust
+Loading required package: HonestDiD
+Event covariance: security_log; n=1851; PSD=TRUE; all oracles=TRUE
+Event covariance: security_pc; n=1851; PSD=TRUE; all oracles=TRUE
+Event covariance: inegi_homicide; n=2457; PSD=TRUE; all oracles=TRUE
+Event covariance: sesnsp_homicide; n=957; PSD=TRUE; all oracles=TRUE
+Event covariance: total_crime; n=957; PSD=TRUE; all oracles=TRUE
+Event covariance: narcomenudeo; n=957; PSD=TRUE; all oracles=TRUE
+Wrote models/rd_event_sensitivity_events (42 rows, 14 cols)
+Wrote models/rd_event_sensitivity_covariance (294 rows, 4 cols)
+Wrote models/rd_event_sensitivity_support (6 rows, 16 cols)
+Wrote models/rd_event_sensitivity_samples (14742 rows, 6 cols)
+Wrote models/rd_event_sensitivity_covariance_oracles (18 rows, 10 cols)
+Wrote models/rd_event_sensitivity_sources (3 rows, 3 cols)
+Reusing identical validated checkpoint: security_log_marginal_M0.rds
+Reusing identical validated checkpoint: security_log_marginal_M0.5.rds
+Reusing identical validated checkpoint: security_log_marginal_M1.rds
+Reusing identical validated checkpoint: security_log_marginal_M2.rds
+Reusing identical validated checkpoint: security_log_bonferroni_six_M0.rds
+Reusing identical validated checkpoint: security_log_bonferroni_six_M0.5.rds
+Reusing identical validated checkpoint: security_log_bonferroni_six_M1.rds
+Reusing identical validated checkpoint: security_log_bonferroni_six_M2.rds
+Reusing identical validated checkpoint: security_pc_marginal_M0.rds
+Reusing identical validated checkpoint: security_pc_marginal_M0.5.rds
+Reusing identical validated checkpoint: security_pc_marginal_M1.rds
+Reusing identical validated checkpoint: security_pc_marginal_M2.rds
+Reusing identical validated checkpoint: security_pc_bonferroni_six_M0.rds
+Reusing identical validated checkpoint: security_pc_bonferroni_six_M0.5.rds
+Reusing identical validated checkpoint: security_pc_bonferroni_six_M1.rds
+Reusing identical validated checkpoint: security_pc_bonferroni_six_M2.rds
+Reusing identical validated checkpoint: inegi_homicide_marginal_M0.rds
+Reusing identical validated checkpoint: inegi_homicide_marginal_M0.5.rds
+Reusing identical validated checkpoint: inegi_homicide_marginal_M1.rds
+Reusing identical validated checkpoint: inegi_homicide_marginal_M2.rds
+Reusing identical validated checkpoint: inegi_homicide_bonferroni_six_M0.rds
+Reusing identical validated checkpoint: inegi_homicide_bonferroni_six_M0.5.rds
+Reusing identical validated checkpoint: inegi_homicide_bonferroni_six_M1.rds
+Reusing identical validated checkpoint: inegi_homicide_bonferroni_six_M2.rds
+Reusing identical validated checkpoint: sesnsp_homicide_marginal_M0.rds
+Reusing identical validated checkpoint: sesnsp_homicide_marginal_M0.5.rds
+Reusing identical validated checkpoint: sesnsp_homicide_marginal_M1.rds
+Reusing identical validated checkpoint: sesnsp_homicide_marginal_M2.rds
+Reusing identical validated checkpoint: sesnsp_homicide_bonferroni_six_M0.rds
+Reusing identical validated checkpoint: sesnsp_homicide_bonferroni_six_M0.5.rds
+Reusing identical validated checkpoint: sesnsp_homicide_bonferroni_six_M1.rds
+Reusing identical validated checkpoint: sesnsp_homicide_bonferroni_six_M2.rds
+Reusing identical validated checkpoint: total_crime_marginal_M0.rds
+Reusing identical validated checkpoint: total_crime_marginal_M0.5.rds
+Reusing identical validated checkpoint: total_crime_marginal_M1.rds
+Reusing identical validated checkpoint: total_crime_marginal_M2.rds
+Reusing identical validated checkpoint: total_crime_bonferroni_six_M0.rds
+Reusing identical validated checkpoint: total_crime_bonferroni_six_M0.5.rds
+Reusing identical validated checkpoint: total_crime_bonferroni_six_M1.rds
+Reusing identical validated checkpoint: total_crime_bonferroni_six_M2.rds
+Reusing identical validated checkpoint: narcomenudeo_marginal_M0.rds
+Reusing identical validated checkpoint: narcomenudeo_marginal_M0.5.rds
+Reusing identical validated checkpoint: narcomenudeo_marginal_M1.rds
+Reusing identical validated checkpoint: narcomenudeo_marginal_M2.rds
+Reusing identical validated checkpoint: narcomenudeo_bonferroni_six_M0.rds
+Reusing identical validated checkpoint: narcomenudeo_bonferroni_six_M0.5.rds
+Reusing identical validated checkpoint: narcomenudeo_bonferroni_six_M1.rds
+Reusing identical validated checkpoint: narcomenudeo_bonferroni_six_M2.rds
+Wrote models/rd_event_sensitivity_confidence_sets (48 rows, 25 cols)
+Wrote models/rd_event_sensitivity_confidence_grid (48999 rows, 7 cols)
+Wrote models/rd_event_sensitivity_confidence_components (48 rows, 8 cols)
+Wrote models/rd_event_sensitivity_grid_attempts (49 rows, 14 cols)
+Wrote models/rd_event_sensitivity_original_intervals (12 rows, 12 cols)
+HonestDiD completed for requested outcomes; see full confidence-set status and grid audit.

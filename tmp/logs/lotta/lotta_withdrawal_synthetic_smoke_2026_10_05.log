@@ -1,0 +1,17 @@
+Loading required package: coda
+Linked to JAGS 4.3.2
+Loaded modules: basemod,bugs
+       model_id synthetic chains samples finite_draws jags_version
+         <char>    <lgcl>  <int>   <int>       <lgcl>       <char>
+1:   state_re_1      TRUE      1     100         TRUE        4.3.2
+2: state_re_0_5      TRUE      1     100         TRUE        4.3.2
+3:   state_re_2      TRUE      1     100         TRUE        4.3.2
+4:  iid_matched      TRUE      1     100         TRUE        4.3.2
+5:   iid_author      TRUE      1     100         TRUE        4.3.2
+   rjags_version                                    interpretation
+          <char>                                            <char>
+1:          4.17 compilation smoke only; no inferential validation
+2:          4.17 compilation smoke only; no inferential validation
+3:          4.17 compilation smoke only; no inferential validation
+4:          4.17 compilation smoke only; no inferential validation
+5:          4.17 compilation smoke only; no inferential validation

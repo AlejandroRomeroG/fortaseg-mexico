@@ -1,0 +1,321 @@
+expression(root <- normalizePath(getwd(), winslash = "/", mustWork = TRUE), 
+    .libPaths(c(file.path(root, "R_libs_lotta"), file.path(root, 
+        "R_libs"), .libPaths())), library(data.table), library(arrow), 
+    argv <- commandArgs(trailingOnly = TRUE), option <- function(name, 
+        default) {
+        z <- argv[startsWith(argv, paste0("--", name, "="))]
+        if (!length(z)) 
+            return(default)
+        stopifnot(length(z) == 1L)
+        sub(paste0("^--", name, "="), "", z)
+    }, stage <- option("stage", "all"), scope <- option("scope", 
+        "both"), stopifnot(stage %in% c("prepare", "available", 
+        "all"), scope %in% c("assignment", "withdrawal", "both")), 
+    model_dir <- file.path(root, "Datos/processed/models"), diagnostic_dir <- file.path(root, 
+        "Datos/processed/diagnostics"), plan_path <- file.path(root, 
+        "Datos/metadata/lotta_pilot_analysis_plan_2026_10_05.md"), 
+    read_p <- function(relative) as.data.table(read_parquet(file.path(root, 
+        relative))), read_a <- function(suffix, where = "diagnostics") read_p(paste0("Datos/processed/", 
+        where, "/lotta_assignment_", suffix, ".parquet")), read_w <- function(suffix) read_p(paste0("Datos/processed/models/lotta_withdrawal_", 
+        suffix, ".parquet")), eq <- function(a, b, tol = 1e-09) {
+        if (length(a) != length(b) || !identical(is.na(a), is.na(b))) 
+            return(FALSE)
+        ok <- !is.na(a)
+        all(is.finite(a[ok])) && all(is.finite(b[ok])) && all(abs(a[ok] - 
+            b[ok]) <= tol * pmax(1, abs(a[ok]), abs(b[ok])))
+    }, checks <- data.table(check = character(), passed = logical(), 
+        detail = character()), record <- function(id, value, 
+        detail) {
+        checks <<- rbindlist(list(checks, data.table(check = id, 
+            passed = isTRUE(value), detail = detail)))
+    }, manifest_ok <- function(m) {
+        paths <- file.path(root, m$path)
+        !anyDuplicated(m$path) && all(file.exists(paths)) && 
+            identical(unname(tools::md5sum(paths)), m$md5) && 
+            eq(file.info(paths)$size, m$bytes, tol = 0)
+    }, chain_matrix <- function(chains, variable) do.call(cbind, 
+        lapply(chains, function(ch) as.matrix(ch)[, variable])), 
+    chain_diagnostic <- function(chains, variable) {
+        x <- chain_matrix(chains, variable)
+        c(rhat = posterior::rhat(x), ess_bulk = posterior::ess_bulk(x), 
+            ess_tail = posterior::ess_tail(x))
+    }, diagnostic_pass <- function(d) all(is.finite(d)) && d["rhat"] <= 
+        1.01 && d["ess_bulk"] >= 1000 && d["ess_tail"] >= 1000, 
+    posterior_stats <- function(z, type = 8) {
+        q <- unname(quantile(z, c(0.025, 0.975, 0.05/12, 1 - 
+            0.05/12), type = type))
+        c(mean = mean(z), median = median(z), sd = sd(z), cri95_low = q[1], 
+            cri95_high = q[2], cri_family_low = q[3], cri_family_high = q[4], 
+            probability_positive = mean(z > 0), probability_negative = mean(z < 
+                0))
+    }, bound_oracle <- function(x) {
+        n <- length(x)
+        tails <- unname(quantile(x, c(25/n, 1 - 25/n), type = 7))
+        gaps <- diff(sort(unique(x)))
+        adjacent_max <- pmax(head(gaps, -1), tail(gaps, -1))
+        c(ubl = tails[1], ubr = tails[2], lb = unname(quantile(adjacent_max, 
+            0.75, type = 7)))
+    }, ids <- c("security_log", "security_pc", "inegi_homicide", 
+        "sesnsp_homicide", "total_crime", "narcomenudeo"), record("dated_plan_exists", 
+        file.exists(plan_path), "Common plan required before either pilot."), 
+    if (scope %in% c("assignment", "both")) {
+        rp <- read_p("Datos/model_inputs/fortaseg_population_rd_rule_year_panel.parquet")
+        sample_a <- read_a("samples")
+        plan_a <- read_a("fit_plan", "models")
+        manifest_a <- read_a("source_manifest")
+        expected_a <- rp[population >= 55000 & population <= 
+            145000][order(rule_year, population, cvegeo)]
+        record("assignment_source_contract", nrow(rp) == 4914L && 
+            !anyDuplicated(rp[, .(cvegeo, rule_year)]) && all(is.finite(rp$population)) && 
+            all(rp$received_fortaseg %in% 0:1) && all(rp$received_fortaseg == 
+            (rp$amount_nominal > 0)), "2457 municipalities per historical rule; positive allocation, not bank receipt.")
+        record("assignment_sample_exact", identical(expected_a$cvegeo, 
+            sample_a$cvegeo) && identical(expected_a$rule_year, 
+            sample_a$rule_year) && identical(expected_a$cve_ent, 
+            sample_a$cve_ent) && eq(expected_a$population, sample_a$population) && 
+            eq(expected_a$received_fortaseg, sample_a$assignment) && 
+            eq(expected_a$amount_nominal, sample_a$amount_nominal) && 
+            !anyDuplicated(sample_a[, .(cvegeo, rule_year)]), 
+            "Exact source rows in fixed 55k-145k domain, including special-route assignees.")
+        record("assignment_predeclared_support", sample_a[rule_year == 
+            2019, .N] == 240L && sample_a[rule_year == 2020, 
+            .N] == 246L && sample_a[rule_year == 2019 & population < 
+            1e+05, .N] == 170L && sample_a[rule_year == 2020 & 
+            population < 1e+05, .N] == 177L, "Previously fixed outcome-blind counts: 2019 170/70; 2020 177/69.")
+        expected_kind <- rep(c("unknown", "unknown", "unknown", 
+            "fixed", "narrow"), 2)
+        expected_eta <- rep(c(0.05, 0.1, 0.2, 0.1, 0.1), 2)
+        record("assignment_ten_specs", nrow(plan_a) == 10L && 
+            !anyDuplicated(plan_a$fit_id) && identical(plan_a$kind, 
+            expected_kind) && eq(plan_a$eta, expected_eta) && 
+            eq(plan_a$rule_year, rep(2019:2020, each = 5)) && 
+            eq(plan_a$lower, rep(c(90000, 90000, 90000, 1e+05, 
+                95000), 2)) && eq(plan_a$upper, rep(c(110000, 
+            110000, 110000, 1e+05, 105000), 2)) && all(plan_a$n_min == 
+            25 & plan_a$n_chains == 4 & plan_a$max_attempts == 
+            3) && all(plan_a$adapt_initial == 2000 & plan_a$burnin_initial == 
+            5000 & plan_a$sample_initial == 10000) && all(plan_a$rhat_max == 
+            1.01 & plan_a$ess_min == 1000), "Both years; three jlb values, fixed cutoff and narrow cutoff prior; no selected model.")
+        record("assignment_manifest", manifest_ok(manifest_a) && 
+            "Datos/metadata/lotta_pilot_analysis_plan_2026_10_05.md" %in% 
+                manifest_a$path, "Actual input, code, common plan and pinned author-source bytes/hash.")
+        if (stage != "prepare") {
+            stopifnot(requireNamespace("posterior", quietly = TRUE))
+            no_jump <- read_a("nojump_models")
+            no_jump_bins <- read_a("nojump_bins")
+            record("continuous_reference_models_complete", nrow(no_jump) == 
+                4L && !anyDuplicated(no_jump[, .(rule_year, degree)]) && 
+                setequal(no_jump$degree, c(1L, 3L)) && setequal(no_jump$rule_year, 
+                2019:2020), "Both continuous logistic models retained for both rules, without AIC selection.")
+            breaks <- c(55000, seq(60000, 140000, 10000), 145000)
+            for (yr in 2019:2020) for (degree in c(1L, 3L)) {
+                d <- sample_a[rule_year == yr]
+                xs <- (d$population - 1e+05)/10000
+                design <- if (degree == 1L) 
+                  cbind(1, xs)
+                else cbind(1, xs, xs^2, xs^3)
+                fit <- glm.fit(x = design, y = d$assignment, 
+                  family = binomial())
+                bins <- cut(d$population, breaks = breaks, right = FALSE, 
+                  include.lowest = TRUE, labels = FALSE)
+                observed <- no_jump_bins[rule_year == yr & degree == 
+                  ..degree][order(bin)]
+                expected <- data.table(bin = bins, y = d$assignment, 
+                  p = fit$fitted.values)[, .(n = .N, assigned = sum(y), 
+                  observed_rate = mean(y), fitted_rate = mean(p)), 
+                  by = bin][order(bin)]
+                record(paste0("logit_calibration_", yr, "_degree", 
+                  degree), eq(observed$bin, expected$bin) && 
+                  eq(observed$n, expected$n) && eq(observed$assigned, 
+                  expected$assigned) && eq(observed$observed_rate, 
+                  expected$observed_rate) && eq(observed$fitted_rate, 
+                  expected$fitted_rate), "Independent glm.fit design matrix and cut() bins reproduce calibration.")
+            }
+            posterior_root <- file.path(model_dir, "lotta_assignment_posterior")
+            result_paths <- list.files(posterior_root, pattern = "_result\\.rds$", 
+                recursive = TRUE, full.names = TRUE)
+            seen <- character()
+            for (result_path in result_paths) {
+                saved <- readRDS(result_path)
+                rec <- saved$record
+                spec <- plan_a[fit_id == rec$fit_id]
+                stopifnot(nrow(rec) == 1L, nrow(spec) == 1L)
+                seen <- c(seen, rec$fit_id)
+                name <- paste0("assignment_", rec$fit_id, "_attempt", 
+                  rec$attempt)
+                request <- readRDS(sub("_result\\.rds$", "_request.rds", 
+                  result_path))
+                native <- readRDS(sub("_result\\.rds$", "_native.rds", 
+                  result_path))
+                d <- sample_a[rule_year == spec$rule_year]
+                record(paste0(name, "_request"), identical(request$signature, 
+                  saved$signature) && eq(request$args$x, d$population) && 
+                  eq(request$args$t, d$assignment) && isTRUE(request$args$normalize) && 
+                  request$args$jlb == spec$eta && request$args$n.chains == 
+                  4L && request$args$n_min == 25L && rec$seed == 
+                  20261005 + 100 * spec$spec_index + rec$attempt && 
+                  rec$sample == 10000 * 2^(rec$attempt - 1) && 
+                  rec$adapt == 2000 * 2^(rec$attempt - 1) && 
+                  rec$burnin == 5000 * 2^(rec$attempt - 1), "Raw x/t, frozen specification, iteration counts and seed schedule.")
+                if (rec$status == "execution_failed") {
+                  record(paste0(name, "_execution_failure_explicit"), 
+                    !is.na(rec$error) && nzchar(rec$error), "Failed execution is recorded, never interpreted as converged.")
+                  next
+                }
+                chains <- native$JAGS_output$mcmc
+                required <- if (spec$kind == "fixed") 
+                  "j"
+                else c("c", "j")
+                record(paste0(name, "_chains"), length(chains) == 
+                  4L && all(vapply(chains, nrow, integer(1)) == 
+                  rec$sample) && all(is.finite(do.call(rbind, 
+                  lapply(chains, as.matrix)))), "Four finite chains with the prescribed retained iterations.")
+                dx <- mean(range(d$population))
+                sx <- diff(range(d$population))
+                record(paste0(name, "_score_normalization"), 
+                  eq(native$Normalized_data$d_x, dx) && eq(native$Normalized_data$s_x, 
+                    sx) && eq(native$Normalized_data$x, (d$population - 
+                    dx)/sx) && eq(native$Normalized_data$t, d$assignment), 
+                  "Independent min/max affine map, no outcome-dependent score scaling.")
+                gates <- logical()
+                for (variable in required) {
+                  dg <- chain_diagnostic(chains, variable)
+                  observed <- saved$diagnostics[variable == ..variable]
+                  gates <- c(gates, diagnostic_pass(dg))
+                  record(paste0(name, "_diagnostic_", variable), 
+                    nrow(observed) == 1L && eq(as.numeric(observed[, 
+                      .(rhat, ess_bulk, ess_tail)]), unname(dg)) && 
+                      isTRUE(observed$passed) == diagnostic_pass(dg), 
+                    "Direct posterior rank Rhat/bulk ESS/tail ESS from chain matrices.")
+                  z <- as.numeric(chain_matrix(chains, variable))
+                  if (variable == "c") 
+                    z <- z * sx + dx
+                  expected <- c(mean(z), median(z), sd(z), unname(quantile(z, 
+                    c(0.025, 0.975), type = 7)))
+                  summary <- saved$summary[variable == ..variable]
+                  record(paste0(name, "_summary_units_", variable), 
+                    eq(as.numeric(summary[, .(mean, median, sd, 
+                      q025, q975)]), expected) && eq(sort(z), 
+                      sort(native$Samples[[variable]])) && if (variable == 
+                      "c") 
+                      all(z >= spec$lower & z <= spec$upper)
+                    else all(z >= spec$eta & z <= 1), "Original-population cutoff and probability jump reconstructed from native chains.")
+                }
+                record(paste0(name, "_status_gate"), (rec$status == 
+                  "completed") == all(gates) && rec$status %in% 
+                  c("completed", "diagnostics_failed"), "No inference eligibility based on sign or prior-forced positive jump.")
+            }
+            if (stage == "all") 
+                record("assignment_all_ten_accounted", setequal(seen, 
+                  plan_a$fit_id), "Every predeclared fit must have an explicit completed or failed record.")
+        }
+    }, if (scope %in% c("withdrawal", "both")) {
+        prepared <- readRDS(file.path(model_dir, "lotta_withdrawal_prepared.rds"))
+        p <- read_p("Datos/model_inputs/rd_withdrawal_2021_panel.parquet")
+        sample_w <- read_w("samples")
+        scale_w <- read_w("scales")
+        support_w <- read_w("support")
+        anchor_w <- read_w("drift_anchors")
+        models_w <- read_w("model_dictionary")
+        config <- prepared$config
+        record("withdrawal_annual_source_keys", nrow(p) == 2457L * 
+            8L && !anyDuplicated(p[, .(cvegeo, year)]) && setequal(p$year, 
+            2017:2024), "Annual source checked independently before constructing paired changes.")
+        record("withdrawal_six_outcome_grid", nrow(sample_w) == 
+            2457L * 6L && !anyDuplicated(sample_w[, .(outcome_id, 
+            cvegeo)]) && setequal(sample_w$outcome_id, ids) && 
+            !anyNA(sample_w$included) && !anyNA(sample_w$complete), 
+            "All municipalities retained in the sample audit, including exclusions.")
+        record("withdrawal_five_models", nrow(models_w) == 5L && 
+            identical(models_w$model_id, c("state_re_1", "state_re_0_5", 
+                "state_re_2", "iid_matched", "iid_author")) && 
+            identical(models_w$state_effect, c(TRUE, TRUE, TRUE, 
+                FALSE, FALSE)) && eq(models_w$state_prior_scale, 
+            c(1, 0.5, 2, NA, NA)), "Reference plus both RE scales and both IID references; no selective omission.")
+        record("withdrawal_fixed_config", config$cutoff == 1e+05 && 
+            config$x_scale == 90000 && identical(config$population_domain, 
+            c(55000, 145000)) && isTRUE(config$fixed_cutoff) && 
+            !config$normalization_by_receipt_or_dose && config$chains == 
+            4L && config$adapt == 2000 && config$burnin == 5000 && 
+            config$sample == 10000 && config$max_extensions == 
+            2L && config$rhat_max == 1.01 && config$ess_min == 
+            1000, "Fixed c and reduced-form target; three attempts total and frozen convergence gates.")
+        record("withdrawal_sources", manifest_ok(prepared$sources) && 
+            identical(unname(tools::md5sum(prepared$model_paths)), 
+                prepared$model_md5) && "Datos/metadata/lotta_pilot_analysis_plan_2026_10_05.md" %in% 
+            prepared$sources$path, "Prepared sources/model texts and pre-estimation plan agree with recorded hashes.")
+        source_assignment <- unique(p[, .(cvegeo, cve_ent, running_2020, 
+            population_fixed, receipt_2020)])
+        record("withdrawal_fixed_assignment", nrow(source_assignment) == 
+            2457 && !anyDuplicated(source_assignment$cvegeo) && 
+            eq(source_assignment$running_2020, source_assignment$population_fixed - 
+                1e+05), "Year-repeated assignment reduced to a single fixed row per municipality.")
+        source_joint <- readRDS(file.path(model_dir, "rd_event_sensitivity_joint.rds"))
+        for (v in ids) {
+            w <- dcast(p[year %in% 2019:2022], cvegeo ~ year, 
+                value.var = v)
+            w <- merge(source_assignment, w, by = "cvegeo", sort = TRUE)
+            Y <- as.matrix(w[, c("2019", "2020", "2021", "2022"), 
+                with = FALSE])
+            complete <- rowSums(!is.finite(Y)) == 0L
+            delta <- drop(Y %*% c(-0.5, -0.5, 0.5, 0.5))
+            delta[!complete] <- NA_real_
+            in_domain <- w$population_fixed > 55000 & w$population_fixed < 
+                145000
+            included <- complete & in_domain
+            obs <- sample_w[outcome_id == v][order(cvegeo)]
+            record(paste0(v, "_sample_and_contrast"), identical(w$cvegeo, 
+                obs$cvegeo) && identical(complete, obs$complete) && 
+                identical(in_domain, obs$in_domain) && identical(included, 
+                obs$included) && eq(delta, obs$outcome_value) && 
+                eq(obs$Z, as.integer(w$population_fixed >= 1e+05)), 
+                "Independent four-column matrix contrast and missing/domain selection.")
+            actual <- prepared$datasets[[v]]$data
+            expected_y <- delta[included]
+            mu <- mean(expected_y)
+            sy <- sd(expected_y)
+            sc <- scale_w[outcome_id == v]
+            record(paste0(v, "_scale_and_order"), identical(actual$cvegeo, 
+                w$cvegeo[included]) && eq(actual$x, (w$population_fixed[included] - 
+                1e+05)/90000) && eq(actual$y, (expected_y - mu)/sy) && 
+                eq(sc$y_center, mu) && eq(sc$y_scale, sy) && 
+                eq(actual$y * sy + mu, expected_y), "Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.")
+            bo <- bound_oracle(actual$x)
+            record(paste0(v, "_tail_prior_bounds"), eq(c(sc$kl_low, 
+                sc$kl_high, sc$kr_low, sc$kr_high), c(bo["ubl"], 
+                -bo["lb"], bo["lb"], bo["ubr"])), "Author transition limits reconstructed from empirical quantiles and adjacent score gaps.")
+            expected_state <- match(actual$cve_ent, sort(unique(actual$cve_ent)))
+            sp <- support_w[outcome_id == v]
+            record(paste0(v, "_support_states"), eq(actual$state, 
+                expected_state) && sp$n == sum(included) && sp$n_left == 
+                sum(actual$x < 0) && sp$n_right == sum(actual$x >= 
+                0) && sp$n_states == uniqueN(actual$cve_ent) && 
+                sp$recipients_below == sum(actual$x < 0 & actual$receipt_2020 == 
+                  1), "Municipalities counted once; state indices preserve geographic groups and special recipients.")
+            jj <- source_joint[[v]]
+            beta <- jj$beta[1:3]
+            V <- jj$sigma[1:3, 1:3]
+            transform <- rbind(c(-1, 1, 0), c(0, -1, 1), c(0, 
+                0, -1))
+            Gpoint <- max(abs(drop(transform %*% beta)))
+            seed <- 20261005 + 1000 + match(v, ids)
+            set.seed(seed)
+            normal <- matrix(rnorm(50000 * 3), ncol = 3)
+            simulated_levels <- sweep(normal %*% chol(V), 2, 
+                beta, "+")
+            annual_changes <- simulated_levels %*% t(transform)
+            Gdraw <- apply(abs(annual_changes), 1, max)
+            Gupper <- unname(quantile(Gdraw, 0.95, type = 8))
+            aa <- anchor_w[outcome_id == v]
+            record(paste0(v, "_external_drift_anchors"), nrow(aa) == 
+                2 && eq(aa[anchor == "pre_max_point", G], Gpoint) && 
+                eq(aa[anchor == "pre_max_normal_q95", G], Gupper) && 
+                all(aa$seed == seed), "Independent differencing matrix and preperiod normal simulation; external scenario anchor only.")
+        }
+    }, checks[, `:=`(stage = stage, scope = scope)], destination <- file.path(diagnostic_dir, 
+        paste0("lotta_pilot_validation_checks_", stage, "_", 
+            scope)), fwrite(checks, paste0(destination, ".csv"), 
+        bom = TRUE), write_parquet(checks, paste0(destination, 
+        ".parquet")), print(checks), cat(sprintf("\n%d/%d checks passed; stage=%s; scope=%s.\n", 
+        sum(checks$passed), nrow(checks), stage, scope)), if (any(!checks$passed)) stop("Independent LoTTA audit failed; inspect individual checks."))
+syntax OK

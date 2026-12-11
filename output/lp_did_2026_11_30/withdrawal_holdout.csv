@@ -1,0 +1,17 @@
+cve_ent,year,state_name,n_treated,n_controls,status,lp_error,premean_error,sdid_error
+"02",2019,"Baja California",5,0,"no_controls",NA,NA,NA
+"02",2020,"Baja California",5,0,"no_controls",NA,NA,NA
+"03",2019,"Baja California Sur",4,1,"single_control",-74.1303212184684,328.362709024494,328.362709024493
+"03",2020,"Baja California Sur",4,1,"single_control",-9.6905857339387,392.802444509023,392.802444509023
+"06",2019,"Colima",4,6,"multiple_controls",49.9925494512574,-93.2740067906531,-39.3613159874264
+"06",2020,"Colima",4,6,"multiple_controls",150.406658449677,7.14010220776644,-14.64145457167
+"09",2019,"Ciudad de México",0,0,"no_groups",NA,NA,NA
+"09",2020,"Ciudad de México",0,0,"no_groups",NA,NA,NA
+"11",2019,"Guanajuato",17,19,"multiple_controls",-55.4528211187326,-77.7659147584703,-59.6740762489273
+"11",2020,"Guanajuato",17,19,"multiple_controls",0.817686156231182,-21.4954074835065,-22.8911917123737
+"23",2019,"Quintana Roo",4,1,"single_control",247.711886333541,188.098058123259,188.098058123259
+"23",2020,"Quintana Roo",4,1,"single_control",38.661464098048,-20.9523641122346,-20.9523641122345
+"25",2019,"Sinaloa",6,9,"multiple_controls",-5.68959376938689,-4.1000440004054,-5.08946237116795
+"25",2020,"Sinaloa",6,9,"multiple_controls",-8.83420403443322,-7.24465426545173,-7.75632056537136
+"27",2019,"Tabasco",10,1,"single_control",-5.55580721748674,5.72077697380766,5.72077697380747
+"27",2020,"Tabasco",10,1,"single_control",4.76165839101982,16.0382425823142,16.0382425823141

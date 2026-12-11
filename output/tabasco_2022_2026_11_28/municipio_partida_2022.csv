@@ -1,0 +1,154 @@
+cvegeo,item_id,municipality,year,category_description,value_nominal,value_pc,source_rows,record_status,audited_group,historical_component,historical_signed_weight,historical_contribution,historical_change_from_2021,corrected_baseline,corrected_signed_weight,corrected_contribution
+"27001",85,"Balancán",2022,"Equipo de defensa y seguridad",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27001",133,"Balancán",2022,"Materiales de seguridad pública",54023,0.743205811313066,1,"reported_positive","past_only",NA,NA,NA,NA,NA,NA,NA
+"27001",181,"Balancán",2022,"Prendas de protección para seguridad pública y nacional",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27001",197,"Balancán",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",4025,0.0553727743837826,1,"reported_positive","past_only",NA,NA,NA,NA,NA,NA,NA
+"27001",208,"Balancán",2022,"Seguridad pública",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27001",209,"Balancán",2022,"Seguridad pública y tránsito",43657451,600.60476630908,1,"reported_positive","past_only",NA,NA,NA,NA,NA,NA,NA
+"27001",234,"Balancán",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27001",284,"Balancán",2022,"Instituciones y programas de seguridad pública",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27001",301,"Balancán",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27002",85,"Cárdenas",2022,"Equipo de defensa y seguridad",83597,0.267935069428331,1,"reported_positive","assigned_2020","assigned",0.1,-0.397487240254979,0.0267935069428331,4.20580213970689,0.1,-0.393786707027856
+"27002",133,"Cárdenas",2022,"Materiales de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,-0.0284807045749605,-0.605599195350014,0.283545015548873,0.1,-0.0283545015548873
+"27002",181,"Cárdenas",2022,"Prendas de protección para seguridad pública y nacional",0,0,0,"absent_line","assigned_2020","assigned",0.1,-0.0851078236502139,0,0.847306958882148,0.1,-0.0847306958882149
+"27002",197,"Cárdenas",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27002",208,"Cárdenas",2022,"Seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27002",209,"Cárdenas",2022,"Seguridad pública y tránsito",50534977,161.968642069143,1,"reported_positive","assigned_2020","assigned",0.1,2.77365854618793,16.1968642069143,131.997300647754,0.1,2.99713414213887
+"27002",234,"Cárdenas",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27002",284,"Cárdenas",2022,"Instituciones y programas de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27002",301,"Cárdenas",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27003",85,"Centla",2022,"Equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,-0.180975735741703,0,1.7459962738617,0.1,-0.17459962738617
+"27003",133,"Centla",2022,"Materiales de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27003",181,"Centla",2022,"Prendas de protección para seguridad pública y nacional",1029611,7.73998573028184,1,"reported_positive","assigned_2020","assigned",0.1,0.679398057290899,0.773998573028184,0.94181324184102,0.1,0.679817248844082
+"27003",197,"Centla",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27003",208,"Centla",2022,"Seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27003",209,"Centla",2022,"Seguridad pública y tránsito",0,0,0,"absent_line","assigned_2020","assigned",0.1,-13.8070682708782,0,136.432676311003,0.1,-13.6432676311003
+"27003",234,"Centla",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27003",284,"Centla",2022,"Instituciones y programas de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27003",301,"Centla",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,-0.00103009472543924,0,0.1,0
+"27004",85,"Centro",2022,"Equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27004",133,"Centro",2022,"Materiales de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27004",181,"Centro",2022,"Prendas de protección para seguridad pública y nacional",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27004",197,"Centro",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27004",208,"Centro",2022,"Seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27004",209,"Centro",2022,"Seguridad pública y tránsito",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27004",234,"Centro",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27004",284,"Centro",2022,"Instituciones y programas de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27004",301,"Centro",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27005",85,"Comalcalco",2022,"Equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,-0.166782311444614,0,1.65682755171344,0.1,-0.165682755171344
+"27005",133,"Comalcalco",2022,"Materiales de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,-0.0228223240723611,0,0.22611755216473,0.1,-0.022611755216473
+"27005",181,"Comalcalco",2022,"Prendas de protección para seguridad pública y nacional",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27005",197,"Comalcalco",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27005",208,"Comalcalco",2022,"Seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27005",209,"Comalcalco",2022,"Seguridad pública y tránsito",65924378,268.509006721328,1,"reported_positive","assigned_2020","assigned",0.1,2.80670694894996,26.8509006721328,240.699528362745,0.1,2.78094783585829
+"27005",234,"Comalcalco",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27005",284,"Comalcalco",2022,"Instituciones y programas de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27005",301,"Comalcalco",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27006",85,"Cunduacán",2022,"Equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020",NA,NA,NA,NA,NA,NA,NA
+"27006",133,"Cunduacán",2022,"Materiales de seguridad pública",0,0,0,"absent_line","assigned_2020",NA,NA,NA,NA,NA,NA,NA
+"27006",181,"Cunduacán",2022,"Prendas de protección para seguridad pública y nacional",28826,0.172689343252787,1,"reported_positive","assigned_2020",NA,NA,NA,NA,NA,NA,NA
+"27006",197,"Cunduacán",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020",NA,NA,NA,NA,NA,NA,NA
+"27006",208,"Cunduacán",2022,"Seguridad pública",0,0,0,"absent_line","assigned_2020",NA,NA,NA,NA,NA,NA,NA
+"27006",209,"Cunduacán",2022,"Seguridad pública y tránsito",84941949,508.865933095876,1,"reported_positive","assigned_2020",NA,NA,NA,NA,NA,NA,NA
+"27006",234,"Cunduacán",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","assigned_2020",NA,NA,NA,NA,NA,NA,NA
+"27006",284,"Cunduacán",2022,"Instituciones y programas de seguridad pública",0,0,0,"absent_line","assigned_2020",NA,NA,NA,NA,NA,NA,NA
+"27006",301,"Cunduacán",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020",NA,NA,NA,NA,NA,NA,NA
+"27007",85,"Emiliano Zapata",2022,"Equipo de defensa y seguridad",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27007",133,"Emiliano Zapata",2022,"Materiales de seguridad pública",278925,7.48207633151728,1,"reported_positive","past_only",NA,NA,NA,NA,NA,NA,NA
+"27007",181,"Emiliano Zapata",2022,"Prendas de protección para seguridad pública y nacional",195312,5.23918362449154,1,"reported_positive","past_only",NA,NA,NA,NA,NA,NA,NA
+"27007",197,"Emiliano Zapata",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27007",208,"Emiliano Zapata",2022,"Seguridad pública",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27007",209,"Emiliano Zapata",2022,"Seguridad pública y tránsito",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27007",234,"Emiliano Zapata",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27007",284,"Emiliano Zapata",2022,"Instituciones y programas de seguridad pública",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27007",301,"Emiliano Zapata",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27008",85,"Huimanguillo",2022,"Equipo de defensa y seguridad",1104545,4.8711025108359,1,"reported_positive","assigned_2020","assigned",0.1,0.357796421877652,0.48711025108359,1.24757864929806,0.1,0.362352386153784
+"27008",133,"Huimanguillo",2022,"Materiales de seguridad pública",146496,0.64605519324918,1,"reported_positive","assigned_2020","assigned",0.1,0.064605519324918,0.064605519324918,0,0.1,0.064605519324918
+"27008",181,"Huimanguillo",2022,"Prendas de protección para seguridad pública y nacional",0,0,0,"absent_line","assigned_2020","assigned",0.1,-0.097786393664029,0,0.973530849244232,0.1,-0.0973530849244232
+"27008",197,"Huimanguillo",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27008",208,"Huimanguillo",2022,"Seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27008",209,"Huimanguillo",2022,"Seguridad pública y tránsito",51165046,225.640588692751,1,"reported_positive","assigned_2020","assigned",0.1,18.6435053887741,22.5640588692751,39.2323801314733,0.1,18.6408208561278
+"27008",234,"Huimanguillo",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27008",284,"Huimanguillo",2022,"Instituciones y programas de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27008",301,"Huimanguillo",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27009",85,"Jalapa",2022,"Equipo de defensa y seguridad",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27009",133,"Jalapa",2022,"Materiales de seguridad pública",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27009",181,"Jalapa",2022,"Prendas de protección para seguridad pública y nacional",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27009",197,"Jalapa",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27009",208,"Jalapa",2022,"Seguridad pública",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27009",209,"Jalapa",2022,"Seguridad pública y tránsito",15917374,341.639316648619,1,"reported_positive","past_only",NA,NA,NA,NA,NA,NA,NA
+"27009",234,"Jalapa",2022,"Servicios de protección y seguridad",1519241,32.6079199411011,1,"reported_positive","past_only",NA,NA,NA,NA,NA,NA,NA
+"27009",284,"Jalapa",2022,"Instituciones y programas de seguridad pública",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27009",301,"Jalapa",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27010",85,"Jalpa de Méndez",2022,"Equipo de defensa y seguridad",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27010",133,"Jalpa de Méndez",2022,"Materiales de seguridad pública",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27010",181,"Jalpa de Méndez",2022,"Prendas de protección para seguridad pública y nacional",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27010",197,"Jalpa de Méndez",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27010",208,"Jalpa de Méndez",2022,"Seguridad pública",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27010",209,"Jalpa de Méndez",2022,"Seguridad pública y tránsito",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27010",234,"Jalpa de Méndez",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27010",284,"Jalpa de Méndez",2022,"Instituciones y programas de seguridad pública",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27010",301,"Jalpa de Méndez",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","past_only",NA,NA,NA,NA,NA,NA,NA
+"27011",85,"Jonuta",2022,"Equipo de defensa y seguridad",0,0,0,"absent_line","past_only","jonuta",-0.505874926656473,2.5443936803861,0,NA,NA,NA
+"27011",133,"Jonuta",2022,"Materiales de seguridad pública",0,0,0,"absent_line","past_only","jonuta",-0.505874926656473,0,0.180420510653703,NA,NA,NA
+"27011",181,"Jonuta",2022,"Prendas de protección para seguridad pública y nacional",0,0,0,"absent_line","past_only","jonuta",-0.505874926656473,5.38661479214919,0,NA,NA,NA
+"27011",197,"Jonuta",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",0,0,0,"absent_line","past_only","jonuta",-0.505874926656473,0.0769017253322175,0,NA,NA,NA
+"27011",208,"Jonuta",2022,"Seguridad pública",0,0,0,"absent_line","past_only","jonuta",-0.505874926656473,0,0,NA,NA,NA
+"27011",209,"Jonuta",2022,"Seguridad pública y tránsito",8657412,232.980692057254,1,"reported_positive","past_only","jonuta",-0.505874926656473,-74.7483915063847,-117.859090506838,NA,NA,NA
+"27011",234,"Jonuta",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","past_only","jonuta",-0.505874926656473,0,0,NA,NA,NA
+"27011",284,"Jonuta",2022,"Instituciones y programas de seguridad pública",0,0,0,"absent_line","past_only","jonuta",-0.505874926656473,0,0,NA,NA,NA
+"27011",301,"Jonuta",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","past_only","jonuta",-0.505874926656473,0,0,NA,NA,NA
+"27012",85,"Macuspana",2022,"Equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,-0.123740593877982,-0.207760269382582,1.23127457992559,0.1,-0.123127457992559
+"27012",133,"Macuspana",2022,"Materiales de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,-0.106598089346015,0,1.06125734430283,0.1,-0.106125734430283
+"27012",181,"Macuspana",2022,"Prendas de protección para seguridad pública y nacional",0,0,0,"absent_line","assigned_2020","assigned",0.1,-1.23218605463599,0,12.2303879614699,0.1,-1.22303879614699
+"27012",197,"Macuspana",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",83215,0.416241559342812,1,"reported_positive","assigned_2020","assigned",0.1,0.0416241559342812,0.0416241559342812,0,0.1,0.0416241559342812
+"27012",208,"Macuspana",2022,"Seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27012",209,"Macuspana",2022,"Seguridad pública y tránsito",0,0,0,"absent_line","assigned_2020","assigned",0.1,-16.5418722698906,0,167.209948964002,0.1,-16.7209948964002
+"27012",234,"Macuspana",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27012",284,"Macuspana",2022,"Instituciones y programas de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27012",301,"Macuspana",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27013",85,"Nacajuca",2022,"Equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,-0.447179449638986,0,4.57606984624147,0.1,-0.457606984624147
+"27013",133,"Nacajuca",2022,"Materiales de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,-0.0161012651731124,0,0.1,0
+"27013",181,"Nacajuca",2022,"Prendas de protección para seguridad pública y nacional",1740,0.0104088290653148,1,"reported_positive","assigned_2020","assigned",0.1,-0.00411411296270929,0.00104088290653148,0.0513215317426985,0.1,-0.00409127026773837
+"27013",197,"Nacajuca",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,-0.00081746424176544,0,0.0081384191367868,0.1,-0.00081384191367868
+"27013",208,"Nacajuca",2022,"Seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27013",209,"Nacajuca",2022,"Seguridad pública y tránsito",0,0,0,"absent_line","assigned_2020","assigned",0.1,-4.02104064335359,0,39.130234148431,0.1,-3.9130234148431
+"27013",234,"Nacajuca",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27013",284,"Nacajuca",2022,"Instituciones y programas de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27013",301,"Nacajuca",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",7150,0.0427719125385064,1,"reported_positive","assigned_2020","assigned",0.1,0.00427719125385064,-0.00058946229402345,0,0.1,0.00427719125385064
+"27014",85,"Paraíso",2022,"Equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,-0.485876589408121,0,4.97481721960101,0.1,-0.497481721960101
+"27014",133,"Paraíso",2022,"Materiales de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,-0.052435709062753,0,0.51994524416576,0.1,-0.051994524416576
+"27014",181,"Paraíso",2022,"Prendas de protección para seguridad pública y nacional",1533889,13.3612821405488,1,"reported_positive","assigned_2020","assigned",0.1,0.832846955126403,0.12321863435049,4.99570829568425,0.1,0.836557384486455
+"27014",197,"Paraíso",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",68286,0.594820428498747,1,"reported_positive","assigned_2020","assigned",0.1,0.0594820428498747,0.0594820428498747,0,0.1,0.0594820428498747
+"27014",208,"Paraíso",2022,"Seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27014",209,"Paraíso",2022,"Seguridad pública y tránsito",0,0,0,"absent_line","assigned_2020","assigned",0.1,-19.1855143049442,0,190.403849533358,0.1,-19.0403849533358
+"27014",234,"Paraíso",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27014",284,"Paraíso",2022,"Instituciones y programas de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27014",301,"Paraíso",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27015",85,"Tacotalpa",2022,"Equipo de defensa y seguridad",0,0,0,"absent_line","never_assigned","tacotalpa",-0.494125073343527,0.0136212704877261,0,0.0265952261075997,-1,0.0265952261075997
+"27015",133,"Tacotalpa",2022,"Materiales de seguridad pública",719749,12.2226716511827,1,"reported_positive","never_assigned","tacotalpa",-0.494125073343527,-6.0395285260945,0.568313551000033,0,-1,-12.2226716511827
+"27015",181,"Tacotalpa",2022,"Prendas de protección para seguridad pública y nacional",0,0,0,"absent_line","never_assigned","tacotalpa",-0.494125073343527,1.87331341949433,0,3.76574773465855,-1,3.76574773465855
+"27015",197,"Tacotalpa",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",0,0,0,"absent_line","never_assigned","tacotalpa",-0.494125073343527,0,0,0,-1,0
+"27015",208,"Tacotalpa",2022,"Seguridad pública",0,0,0,"absent_line","never_assigned","tacotalpa",-0.494125073343527,0,0,0,-1,0
+"27015",209,"Tacotalpa",2022,"Seguridad pública y tránsito",26258333,445.915148706585,1,"reported_positive","never_assigned","tacotalpa",-0.494125073343527,-166.937240247351,-220.337855559631,109.228257009965,-1,-336.68689169662
+"27015",234,"Tacotalpa",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","never_assigned","tacotalpa",-0.494125073343527,0,0,0,-1,0
+"27015",284,"Tacotalpa",2022,"Instituciones y programas de seguridad pública",0,0,0,"absent_line","never_assigned","tacotalpa",-0.494125073343527,0,0,0,-1,0
+"27015",301,"Tacotalpa",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","never_assigned","tacotalpa",-0.494125073343527,0,0,0,-1,0
+"27016",85,"Teapa",2022,"Equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,-1.44297613307184,0,14.8831652848158,0.1,-1.48831652848158
+"27016",133,"Teapa",2022,"Materiales de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27016",181,"Teapa",2022,"Prendas de protección para seguridad pública y nacional",468998,6.65539022620734,1,"reported_positive","assigned_2020","assigned",0.1,0.569182131138579,0.665539022620734,0.959299171185858,0.1,0.569609105502148
+"27016",197,"Teapa",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27016",208,"Teapa",2022,"Seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27016",209,"Teapa",2022,"Seguridad pública y tránsito",0,0,0,"absent_line","assigned_2020","assigned",0.1,-10.2099878720225,0,104.480690401521,0.1,-10.4480690401521
+"27016",234,"Teapa",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27016",284,"Teapa",2022,"Instituciones y programas de seguridad pública",379023,5.37858577159772,1,"reported_positive","assigned_2020","assigned",0.1,0.537858577159772,0.537858577159772,0,0.1,0.537858577159772
+"27016",301,"Teapa",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27017",85,"Tenosique",2022,"Equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,-0.763706887319361,0,7.7318406267623,0.1,-0.77318406267623
+"27017",133,"Tenosique",2022,"Materiales de seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,-0.00847279807023445,0,0.0843525360913732,0.1,-0.00843525360913732
+"27017",181,"Tenosique",2022,"Prendas de protección para seguridad pública y nacional",0,0,0,"absent_line","assigned_2020","assigned",0.1,-0.233201700624926,0,2.31050078593092,0.1,-0.231050078593092
+"27017",197,"Tenosique",2022,"Refacciones y accesorios menores de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27017",208,"Tenosique",2022,"Seguridad pública",0,0,0,"absent_line","assigned_2020","assigned",0.1,-1.77065460526959,0,17.0827118366253,0.1,-1.70827118366253
+"27017",209,"Tenosique",2022,"Seguridad pública y tránsito",0,0,0,"absent_line","assigned_2020","assigned",0.1,-11.8459567499665,0,119.105982045223,0.1,-11.9105982045223
+"27017",234,"Tenosique",2022,"Servicios de protección y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0
+"27017",284,"Tenosique",2022,"Instituciones y programas de seguridad pública",379023,5.23821292223496,1,"reported_positive","assigned_2020","assigned",0.1,0.523821292223496,0.523821292223496,0,0.1,0.523821292223496
+"27017",301,"Tenosique",2022,"Reparación y mantenimiento de equipo de defensa y seguridad",0,0,0,"absent_line","assigned_2020","assigned",0.1,0,0,0,0.1,0

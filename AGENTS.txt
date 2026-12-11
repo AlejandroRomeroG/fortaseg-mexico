@@ -1,0 +1,155 @@
+FORTASEG | Guía de trabajo para agentes y colaboradores
+=====================================================
+
+Esta guía se aplica al repositorio completo. Trabaja desde su raíz. Responde en
+español, conserva el idioma de cada archivo y mantén en inglés el manuscrito.
+
+1. Antes de modificar el proyecto
+---------------------------------
+
+• Lee README.md, docs/DATOS.md y la documentación del módulo pertinente. Revisa
+  git status --short --branch y el diff antes de editar. Respeta los cambios
+  locales y los de otros colaboradores. Los planes y auditorías fechados están
+  en Datos/metadata/. Contrasta las notas históricas con los scripts vigentes.
+• Identifica el producto final y sigue su procedencia hacia atrás, desde la
+  sección, tabla o figura hasta el estimador, el panel, el diccionario y la
+  fuente. Para cambiar el texto, lee LaTeX/main.tex, las secciones que incluye
+  y LaTeX/references.bib. Para cambiar un resultado, ubica su generador en
+  Codigo/05_figures_tables/ y la prueba correspondiente en Codigo/tests/.
+• Antes de ejecutar una limpieza o un modelo, revisa sus entradas, salidas y
+  dependencias. Usa un clon de trabajo cuando el script regenere productos ya
+  entregados. Una descarga nueva necesita fecha de corte y procedencia propia.
+
+2. Qué estudia el proyecto
+--------------------------
+
+El proyecto relaciona la asignación municipal de FORTASEG en 2016–2020 y su
+retiro nacional en 2021 con gasto, capacidades policiales y violencia registrada
+en México. Distingue el convenio de asignación, la ministración y el gasto
+ejercido. Para una primera asignación importa el historial previo. Para el
+retiro importa quién tenía una asignación en 2020. El grupo sin asignación
+documentada en 2016–2020 también experimentó la desaparición nacional del
+programa. Ningún municipio observa directamente la continuidad después de 2020.
+
+• Umbral poblacional. La diferencia en discontinuidades compara los cambios
+  del salto alrededor de 100 mil habitantes entre 2019–2020 y 2021–2022. Usa
+  la proyección histórica prevista en la regla. La interpretación del contraste
+  local depende de la estabilidad del salto bajo continuidad y de posibles
+  políticas simultáneas. Conserva ventanas, diagnósticos de primera etapa,
+  sensibilidad a deriva y familia de resultados. El signo del efecto del
+  retiro sigue abierto. Véase Datos/metadata/rd_causal_design_decision_2026_09_09.md.
+• Comparación nacional. El análisis de dosis usa la asignación federal de 2020
+  como proporción de ingreso municipal pre-COVID. Separa a quienes recibieron
+  sólo en años anteriores de los grupos de exposición positiva y nula. Las
+  tendencias previas de gasto registrado y narcomenudeo difieren. Presenta los
+  resultados como descriptivos y distingue los niveles estimados de cualquier
+  afirmación sobre una respuesta marginal causal.
+• Sensibilidades y estados. CEM retiene pocos municipios en el emparejamiento
+  nacional principal. En SDID, diagnostica soporte, concentración de pesos y
+  predicción en años reservados. En Tabasco el convenio de 2018 documenta la
+  asignación de Jonuta. La comparación corregida utiliza sólo a Tacotalpa y
+  depende del registro intermitente de nómina. Usa la auditoría de
+  output/tabasco_2022_2026_11_28/ al interpretar el ejercicio estatal previo.
+• LP-DiD. Para la fecha común de retiro, cada horizonte reproduce el DiD anual
+  con la misma muestra, ponderación y base temporal. Para primera asignación
+  reconstruye controles limpios en cada horizonte. Verifica divergencias
+  fiscales previas y soporte antes de interpretar ajustes por población y
+  analfabetismo de 2010. Consulta output/lp_did_2026_11_30/RESULTADOS.md y
+  output/lp_did_covariates_2026_11_30/RESULTADOS.md.
+
+3. Datos, medición y confidencialidad
+-------------------------------------
+
+• Datos/raw/ conserva originales inmutables. Datos/processed/ aloja catálogos,
+  diagnósticos y resultados intermedios. Datos/model_inputs/ contiene las
+  interfaces de los modelos. Algunos estimadores leen Parquet y otros leen CSV.
+  Preserva ambos cuando se producen conjuntamente y comprueba que coincidan.
+• Conserva cvegeo como cadena de cinco dígitos. Verifica el año del catálogo,
+  la unidad de observación y la unicidad antes de unir datos. El padrón puede
+  contener varios componentes en un mismo municipio-año. Consolídalos según
+  el script y concilia los montos con los totales anuales. La cobertura por
+  municipio y la frecuencia entre municipio-años tienen distintos denominadores.
+• Para cada resultado identifica población de referencia, deflactor, unidad y
+  año económico. En EFIPEM distingue un municipio sin cuentas de uno que sí
+  reportó egresos pero omitió una partida. Mantén las banderas de registro.
+  Distingue delitos registrados por SESNSP de defunciones medidas por INEGI.
+  En CNGMD verifica ejercicio de referencia, ola censal y módulos disponibles.
+• Las auditorías de RNPDNO y ENVIPE evalúan fuentes adicionales. Para incorporar
+  RNPDNO, revisa fecha del evento, geografía, estatus y cobertura de las celdas
+  ausentes. Para ENVIPE, documenta año de victimización, diseño muestral y
+  representatividad geográfica del estimando antes de usar datos municipales.
+• Conserva la procedencia, versión, fecha de extracción y huella de los archivos
+  cuando estén documentadas. Mantén fuera de las publicaciones y registros de
+  consola los datos confidenciales, microdatos restringidos, archivos
+  institucionales no autorizados, credenciales y enlaces privados de acceso.
+
+4. Cómo elegir la ruta de ejecución
+-----------------------------------
+
+La raíz se identifica mediante Datos/raw/ en Codigo/utils/00_helpers.R. Revisa
+docs/DATOS.md antes de intentar reconstruir un resultado desde los originales.
+Consulta las dependencias declaradas por el script elegido, además de las del
+helper. Los binarios de R y JAGS dependen de la plataforma.
+
+• Pipeline base. Rscript Codigo/99_run_all.R ordena limpieza, paneles, diseños
+  RD, verificaciones asociadas y comparaciones nacionales. Regenera datos,
+  tablas y figuras. Los vectores primary_scripts y secondary_scripts definen
+  su alcance exacto. Las extensiones posteriores tienen entradas independientes.
+• Pilotos. LoTTA usa JAGS y el entorno descrito en Codigo/README.md. Para las
+  pendientes heterogéneas, los scripts 69 y 72 estiman, 70 y 73 generan
+  productos, y las pruebas 10–12 cubren la inferencia y los resultados.
+• Extensiones. Los scripts 74–87 documentan y analizan fuentes complementarias,
+  coberturas y comparabilidad. Los números se reutilizan entre carpetas y
+  ejercicios. El mapa de asignaciones sale específicamente de
+  Codigo/05_figures_tables/87_mapas_asignaciones_fortaseg.R.
+• Análisis fiscales recientes. CEM usa 88–90 y prueba 15. SDID para Guanajuato
+  y las entidades de alta cobertura usa 91–94 y pruebas 16–17. La auditoría de
+  Tabasco usa 95–98, incluido 96b, y prueba 18. LP-DiD usa 99–101 y pruebas
+  19–20. El ajuste por covariables usa 102–104 y prueba 21. Revisa el constructor
+  en Codigo/03_build_panel/, los modelos en Codigo/04_analysis/ y el generador
+  en Codigo/05_figures_tables/. Algunos módulos consumen salidas de los previos.
+
+5. Comprobaciones desde la raíz de un clon
+------------------------------------------
+
+Estas comprobaciones tienen distintos requisitos de datos. Ejecuta las que
+correspondan a la parte modificada e informa cuáles terminaste.
+
+    Rscript --vanilla -e 'f <- list.files("Codigo", pattern="[.]R$", recursive=TRUE, full.names=TRUE); invisible(lapply(f, parse, encoding="UTF-8")); cat(length(f), "scripts R analizados\n")'
+    Rscript --vanilla Codigo/tests/10_validate_wooldridge_wild_pretrend.R
+
+La primera orden comprueba sintaxis. La segunda compara el bootstrap agrupado
+con regresiones de referencia sobre datos sintéticos y escribe diagnósticos en
+tmp/ dentro del clon. Puede ejecutarse sin descargar datos de investigación.
+
+    Rscript --vanilla Codigo/tests/19_validate_lp_did.R
+    Rscript --vanilla Codigo/tests/20_validate_lp_did_entry.R
+    Rscript --vanilla Codigo/tests/21_validate_lp_covariates.R
+
+Estas pruebas usan data.table. La 19 reconstruye contrastes con tablas de las
+carpetas de resultados de SDID, Tabasco y LP-DiD. Las pruebas 20 y 21 requieren
+también insumos y fuentes fiscales. La 21 vuelve a leer la base de marginación
+de 2010 y el ZIP municipal EFIPEM, donde verifica el ejercicio 2013.
+
+Para compilar el manuscrito con sus tablas y figuras, en el clon ejecuta
+
+    cd LaTeX
+    latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
+
+Revisa main.log, citas, referencias cruzadas y el PDF. Si una tabla o figura
+necesita corrección, modifica el generador y vuelve a producir el archivo.
+
+6. Qué debe acompañar un cambio
+--------------------------------
+
+Documenta muestra, entradas y exclusiones, periodo, estimando, supuestos,
+ponderadores, efectos fijos, agrupación para la inferencia y multiplicidad
+cuando correspondan. Preserva las semillas del análisis y comprueba duplicados,
+faltantes, ceros, cardinalidad de uniones, unidades y denominadores. Explica
+cualquier cambio de universo. Usa una validación independiente cuando haya
+infraestructura para ello. Verifica cada referencia con su fuente y bibliografía.
+
+Revisa el diff final y comunica los archivos afectados, los comandos ejecutados,
+sus resultados y lo que sigue pendiente. Evita reescrituras ajenas al encargo.
+Se necesita solicitud explícita para commits, push, PR, cambios de rama,
+operaciones destructivas o publicaciones.

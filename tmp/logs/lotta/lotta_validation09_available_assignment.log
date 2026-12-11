@@ -1,0 +1,64 @@
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Warning messages:
+1: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+2: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+                                                                    check
+                                                                   <char>
+  1:                                                    dated_plan_exists
+  2:                                           assignment_source_contract
+  3:                                              assignment_sample_exact
+  4:                                       assignment_predeclared_support
+  5:                                                 assignment_ten_specs
+ ---                                                                     
+145:               assignment_rule2020_unknown_eta20_attempt1_status_gate
+146:       assignment_rule2020_unknown_eta20_attempt1_chain_initial_seeds
+147:       assignment_rule2020_unknown_eta20_attempt1_probability_support
+148: assignment_rule2020_unknown_eta20_attempt1_rounding_adjustment_audit
+149:    assignment_rule2020_unknown_eta20_attempt1_predictive_calibration
+     passed
+     <lgcl>
+  1:   TRUE
+  2:   TRUE
+  3:   TRUE
+  4:   TRUE
+  5:   TRUE
+ ---       
+145:   TRUE
+146:   TRUE
+147:   TRUE
+148:   TRUE
+149:   TRUE
+                                                                                                   detail
+                                                                                                   <char>
+  1:                                                            Common plan required before either pilot.
+  2:                      2457 municipalities per historical rule; positive allocation, not bank receipt.
+  3:                       Exact source rows in fixed 55k-145k domain, including special-route assignees.
+  4:                                     Previously fixed outcome-blind counts: 2019 170/70; 2020 177/69.
+  5:               Both years; three jlb values, fixed cutoff and narrow cutoff prior; no selected model.
+ ---                                                                                                     
+145:                                No inference eligibility based on sign or prior-forced positive jump.
+146:                                   Each native chain retains its specified separate initial RNG seed.
+147:     Native probabilities and hinge/jump identities obey independent six-digit rounding-error bounds.
+148:     All tiny clamps and separately classified cut/knot ambiguities agree with archived audit fields.
+149: Independent segment indexing, bounded CODA rounding and seeded replicated assignments reproduce PPC.
+         stage      scope
+        <char>     <char>
+  1: available assignment
+  2: available assignment
+  3: available assignment
+  4: available assignment
+  5: available assignment
+ ---                     
+145: available assignment
+146: available assignment
+147: available assignment
+148: available assignment
+149: available assignment
+
+149/149 checks passed; stage=available; scope=assignment.

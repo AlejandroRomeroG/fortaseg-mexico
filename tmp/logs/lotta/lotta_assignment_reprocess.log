@@ -1,0 +1,54 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Wrote models/lotta_assignment_fit_plan (10 rows, 18 cols)
+Wrote diagnostics/lotta_assignment_samples (486 rows, 6 cols)
+Wrote diagnostics/lotta_assignment_input_summary (2 rows, 13 cols)
+Wrote diagnostics/lotta_assignment_source_manifest (65 rows, 3 cols)
+Wrote diagnostics/lotta_assignment_package_versions (10 rows, 3 cols)
+Loading required package: LoTTA
+Loading required package: runjags
+Loading required package: ggplot2
+Loading required package: ggpubr
+Loading required package: posterior
+This is posterior version 1.7.0
+
+Attaching package: ‘posterior’
+
+The following objects are masked from ‘package:stats’:
+
+    mad, sd, var
+
+The following objects are masked from ‘package:base’:
+
+    %in%, match
+
+Loading required package: coda
+Loading required package: bayestestR
+Warning messages:
+1: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+2: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+Wrote diagnostics/lotta_assignment_nojump_models (4 rows, 8 cols)
+Wrote diagnostics/lotta_assignment_nojump_bins (40 rows, 10 cols)
+Wrote diagnostics/lotta_assignment_quantization_smoke (93 rows, 8 cols)
+Reprocessed without resampling: rule2019_fixed_eta10; diagnostics_failed
+Reprocessed without resampling: rule2019_narrow_eta10; diagnostics_failed
+Reprocessed without resampling: rule2019_unknown_eta05; diagnostics_failed
+Reprocessed without resampling: rule2019_unknown_eta10; diagnostics_failed
+Reprocessed without resampling: rule2019_unknown_eta20; diagnostics_failed
+Reprocessed without resampling: rule2020_fixed_eta10; diagnostics_failed
+Reprocessed without resampling: rule2020_narrow_eta10; diagnostics_failed
+Reprocessed without resampling: rule2020_unknown_eta05; diagnostics_failed
+Reprocessed without resampling: rule2020_unknown_eta10; diagnostics_failed
+Reprocessed without resampling: rule2020_unknown_eta20; diagnostics_failed
+Wrote models/lotta_assignment_attempts (10 rows, 21 cols)
+Wrote models/lotta_assignment_chain_diagnostics (118 rows, 10 cols)
+Wrote models/lotta_assignment_posterior_summary (18 rows, 16 cols)
+Wrote diagnostics/lotta_assignment_ppc_bins (100 rows, 20 cols)
+Wrote diagnostics/lotta_assignment_ppc_summary (10 rows, 15 cols)

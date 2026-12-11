@@ -1,0 +1,47 @@
+                                       check passed detail
+                                 fast_status   TRUE   <NA>
+                        caller_rng_preserved   TRUE       
+               unbalanced_clusters_preserved   TRUE       
+                            all_draws_finite   TRUE       
+                  null_beta_vs_nullspace_OLS   TRUE       
+                         observed_beta_vs_lm   TRUE       
+                    observed_contrasts_vs_lm   TRUE       
+                    observed_SE_vs_full_CRV1   TRUE       
+              all_bootstrap_SE_vs_bruteforce   TRUE       
+       all_bootstrap_contrasts_vs_bruteforce   TRUE       
+               all_bootstrap_t_vs_bruteforce   TRUE       
+                   max_t_draws_vs_bruteforce   TRUE       
+                       joint_p_vs_bruteforce   TRUE       
+                                p_MC_formula   TRUE       
+                               p_raw_formula   TRUE       
+                                Webb_support   TRUE       
+                same_seed_exact_reproduction   TRUE       
+           column_rescaling_preserves_status   TRUE       
+                column_rescaling_preserves_t   TRUE       
+                column_rescaling_preserves_p   TRUE       
+        constraint_rescaling_preserves_max_t   TRUE       
+            constraint_rescaling_preserves_p   TRUE       
+                keep_draws_false_preserves_p   TRUE       
+                keep_draws_false_omits_draws   TRUE       
+                small_sample_adj_preserves_p   TRUE       
+                small_sample_adj_expected_SE   TRUE       
+                                p1_q1_status   TRUE       
+                       p1_q1_t_vs_bruteforce   TRUE       
+                       p1_q1_p_vs_bruteforce   TRUE       
+                 redundant_restrictions_fail   TRUE       
+                      redundant_design_fails   TRUE       
+                      zero_restriction_fails   TRUE       
+                         missing_input_fails   TRUE       
+                    integer_overflow_B_fails   TRUE       
+                 integer_overflow_seed_fails   TRUE       
+                           nonvector_y_fails   TRUE       
+                        q24_full_rank_status   TRUE       
+                 q24_all_draws_vs_bruteforce   TRUE       
+                   q24_joint_p_vs_bruteforce   TRUE       
+                            nested_FE_status   TRUE       
+ nested_FE_observed_contrast_vs_full_dummies   TRUE       
+       nested_FE_observed_SE_vs_full_dummies   TRUE       
+   nested_FE_all_bootstrap_t_vs_full_dummies   TRUE       
+           nested_FE_joint_p_vs_full_dummies   TRUE       
+
+Synthetic validation: 44 / 44 passed.

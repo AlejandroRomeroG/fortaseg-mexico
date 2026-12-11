@@ -1,0 +1,134 @@
+\section{First Results}
+
+This section first reports the population-threshold withdrawal comparison, its temporal sensitivity and municipal-census mechanisms, followed by the national CGBS estimates and retained linear benchmarks. The local comparisons target a causal response under the continuation-counterfactual restrictions stated above; the results and diagnostics indicate how strongly the evidence depends on those restrictions.
+
+\input{sections/rd_results}
+\input{sections/rd_extension_results}
+
+\subsection{Exposure Support}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/main_direct_loss_exposure_support.png}
+  \caption{Support of direct 2020 FORTASEG-loss exposure}
+  \label{fig:direct-loss-support}
+\end{figure}
+
+Figure~\ref{fig:direct-loss-support} shows the support of the preferred exposure among municipalities in the direct-loss sample. The positive part of the distribution consists of 2020 FORTASEG recipients with valid pre-COVID revenue denominators. The mass at zero consists of municipalities that never received FORTASEG during 2016--2020. Past-only recipients are excluded from the preferred sample because they had historical exposure but no active 2020 transfer to lose in 2021.
+
+\subsection{Unadjusted Trajectories}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/main_unadjusted_trajectories.png}
+  \caption{Unadjusted outcome trajectories by direct-loss group}
+  \label{fig:unadjusted-trajectories}
+\end{figure}
+
+Figure~\ref{fig:unadjusted-trajectories} shows raw group means before applying the CGBS estimator. Among 2020 recipients, municipalities are split into terciles of direct fiscal loss; never recipients form the zero-exposure group. The figure is descriptive rather than causal, but it clarifies the empirical patterns that the DID later summarizes: higher-loss recipients have lower reported public-security spending after abolition and higher recorded retail-drug rates than never recipients. Because these groups were selected into FORTASEG and differ before abolition, the raw trajectories are not a substitute for the aggregate event-study diagnostics.
+
+\subsection{CGBS Continuous-Treatment Difference-in-Differences}
+
+\input{tables/baseline_did_results}
+
+\input{tables/substantive_effects}
+
+Table~\ref{tab:did-results} reports the preferred average level effect \(ATT^{loc}\). For public-security spending, the average 2020 recipient has a \(0.532\) log-point lower pre/post change than never recipients (standard error \(0.090\); 95 percent confidence interval \([-0.709,-0.356]\)). The balanced sample contains 1,777 municipalities, including 250 recipients. This is a level effect of the observed positive dose relative to zero, not an effect per percentage point.
+
+For recorded retail-drug offenses, the corresponding \(ATT^{loc}\) is \(16.16\) additional recorded offenses per 100,000 residents (standard error \(3.825\); 95 percent confidence interval \([8.67,23.66]\)). The balanced crime sample contains 2,350 municipalities, including 262 recipients. This outcome remains administrative: it can reflect underlying offending, enforcement intensity, prosecutorial priorities, and recording practices.
+
+Both scalar differences are statistically precise, but both aggregate pretrend tests reject. The multiplier max-\(t\) \(p\)-values are below \(0.001\) for spending and \(0.014\) for recorded retail-drug offenses. The CGBS estimator fixes the target-parameter and weighting problems of the continuous TWFE slope; it does not repair differential pre-abolition trajectories. We therefore treat both estimates as descriptive reduced-form differences rather than clean causal effects.
+
+Table~\ref{tab:substantive-effects} reports the nonparametric \(ATT(d\mid d)\) curve at selected positive-dose quantiles. All displayed 95 percent uniform confidence intervals include zero. The lower-dimensional \(ATT^{loc}\) can be precise even when the simultaneous dose-specific curve is not: averaging over the observed dose distribution requires estimating one scalar, whereas the band must cover the entire flexible function. The data therefore support an average exposed-versus-unexposed difference more strongly than a claim about where along the dose distribution effects are largest.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/main_cgbs_att_curve.png}
+  \caption{CGBS dose-specific level effects}
+  \label{fig:cgbs-dose-curve}
+\end{figure}
+
+Figure~\ref{fig:cgbs-dose-curve} plots the same CCK curve on the interior 5th--95th percentile positive-dose support. The spending curve is generally negative beyond the lowest doses, while the recorded retail-drug curve is positive across most of the displayed support. The uniform bands are wide and cross zero throughout. We do not plot or causally interpret the derivative because that would require strong parallel trends.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/main_cgbs_event_study.png}
+  \caption{CGBS aggregate level-effect event study}
+  \label{fig:event-study}
+\end{figure}
+
+Figure~\ref{fig:event-study} shows aggregate level effects relative to 2020, comparing all positive-dose recipients with never recipients. The spending panel has large negative pre-abolition differences and a further negative shift after 2021. The recorded retail-drug panel rises from a large negative 2017 difference toward zero in 2019--2020 and becomes positive after abolition. The post-period pattern is substantively notable, but the pre-period path rejects the aggregate parallel-trends restriction for both outcomes.
+
+\subsection{Recorded-Crime Outcome Family: Linear Benchmark}
+
+\input{tables/main_crime_family_results}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/main_crime_family_forest.png}
+  \caption{Recorded-crime outcome family}
+  \label{fig:crime-family}
+\end{figure}
+
+Table~\ref{tab:crime-family-results} and Figure~\ref{fig:crime-family} retain the earlier linear TWFE benchmark across the broader family of available crime outcomes. This is not the primary CGBS estimand, but it helps guard against selecting one favorable administrative outcome. The forest plot reports standardized linear slopes, while the table reports raw rate slopes and Benjamini--Hochberg adjusted \(q\)-values. Business robbery records were attempted but are not estimable because the panel variable is constant. The robustness section adds a state-clustered max-\(t\) and Romano--Wolf stepdown adjustment. These exercises characterize the benchmark, not the CGBS level-effect curve.
+
+\subsection{Extensive and Intensive Linear Benchmark}
+
+\input{tables/extensive_intensive_results}
+
+Table~\ref{tab:extensive-intensive-results} separates the margin of being a 2020 recipient from a linear slope among recipients. For public-security spending, both benchmark coefficients are negative. A 2020 recipient at the mean positive loss has a 0.678 log point lower post-2021 spending change relative to never recipients, and each additional percentage point of direct loss is associated with a 0.227 log point decline. The second coefficient is not a causal marginal response under the standard CGBS parallel-trends assumption.
+
+For recorded retail-drug offenses, the extensive benchmark is positive and precise: 2020 recipients at the mean positive loss have 11.33 additional recorded offenses per 100,000 residents after 2021 relative to never recipients. The within-recipient slope is positive but small and imprecise. This is consistent with the CGBS result being driven more by the recipient-versus-never distinction than by a precisely localized dose response, but it does not identify an ACRT.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/main_extensive_intensive_coefficients.png}
+  \caption{Extensive and intensive exposure margins}
+  \label{fig:extensive-intensive}
+\end{figure}
+
+Figure~\ref{fig:extensive-intensive} visualizes the same decomposition. It reinforces that the fiscal outcome contains both an extensive recipient effect and an intensive loss gradient, while the recorded retail-drug result is concentrated in the extensive recipient margin.
+
+\subsection{Fiscal Pass-Through: Linear Benchmark}
+
+\input{tables/pass_through_results}
+
+The log spending result is not the most direct way to describe fiscal incidence. Table~\ref{tab:pass-through-results} therefore retains level pass-through regressions in which exposure is 2020 FORTASEG per capita. These are linear marginal-response benchmarks, not primary CGBS causal effects. The gross public-security spending coefficient is negative: each peso of 2020 FORTASEG per capita is associated with 0.10 fewer pesos of gross public-security spending per capita after 2021. However, the confidence interval includes zero, and the pre-trend test rejects. Other municipal expenditure and the total municipal budget are also negative but imprecisely estimated.
+
+The substitution diagnostics do not show a clean compensating FORTAMUN response. The FORTAMUN coefficient is negative and imprecise, with strong pre-period dynamics. Own-source revenue is positive and statistically precise, but it is a revenue margin rather than a security-effort measure. Broad federal transfers are negative and statistically precise, but their pre-trends also reject. These patterns are useful fiscal diagnostics, not evidence that municipalities cleanly replaced or failed to replace the withdrawn grant through a single channel.
+
+The allocation-net security measure gives a very different sign: subtracting annual FORTASEG allocations from gross security spending yields a positive post-2021 coefficient. This should not be read as evidence that municipalities increased own-source effort. The allocation-net variable has severe pre-period dynamics and can be negative in years when the recorded FORTASEG allocation exceeds the manually classified security-spending category. Instead, the result shows that the current data cannot cleanly decompose gross security spending into federal grant financing, municipal matching contributions, and own-source effort.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/main_pass_through_did_coefficients.png}
+  \caption{Fiscal pass-through and substitution margins}
+  \label{fig:pass-through}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{figures/models/main_pass_through_event_study.png}
+  \caption{Fiscal pass-through event study}
+  \label{fig:pass-through-event}
+\end{figure}
+
+Figures~\ref{fig:pass-through} and~\ref{fig:pass-through-event} show why the fiscal interpretation must remain cautious. The gross pass-through coefficient is negative but imprecise, the allocation-net measure is mechanically noisy and fails pre-trend diagnostics, and most broad fiscal margins have visible pre-period dynamics. The fiscal evidence therefore supports a narrower statement: municipalities with larger withdrawn grants show differential gross security-spending and fiscal dynamics, but the current data do not identify a clean change in own-source security effort or a clean substitution channel.
+
+\subsection{PPML Count Model for Recorded Retail-Drug Offenses}
+
+\input{tables/main_ppml_narcomenudeo}
+
+Table~\ref{tab:main-ppml-narcomenudeo} estimates the retained linear PPML benchmark for recorded retail-drug counts with log population as an offset. Its exposure slope is close to zero and statistically insignificant. This weakens any strong claim that the recorded retail-drug pattern is invariant to outcome scale or functional form. The PPML slope is not the same estimand as the CGBS level effect.
+
+\FloatBarrier
+
+\subsection{Interpretation}
+
+The CGBS migration sharpens both the estimand and the limits of the evidence. Average level effects show lower public-security spending and higher recorded retail-drug rates among 2020 recipients relative to never recipients. The flexible dose-specific curves are too imprecise to locate these differences along the exposure distribution with simultaneous confidence. Most importantly, the aggregate event studies reject pretrends for both outcomes. The fiscal pass-through benchmark does not rescue a causal interpretation: gross security spending is negative but imprecise, FORTAMUN does not provide a clean offsetting margin, and the allocation-net diagnostic is noisy. The recorded retail-drug pattern is also not confirmed by the linear PPML count benchmark.
+
+The population-threshold extension supplies an observable assignment margin and a local comparison explicitly aligned with 2021. Under a stable counterfactual discontinuity, it identifies the differential local effect of withdrawing the FORTASEG package. It yields a negative homicide signal in some specifications, including secondary state-clustered fuzzy normalizations that pass a six-outcome Holm correction. That signal is sensitive to bandwidth and score and does not survive adjustment across the complete reported search. The annual-discontinuity extension likewise provides no family-adjusted sign conclusion, and allowing counterfactual drift with \(\bar M=0.5\) makes every marginal sensitivity interval include zero. The data therefore do not resolve whether withdrawal increased or decreased homicide.
+
+The municipal-census extension adds direct observations of institutional spending and capacity through 2024. Its wide intervals are compatible with sizable resource changes in either direction. They establish neither an erosion of policing capacity nor full replacement of the federal grant. Gross spending includes external contributions, staffing and certification are stocks, and three-year training windows overlap. Reporting gaps and unreconciled fiscal amounts further constrain the interpretation. These measurements cannot yet link the homicide indication to a specific mechanism.
+
+The combined contribution is an auditable assignment reconstruction, a conditional local identification strategy, and an assessment of how much the available outcomes can establish. It leaves the sign and magnitude of the withdrawal effect unresolved. Further progress requires better evidence on counterfactual discontinuity stability, autonomous policy changes at the same score, historical allocation and execution, and reporting selection. The structural sharp screen matches allocation within its candidate samples but lacks local support and validated historical crime inputs; no outcome evidence is claimed for that route. Earlier administrative workbooks remain a concrete archival lead, while an overall ranking must not be assumed for the different 2020 set-union rule.

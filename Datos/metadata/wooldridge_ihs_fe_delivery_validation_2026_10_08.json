@@ -1,0 +1,120 @@
+{
+  "date": "2026-10-08",
+  "stage": "complete",
+  "previous_files_checked": 329,
+  "previous_files_changed": [],
+  "independent_checks_passed": 1160,
+  "independent_checks_failed": 0,
+  "fits": 24,
+  "scalar_contrasts": 192,
+  "pretrend_records": 42,
+  "unit_scale_point_diagnostics": 12,
+  "table_qa": "tmp/pdfs/wooldridge_ihs_fe_qa_2026_10_08/table_qa.pdf",
+  "artifact_hashes": [
+    {
+      "file": "Codigo/04_analysis/72_wooldridge_ihs_fe_robustness.R",
+      "bytes": 17102,
+      "sha256": "b9ad43b5b3894b9e8c196c68cb4921b937178aff0418aecba5be08e406be60a3"
+    },
+    {
+      "file": "Codigo/tests/12_validate_wooldridge_ihs_fe.R",
+      "bytes": 46557,
+      "sha256": "71d0a8c40f5c25c50e8da6222e898b1ace05a9e4958cbba643cdb9a55b8757b3"
+    },
+    {
+      "file": "Codigo/05_figures_tables/73_wooldridge_ihs_fe_figures_tables.R",
+      "bytes": 26363,
+      "sha256": "9ba671570f19e6a8ac5079452d54314a7b8e347c347db26ddc6bb4009aef459c"
+    },
+    {
+      "file": "Datos/metadata/wooldridge_ihs_fe_analysis_plan_2026_10_08.md",
+      "bytes": 6338,
+      "sha256": "a847244281070a9bab86915fcb3db0df518c9573cc6b3a77757828a5f102c952"
+    },
+    {
+      "file": "Datos/metadata/wooldridge_ihs_fe_results_2026_10_08.md",
+      "bytes": 28272,
+      "sha256": "f7bc73ab2c14d090de2494e31a97f789cd511670862661efab278499b54c5f20"
+    },
+    {
+      "file": "Datos/processed/diagnostics/wooldridge_ihs_fe_validation12_all.csv",
+      "bytes": 182993,
+      "sha256": "f5d9707fbbec34280ead8d94e4a7768fe29141ad9dfa9f91e48f2fd44a84d1dd"
+    },
+    {
+      "file": "LaTeX/tables/wooldridge_ihs_fe_results.tex",
+      "bytes": 2155,
+      "sha256": "885aa281b2fbccf74b888bca4317e82e26ed17899ab429e04dea7fadf1d9c528"
+    },
+    {
+      "file": "Datos/processed/models/wooldridge_ihs_fe_config.csv",
+      "bytes": 447,
+      "sha256": "b78637430192fa3c68a84a2d9415ce8fc98440a5bf15a9b1a02866343fbe4054"
+    },
+    {
+      "file": "Datos/processed/models/wooldridge_ihs_fe_estimates.csv",
+      "bytes": 87248,
+      "sha256": "00a652a761736ca7ee818820bc1317e57196f9dacad081568e998aaf574ee47f"
+    },
+    {
+      "file": "Datos/processed/models/wooldridge_ihs_fe_fiscal_transform_audit.csv",
+      "bytes": 1811,
+      "sha256": "fe5fbb3dad57e82f690f6381892ae67ae63f9a7cc37ecf0522507c0c3b136118"
+    },
+    {
+      "file": "Datos/processed/models/wooldridge_ihs_fe_fit_diagnostics.csv",
+      "bytes": 4733,
+      "sha256": "8c799d0ca315858a83879d7e5638a3800f6d45b03fa67384770724a02b4ff8e5"
+    },
+    {
+      "file": "Datos/processed/models/wooldridge_ihs_fe_pretrend_tests.csv",
+      "bytes": 9061,
+      "sha256": "fe28a73c63c6daa3bf4e45b75eaa89e0336accde65625044c0a2c988e03c1bcb"
+    },
+    {
+      "file": "Datos/processed/models/wooldridge_ihs_fe_unit_scale_diagnostics.csv",
+      "bytes": 1686,
+      "sha256": "9e90e600f7527451503c373e65df8913197c13f3d8a52b1e2b0dec08e71f084e"
+    },
+    {
+      "file": "Datos/processed/models/wooldridge_ihs_fe_warnings.csv",
+      "bytes": 1279,
+      "sha256": "230826a503424a5defe746e4debb445cabba1639cc8728c10be7b34423f2bc93"
+    },
+    {
+      "file": "Datos/processed/models/wooldridge_ihs_fe_zero_transitions.csv",
+      "bytes": 126,
+      "sha256": "76b70db757362cc42c38c88f22438d366c571bff7dd412eef506be3bae25cd2f"
+    },
+    {
+      "file": "LaTeX/figures/models/wooldridge_ihs_fe_event_study.pdf",
+      "bytes": 8455,
+      "sha256": "e001a111e8dd147c2c740e780b9203a8412dec50804778ba8dff5d13426bcfa1"
+    },
+    {
+      "file": "LaTeX/figures/models/wooldridge_ihs_fe_event_study.png",
+      "bytes": 184635,
+      "sha256": "95cbdb96628fb94ff14d0c63ca053f303847098a2c36f50b9e947c979b48599a"
+    },
+    {
+      "file": "LaTeX/figures/models/wooldridge_ihs_fe_main_comparison.pdf",
+      "bytes": 5819,
+      "sha256": "a9342e88c0c3cd86b3ac6ceb7b93c05e106cc4bdb977d65ec4c7681458cea77b"
+    },
+    {
+      "file": "LaTeX/figures/models/wooldridge_ihs_fe_main_comparison.png",
+      "bytes": 93239,
+      "sha256": "567dfd8542cf09eeb0df21bd001a56a5af8db66c222cd4499431150fecdc64ec"
+    },
+    {
+      "file": "LaTeX/figures/models/wooldridge_ihs_fe_specification_comparison.pdf",
+      "bytes": 9281,
+      "sha256": "ce58b88d7d96e0322785914fdb24d0be68b42343adb1226561094f45818e73c4"
+    },
+    {
+      "file": "LaTeX/figures/models/wooldridge_ihs_fe_specification_comparison.png",
+      "bytes": 166530,
+      "sha256": "17e61bed5520afe61b3a4549c37e185a58e4778f55ea13976a455bd080b49329"
+    }
+  ]
+}

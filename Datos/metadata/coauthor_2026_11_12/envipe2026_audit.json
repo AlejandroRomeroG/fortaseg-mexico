@@ -1,0 +1,267 @@
+{
+  "audit_id": "envipe2026_package_schema_2026_11_12",
+  "audit_date": "2026-11-12",
+  "language": "es",
+  "scope": {
+    "purpose": "Documentar la integridad del paquete ENVIPE 2026 recibido, la correspondencia de encabezados y diccionarios y su referencia temporal antes de integrar datos.",
+    "assessment_level": "package_and_schema_only",
+    "observations_inspected": false,
+    "archive_extracted": false,
+    "third_party_code_executed": false,
+    "new_downloads_performed_for_assessment": false,
+    "analytic_readiness": "not_established"
+  },
+  "source": {
+    "path": "Datos/raw/coauthor_2026_11_12/inegi/envipe/2026/conjunto_de_datos_envipe_2026_csv.zip",
+    "original_staging_path": "/Users/ale_romero/Downloads/conjunto_de_datos_envipe_2026_csv.zip",
+    "retrieved_date": "2026-11-12",
+    "size_bytes": 20258782,
+    "sha256": "dd79f589eb6ed7d3675cc86e21ac9bbdbf269913963091d8698d6e28e0540a17",
+    "hash_evidence": "Datos/raw/coauthor_2026_11_12/download_manifest.json; SHA-256 y conservación tras traslado verificados por el flujo de ingesta.",
+    "upstream_shared_folder_recorded_by_ingestion": "FORTASEG/Datos/INEGI/ENVIPE/2026",
+    "distribution_url_declared_inside_zip": "https://www.inegi.org.mx/programas/envipe/2026/",
+    "note": "La URL de Distribution identifica el programa oficial. No se verificó en esta auditoría un URL público directo del ZIP ni se descargó otra copia."
+  },
+  "package_checks": {
+    "crc": {
+      "status": "passed",
+      "method": "zipfile.ZipFile.testzip()",
+      "first_bad_entry": null
+    },
+    "total_entries": 662,
+    "file_entries": 626,
+    "directory_entries": 36,
+    "total_uncompressed_bytes": 260041069,
+    "duplicate_member_names": [],
+    "unsafe_member_names": [],
+    "main_data_tables": 6,
+    "data_dictionaries": 6,
+    "questionnaire_pdf_in_package": false,
+    "table_index_path": "0_indice_tablas_envipe2026.csv",
+    "inspected_metadata_path": "thogar_envipe2026/metadatos/metadatos_envipe2026.txt"
+  },
+  "tables": [
+    {
+      "table": "tvivienda_envipe2026",
+      "description_from_table_index": "Secciones 1 y 2 del cuestionario principal",
+      "data_path_in_zip": "tvivienda_envipe2026/conjunto_de_datos/conjunto_de_datos_tvivienda_envipe2026.csv",
+      "dictionary_path_in_zip": "tvivienda_envipe2026/diccionario_de_datos/diccionario_de_datos_tvivienda_envipe2026.csv",
+      "data_uncompressed_bytes": 12839707,
+      "dictionary_uncompressed_bytes": 5651,
+      "header_column_count": 21,
+      "dictionary_row_count": 95,
+      "header_minus_dictionary_nemonico": [],
+      "dictionary_nemonico_minus_header": [],
+      "schema_check_status": "passed",
+      "row_count": null
+    },
+    {
+      "table": "thogar_envipe2026",
+      "description_from_table_index": "Información de los hogares",
+      "data_path_in_zip": "thogar_envipe2026/conjunto_de_datos/conjunto_de_datos_thogar_envipe2026.csv",
+      "dictionary_path_in_zip": "thogar_envipe2026/diccionario_de_datos/diccionario_de_datos_thogar_envipe2026.csv",
+      "data_uncompressed_bytes": 13625525,
+      "dictionary_uncompressed_bytes": 3624,
+      "header_column_count": 19,
+      "dictionary_row_count": 55,
+      "header_minus_dictionary_nemonico": [],
+      "dictionary_nemonico_minus_header": [],
+      "schema_check_status": "passed",
+      "row_count": null
+    },
+    {
+      "table": "tsdem_envipe2026",
+      "description_from_table_index": "Sección 3 del cuestionario principal",
+      "data_path_in_zip": "tsdem_envipe2026/conjunto_de_datos/conjunto_de_datos_tsdem_envipe2026.csv",
+      "dictionary_path_in_zip": "tsdem_envipe2026/diccionario_de_datos/diccionario_de_datos_tsdem_envipe2026.csv",
+      "data_uncompressed_bytes": 56479561,
+      "dictionary_uncompressed_bytes": 5779,
+      "header_column_count": 27,
+      "dictionary_row_count": 99,
+      "header_minus_dictionary_nemonico": [],
+      "dictionary_nemonico_minus_header": [],
+      "schema_check_status": "passed",
+      "row_count": null
+    },
+    {
+      "table": "tper_vic1_envipe2026",
+      "description_from_table_index": "Secciones 4 y 5 del cuestionario principal",
+      "data_path_in_zip": "tper_vic1_envipe2026/conjunto_de_datos/conjunto_de_datos_tper_vic1_envipe2026.csv",
+      "dictionary_path_in_zip": "tper_vic1_envipe2026/diccionario_de_datos/diccionario_de_datos_tper_vic1_envipe2026.csv",
+      "data_uncompressed_bytes": 97989807,
+      "dictionary_uncompressed_bytes": 83901,
+      "header_column_count": 255,
+      "dictionary_row_count": 884,
+      "header_minus_dictionary_nemonico": [],
+      "dictionary_nemonico_minus_header": [],
+      "schema_check_status": "passed",
+      "row_count": null
+    },
+    {
+      "table": "tper_vic2_envipe2026",
+      "description_from_table_index": "Secciones 6 y 7 del cuestionario principal",
+      "data_path_in_zip": "tper_vic2_envipe2026/conjunto_de_datos/conjunto_de_datos_tper_vic2_envipe2026.csv",
+      "dictionary_path_in_zip": "tper_vic2_envipe2026/diccionario_de_datos/diccionario_de_datos_tper_vic2_envipe2026.csv",
+      "data_uncompressed_bytes": 54710129,
+      "dictionary_uncompressed_bytes": 38890,
+      "header_column_count": 150,
+      "dictionary_row_count": 543,
+      "header_minus_dictionary_nemonico": [],
+      "dictionary_nemonico_minus_header": [],
+      "schema_check_status": "passed",
+      "row_count": null
+    },
+    {
+      "table": "tmod_vic_envipe2026",
+      "description_from_table_index": "Módulo de victimización",
+      "data_path_in_zip": "tmod_vic_envipe2026/conjunto_de_datos/conjunto_de_datos_tmod_vic_envipe2026.csv",
+      "dictionary_path_in_zip": "tmod_vic_envipe2026/diccionario_de_datos/diccionario_de_datos_tmod_vic_envipe2026.csv",
+      "data_uncompressed_bytes": 23782688,
+      "dictionary_uncompressed_bytes": 30812,
+      "header_column_count": 144,
+      "dictionary_row_count": 453,
+      "header_minus_dictionary_nemonico": [],
+      "dictionary_nemonico_minus_header": [],
+      "schema_check_status": "passed",
+      "row_count": null
+    }
+  ],
+  "schema_notes": [
+    "La correspondencia ejecutada compara el conjunto de encabezados con el conjunto de valores NEMONICO: ambas diferencias son vacías en las seis tablas.",
+    "El número de filas del diccionario no equivale al número de variables: el diccionario incluye repeticiones de nemónicos por categorías.",
+    "No se auditó por separado la unicidad de nombres en el encabezado ni el cumplimiento de tipos, longitudes o rangos en los registros.",
+    "Los CSV de diccionario requieren manejo correcto de terminadores CR; se utilizó utf-8-sig y newline='' en csv.reader/DictReader."
+  ],
+  "source_metadata": {
+    "identifier": "NTMPPIEG_INEGI_UEGSPJ-ENVIPE-2026",
+    "title": "Encuesta Nacional de Victimización y Percepción sobre Seguridad Pública 2026",
+    "publisher": "Instituto Nacional de Estadística y Geografía, INEGI",
+    "modified": "2026-09-10",
+    "license_url": "https://www.inegi.org.mx/inegi/terminos.html",
+    "accrual_periodicity": "Anual",
+    "spatial": "Estados Unidos Mexicanos",
+    "temporal_literal": "2025-01-01-2025-12-31, 2026-02-16-2026-04-10 y 2026-02-16-2026-12-31",
+    "declared_representativeness": [
+      "nacional",
+      "estatal"
+    ],
+    "reference_description_summary": "La descripción del paquete refiere prevalencia delictiva en hogares durante el año previo a la captación, incidencia, cifra oculta, percepción de seguridad y desempeño institucional."
+  },
+  "temporal_assessment": {
+    "edition_year": 2026,
+    "annual_victimization_reference_year": 2025,
+    "annual_victimization_reference_period": {
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "evidence": "Descripción oficial dentro del ZIP: año previo a la captación; primer intervalo del campo Temporal.",
+    "interpretation_limit": "La edición 2026 no debe convertirse automáticamente en año de ocurrencia 2026 para todas las variables. La temporalidad de percepción, desempeño y otros reactivos requiere revisar el cuestionario específico.",
+    "other_temporal_intervals_as_recorded": [
+      {
+        "start": "2026-02-16",
+        "end": "2026-04-10"
+      },
+      {
+        "start": "2026-02-16",
+        "end": "2026-12-31"
+      }
+    ],
+    "other_intervals_role": "Se transcriben sin asignar un significado definitivo a cada intervalo; no se verificó contra el cuestionario ni se corrigió el intervalo que termina en diciembre."
+  },
+  "findings": [
+    {
+      "id": "technical_integrity",
+      "status": "passed",
+      "severity": "none",
+      "confidence": "high",
+      "evidence": "CRC completo sin errores; seis tablas con seis diccionarios; diferencias de conjuntos de campos vacías.",
+      "implication": "El paquete es legible y sus esquemas pueden identificarse. Esto no valida calidad sustantiva de los registros ni estimaciones."
+    },
+    {
+      "id": "temporal_alignment",
+      "status": "requires_care",
+      "severity": "high_if_edition_year_used_as_outcome_year",
+      "confidence": "high_for_annual_victimization_reference",
+      "evidence": "Edición 2026 y referencia anual de victimización 2025 en metadatos.",
+      "implication": "Asignar 2026 como año de ocurrencia anual introduciría desalineación temporal al estudiar la desaparición de FORTASEG.",
+      "minimum_next_step": "Definir para cada resultado el reactivo, universo, factor de expansión y periodo de referencia antes de unirlo al panel."
+    },
+    {
+      "id": "municipal_inference",
+      "status": "not_established",
+      "severity": "high_if_municipal_representativeness_assumed",
+      "confidence": "high_for_declared_scope",
+      "evidence": "El metadato declara representatividad nacional y estatal. Los diccionarios incluyen CVE_MUN en varias tablas.",
+      "implication": "La disponibilidad de clave municipal no establece representatividad, precisión ni soporte para estimaciones municipales.",
+      "minimum_next_step": "Revisar diseño muestral y documentación, soporte municipal y errores estándar antes de proponer un resultado a escala municipal."
+    },
+    {
+      "id": "requested_series_completeness",
+      "status": "partial",
+      "severity": "medium",
+      "confidence": "high_for_materialized_files_at_audit",
+      "evidence": "De la serie solicitada 2011–2026 solo se materializó el paquete 2026; su cuestionario PDF tampoco está incluido en el ZIP.",
+      "implication": "No se dispone aún de la serie ni de evidencia para auditar comparabilidad entre años."
+    }
+  ],
+  "completeness_at_audit": {
+    "requested_editions": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "materialized_microdata_editions": [
+      2026
+    ],
+    "pending_microdata_editions": [
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "separately_materialized_envipe_questionnaire": false,
+    "remote_inventory_completeness_not_independently_revalidated": true,
+    "evidence_for_pending_downloads": "Estado parcial comunicado por el flujo de ingesta y archivos recibidos registrados en download_manifest.json."
+  },
+  "checks_not_performed": [
+    "Conteo de observaciones por tabla.",
+    "Unicidad y completitud de llaves de vivienda, hogar, persona y delito.",
+    "Cardinalidad de enlaces y cobertura de joins entre tablas.",
+    "Faltantes, códigos especiales, ceros, rangos y consistencia entre variables.",
+    "Auditoría de ponderadores, diseño muestral y precisión de estimaciones.",
+    "Soporte, tamaño efectivo de muestra y representatividad municipal.",
+    "Comparabilidad y cambios de cuestionario o esquema entre ediciones.",
+    "Estimaciones sustantivas, validación causal o integración al panel de FORTASEG."
+  ],
+  "reproducibility": {
+    "working_directory": "Raíz del proyecto DesapariciónFORTASEG",
+    "runtime": "Python 3; solo biblioteca estándar",
+    "run_instructions": "Guardar temporalmente el código de python_code o ejecutarlo mediante python3 - desde la raíz del proyecto. El código es de solo lectura, no extrae archivos y solo imprime agregados técnicos.",
+    "python_code": "from pathlib import Path\nimport collections\nimport csv\nimport hashlib\nimport io\nimport json\nimport zipfile\n\nroot = Path.cwd()\narchive = root / \"Datos/raw/coauthor_2026_11_12/inegi/envipe/2026/conjunto_de_datos_envipe_2026_csv.zip\"\ndigest = hashlib.sha256()\nwith archive.open(\"rb\") as stream:\n    for chunk in iter(lambda: stream.read(1024 * 1024), b\"\"):\n        digest.update(chunk)\nresult = {\"sha256\": digest.hexdigest(), \"size_bytes\": archive.stat().st_size}\nwith zipfile.ZipFile(archive) as package:\n    entries = package.infolist()\n    names = package.namelist()\n    result.update({\n        \"entries\": len(entries),\n        \"files\": sum(not item.is_dir() for item in entries),\n        \"uncompressed_bytes\": sum(item.file_size for item in entries),\n        \"crc_first_bad_entry\": package.testzip(),\n        \"duplicate_member_names\": [\n            name for name, count in collections.Counter(names).items() if count > 1\n        ],\n        \"unsafe_member_names\": [\n            name for name in names if name.startswith(\"/\") or \"..\" in Path(name).parts\n        ],\n    })\n    result[\"tables\"] = []\n    for name in names:\n        if \"/conjunto_de_datos/\" not in name or not name.endswith(\".csv\"):\n            continue\n        table = name.split(\"/\")[0]\n        dictionary = next(\n            candidate for candidate in names\n            if candidate.startswith(table + \"/diccionario_de_datos/\")\n            and candidate.endswith(\".csv\")\n        )\n        with package.open(name) as stream:\n            header = next(csv.reader(\n                io.TextIOWrapper(stream, encoding=\"utf-8-sig\", newline=\"\")\n            ))\n        dictionary_rows = list(csv.DictReader(io.StringIO(\n            package.read(dictionary).decode(\"utf-8-sig\"), newline=\"\"\n        )))\n        dictionary_codes = [row[\"NEMONICO\"] for row in dictionary_rows]\n        result[\"tables\"].append({\n            \"table\": table,\n            \"header_column_count\": len(header),\n            \"dictionary_row_count\": len(dictionary_rows),\n            \"header_minus_dictionary_nemonico\": sorted(set(header) - set(dictionary_codes)),\n            \"dictionary_nemonico_minus_header\": sorted(set(dictionary_codes) - set(header)),\n        })\nprint(json.dumps(result, ensure_ascii=False, indent=2))\n",
+    "code_status": "Receta consolidada a partir de los checks ejecutados. SHA-256 de referencia tomado del manifiesto de ingesta; el bloque consolidado no se volvió a ejecutar al redactar estos archivos."
+  }
+}

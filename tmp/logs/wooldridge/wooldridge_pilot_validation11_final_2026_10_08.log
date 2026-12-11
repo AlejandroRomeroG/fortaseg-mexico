@@ -1,0 +1,10 @@
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Empty data.table (0 rows and 4 cols): check,passed,detail,stage
+
+563/563 checks passed; stage=all.

@@ -1,0 +1,17 @@
+cve_ent,scope,state_name,stage,year,n_treated,n_controls,unadjusted,unadjusted_se,adjusted,adjusted_se,low,high,frozen_adjusted,negative_donor_weight,max_abs_donor_weight,max_leverage,status,annual_pre_unadjusted_rms,annual_pre_adjusted_rms,holdout_unadjusted_rms,holdout_adjusted_rms,holdout_frozen_adjusted_rms
+"02","complete","Baja California","post_mean",2024,5,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"no_comparison",NA,NA,NA,NA,NA
+"02","overlap","Baja California","post_mean",2024,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"no_comparison",NA,NA,NA,NA,NA
+"03","complete","Baja California Sur","post_mean",2024,4,1,2.14074843443938,NA,NA,NA,NA,NA,NA,NA,NA,NA,"insufficient_control_support",477.588655390019,NA,52.8640330272867,NA,NA
+"03","overlap","Baja California Sur","post_mean",2024,0,1,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"no_comparison",NA,NA,NA,NA,NA
+"06","complete","Colima","post_mean",2024,4,6,-137.546273914479,84.2917215887747,-252.845990451256,209.610837092392,-919.921224503363,414.229243600851,NA,1.2080715573057,0.790986237652369,0.801968042492403,"estimated",115.415497798563,328.829508387007,112.074568717962,392.573471538341,96.5659398308131
+"06","overlap","Colima","post_mean",2024,0,6,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"no_comparison",NA,NA,NA,NA,NA
+"09","complete","Ciudad de México","post_mean",2024,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"no_comparison",NA,NA,NA,NA,NA
+"09","overlap","Ciudad de México","post_mean",2024,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"no_comparison",NA,NA,NA,NA,NA
+"11","complete","Guanajuato","post_mean",2024,17,19,19.605285753491,44.178498271852,-18.5695001320711,75.920129081791,-179.512984090122,142.373983825979,NA,0.701769095155234,0.274328619642446,0.278543786522405,"estimated",66.1643188629998,64.7017792493909,39.2153285124341,37.6211459354261,41.5209925684009
+"11","overlap","Guanajuato","post_mean",2024,0,19,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"no_comparison",NA,NA,NA,NA,NA
+"23","complete","Quintana Roo","post_mean",2024,4,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"no_comparison",NA,NA,NA,NA,NA
+"23","overlap","Quintana Roo","post_mean",2024,0,0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"no_comparison",NA,NA,NA,NA,NA
+"25","complete","Sinaloa","post_mean",2024,6,9,0.671432171191874,3.88484188043615,1.57460561116421,13.9578344607803,-34.3051501185363,37.4543613408648,NA,1.34258959295604,0.970338406271074,0.711461181721096,"estimated",3.71257485856737,6.18308396175331,7.43016279036477,7.79666626149763,10.1223879257386
+"25","overlap","Sinaloa","post_mean",2024,0,9,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"no_comparison",NA,NA,NA,NA,NA
+"27","complete","Tabasco","post_mean",2024,10,1,-88.8443855427897,NA,NA,NA,NA,NA,NA,NA,NA,NA,"insufficient_control_support",113.482265911048,NA,5.17399190522401,NA,NA
+"27","overlap","Tabasco","post_mean",2024,0,1,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"no_comparison",NA,NA,NA,NA,NA

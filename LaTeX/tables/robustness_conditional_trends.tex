@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\caption{Conditional baseline-covariate trends}
+\label{tab:robustness-conditional-trends}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{1.5in}>{\raggedright\arraybackslash}p{1.05in}>{\raggedright\arraybackslash}p{1.2in}rrr}
+\toprule
+Outcome & Baseline & Covariates $\times$ year & Pre $p$ & Post $p$ & Mun. \\
+\midrule
+Log security spending & -0.336 (0.037) & -0.191 (0.037) & $<0.001$ & $<0.001$ & 2,136 \\
+Recorded retail-drug rate & 4.836 (1.496) & 3.228 (1.994) & 0.818 & 0.058 & 2,134 \\
+\bottomrule
+\end{tabular}
+\vspace{0.35em}
+\begin{minipage}{0.95\textwidth}
+\footnotesize
+Notes: The conditional specification interacts year indicators with predetermined baseline covariates measured before abolition: log 2020 population, 2020 marginalization, average 2017--2019 log total revenue per capita, average 2017--2019 log own-source revenue per capita, average 2017--2019 homicide rate, and the average 2017--2019 value of the outcome. Standard errors are clustered by municipality.
+\end{minipage}
+\end{table}

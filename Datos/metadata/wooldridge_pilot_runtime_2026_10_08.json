@@ -1,0 +1,17 @@
+{
+  "signature": {
+    "md5": ["5f1c870f5a67293e837ea0aed7b7eeb0", "3facb6236063ae13c4924b9efe28fb6f", "723d9b12b69ef04ec1f1dc0d256742b7", "202c4592fb9901280b9ce25dec42e57c"],
+    "versions": ["1.18.2.1", "23.0.1.2", "0.14.0", "0.14.3", "0.4.1"],
+    "B": 9999,
+    "seed": 20261008
+  },
+  "R": "R version 4.5.3 (2026-03-11)",
+  "session": ["R version 4.5.3 (2026-03-11)", "Platform: aarch64-apple-darwin20", "Running under: macOS 27.0.1", "", "Matrix products: default", "BLAS:   /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRblas.0.dylib ", "LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1", "", "locale:", "[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8", "", "time zone: America/Mexico_City", "tzcode source: internal", "", "attached base packages:", "[1] stats     graphics  grDevices utils     datasets  methods   base     ", "", "other attached packages:", "[1] jsonlite_2.0.0          dqrng_0.4.1             fwildclusterboot_0.14.3", "[4] fixest_0.14.0           arrow_23.0.1.2          data.table_1.18.2.1    ", "", "loaded via a namespace (and not attached):", " [1] vctrs_0.7.3          stringmagic_1.2.0    nlme_3.1-168        ", " [4] cli_3.6.6            rlang_1.2.0          Formula_1.2-5       ", " [7] purrr_1.2.2          generics_0.1.4       assertthat_0.2.1    ", "[10] gtools_3.9.5         glue_1.8.1           zoo_1.8-15          ", "[13] bit_4.6.0            grid_4.5.3           MASS_7.3-65         ", "[16] lifecycle_1.0.5      JuliaConnectoR_1.1.5 numDeriv_2016.8-1.1 ", "[19] compiler_4.5.3       sandwich_3.1-1       Rcpp_1.1.1-1.1      ", "[22] summclust_0.7.0      dreamerr_1.5.0       lattice_0.22-9      ", "[25] collapse_2.1.6       R6_2.6.1             tidyselect_1.2.1    ", "[28] parallel_4.5.3       magrittr_2.0.5       Matrix_1.7-4        ", "[31] tools_4.5.3          bit64_4.8.0         "],
+  "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024],
+  "reference": 2020,
+  "covariates": ["log_population_2015", "marginalization_2015", "log_revenue_pc_2015"],
+  "covariate_year": 2015,
+  "specs": ["conditional_intensity", "conditional_extensive_intensive", "heterogeneous_slopes", "heterogeneous_cohort_trend"],
+  "inference": "State WCR Webb, 9999, inverted CI; CRV1 G/(G-1), no N/K adjustment",
+  "plan": "Datos/metadata/wooldridge_pilot_analysis_plan_2026_10_08.md"
+}

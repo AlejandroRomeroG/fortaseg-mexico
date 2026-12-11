@@ -1,0 +1,8 @@
+experiment,interpretation
+"24_CGBS_CCK","CEM para el contraste agregado de cambios y las curvas CCK puntuales. Se pondera el cambio medio de los controles y se verifica la curva de referencia con pesos uniformes."
+"25_35_TWFE","Retiro según la dosis fiscal de 2020. Se preservan las ventanas originales de TWFE y PPML del 25, y se reportan comparaciones armonizadas para 2017–2024."
+"69_72_Wooldridge","Sensibilidad del contraste de retiro a soporte y pendientes heterogéneas según la especificación estimable."
+"81_85_VEB","Eventos de violencia política registrados. El emparejamiento deja por evaluar cambios temporales en la captura."
+"44_45_DML","Dos asociaciones de cambios: asignación binaria anual y terciles positivos extremos. Comparar grupos discretos difiere del ATET DML en dos dosis puntuales."
+"47_63_RD","Sensibilidad RD de composición a ambos lados del umbral. Conserva la variable de asignación poblacional y el estimador local."
+"66_67_LoTTA","El análisis bayesiano local modela selección o resultados en el umbral. Introducir pesos CEM en su verosimilitud requeriría especificar y validar otro modelo."

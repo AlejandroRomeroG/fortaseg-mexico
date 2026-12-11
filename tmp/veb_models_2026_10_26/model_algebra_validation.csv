@@ -1,0 +1,212 @@
+check,passed,detail
+all_political_events veb_fortaseg_exploratory_panel.parquet signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+all_political_events veb_fortaseg_model_extension_plan_2026_10_26.md signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+all_political_events 81_veb_fortaseg_exploratory_models.R signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+all_political_events wooldridge_wild_pretrend.R signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+all_political_events Wooldridge_conditional_intensity QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+all_political_events Wooldridge_conditional_intensity CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+all_political_events Wooldridge_conditional_intensity 2018 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_intensity 2019 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_intensity 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_intensity 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_intensity 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_intensity 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_intensity post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_intensity post_minus_pre contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_intensity window_weights,TRUE,"Four post years and three pre years, including the normalized 2020."
+all_political_events Wooldridge_conditional_intensity pre_mean_recipient_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+all_political_events Wooldridge_conditional_intensity pre_all_exposure_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+all_political_events Wooldridge_conditional_extensive_intensive QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+all_political_events Wooldridge_conditional_extensive_intensive CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+all_political_events Wooldridge_conditional_extensive_intensive 2018 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_extensive_intensive 2019 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_extensive_intensive 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_extensive_intensive 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_extensive_intensive 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_extensive_intensive 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_extensive_intensive post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_extensive_intensive post_minus_pre contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_conditional_extensive_intensive window_weights,TRUE,"Four post years and three pre years, including the normalized 2020."
+all_political_events Wooldridge_conditional_extensive_intensive pre_mean_recipient_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+all_political_events Wooldridge_conditional_extensive_intensive pre_all_exposure_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+all_political_events Wooldridge_heterogeneous_slopes QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+all_political_events Wooldridge_heterogeneous_slopes CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+all_political_events Wooldridge_heterogeneous_slopes 2018 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_heterogeneous_slopes 2019 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_heterogeneous_slopes 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_heterogeneous_slopes 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_heterogeneous_slopes 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_heterogeneous_slopes 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_heterogeneous_slopes post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_heterogeneous_slopes post_minus_pre contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_heterogeneous_slopes window_weights,TRUE,"Four post years and three pre years, including the normalized 2020."
+all_political_events Wooldridge_heterogeneous_slopes pre_mean_recipient_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+all_political_events Wooldridge_heterogeneous_slopes pre_all_exposure_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+all_political_events Wooldridge_heterogeneous_cohort_trend QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+all_political_events Wooldridge_heterogeneous_cohort_trend CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+all_political_events Wooldridge_heterogeneous_cohort_trend 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_heterogeneous_cohort_trend 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_heterogeneous_cohort_trend 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_heterogeneous_cohort_trend 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events Wooldridge_heterogeneous_cohort_trend post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+all_political_events CGBS_binary_oracle,TRUE,Unconditional aggregate reconciles with the difference in mean municipal changes.
+all_political_events CGBS_time_invariant_dose,TRUE,Same exposure in both collapsed rows for each municipality.
+all_political_events PPML_convergence_disclosure,TRUE,A nonconverged count fit cannot supply an inferential estimate.
+mayor_attacks_any_category veb_fortaseg_exploratory_panel.parquet signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+mayor_attacks_any_category veb_fortaseg_model_extension_plan_2026_10_26.md signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+mayor_attacks_any_category 81_veb_fortaseg_exploratory_models.R signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+mayor_attacks_any_category wooldridge_wild_pretrend.R signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+mayor_attacks_any_category Wooldridge_conditional_intensity QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+mayor_attacks_any_category Wooldridge_conditional_intensity CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+mayor_attacks_any_category Wooldridge_conditional_intensity 2018 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_intensity 2019 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_intensity 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_intensity 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_intensity 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_intensity 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_intensity post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_intensity post_minus_pre contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_intensity window_weights,TRUE,"Four post years and three pre years, including the normalized 2020."
+mayor_attacks_any_category Wooldridge_conditional_intensity pre_mean_recipient_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_attacks_any_category Wooldridge_conditional_intensity pre_all_exposure_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_attacks_any_category Wooldridge_conditional_extensive_intensive QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+mayor_attacks_any_category Wooldridge_conditional_extensive_intensive CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+mayor_attacks_any_category Wooldridge_conditional_extensive_intensive 2018 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_extensive_intensive 2019 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_extensive_intensive 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_extensive_intensive 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_extensive_intensive 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_extensive_intensive 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_extensive_intensive post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_extensive_intensive post_minus_pre contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_conditional_extensive_intensive window_weights,TRUE,"Four post years and three pre years, including the normalized 2020."
+mayor_attacks_any_category Wooldridge_conditional_extensive_intensive pre_mean_recipient_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_attacks_any_category Wooldridge_conditional_extensive_intensive pre_all_exposure_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_attacks_any_category Wooldridge_heterogeneous_slopes QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+mayor_attacks_any_category Wooldridge_heterogeneous_slopes CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+mayor_attacks_any_category Wooldridge_heterogeneous_slopes 2018 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_heterogeneous_slopes 2019 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_heterogeneous_slopes 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_heterogeneous_slopes 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_heterogeneous_slopes 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_heterogeneous_slopes 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_heterogeneous_slopes post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_heterogeneous_slopes post_minus_pre contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_heterogeneous_slopes window_weights,TRUE,"Four post years and three pre years, including the normalized 2020."
+mayor_attacks_any_category Wooldridge_heterogeneous_slopes pre_mean_recipient_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_attacks_any_category Wooldridge_heterogeneous_slopes pre_all_exposure_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_attacks_any_category Wooldridge_heterogeneous_cohort_trend QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+mayor_attacks_any_category Wooldridge_heterogeneous_cohort_trend CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+mayor_attacks_any_category Wooldridge_heterogeneous_cohort_trend 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_heterogeneous_cohort_trend 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_heterogeneous_cohort_trend 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_heterogeneous_cohort_trend 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category Wooldridge_heterogeneous_cohort_trend post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks_any_category CGBS_binary_oracle,TRUE,Unconditional aggregate reconciles with the difference in mean municipal changes.
+mayor_attacks_any_category CGBS_time_invariant_dose,TRUE,Same exposure in both collapsed rows for each municipality.
+mayor_attacks_any_category PPML_convergence_disclosure,TRUE,A nonconverged count fit cannot supply an inferential estimate.
+mayor_attacks veb_fortaseg_exploratory_panel.parquet signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+mayor_attacks veb_fortaseg_model_extension_plan_2026_10_26.md signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+mayor_attacks 81_veb_fortaseg_exploratory_models.R signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+mayor_attacks wooldridge_wild_pretrend.R signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+mayor_attacks Wooldridge_conditional_intensity QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+mayor_attacks Wooldridge_conditional_intensity CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+mayor_attacks Wooldridge_conditional_intensity 2018 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_intensity 2019 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_intensity 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_intensity 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_intensity 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_intensity 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_intensity post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_intensity post_minus_pre contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_intensity window_weights,TRUE,"Four post years and three pre years, including the normalized 2020."
+mayor_attacks Wooldridge_conditional_intensity pre_mean_recipient_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_attacks Wooldridge_conditional_intensity pre_all_exposure_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_attacks Wooldridge_conditional_extensive_intensive QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+mayor_attacks Wooldridge_conditional_extensive_intensive CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+mayor_attacks Wooldridge_conditional_extensive_intensive 2018 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_extensive_intensive 2019 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_extensive_intensive 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_extensive_intensive 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_extensive_intensive 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_extensive_intensive 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_extensive_intensive post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_extensive_intensive post_minus_pre contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_conditional_extensive_intensive window_weights,TRUE,"Four post years and three pre years, including the normalized 2020."
+mayor_attacks Wooldridge_conditional_extensive_intensive pre_mean_recipient_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_attacks Wooldridge_conditional_extensive_intensive pre_all_exposure_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_attacks Wooldridge_heterogeneous_slopes QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+mayor_attacks Wooldridge_heterogeneous_slopes CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+mayor_attacks Wooldridge_heterogeneous_slopes 2018 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_heterogeneous_slopes 2019 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_heterogeneous_slopes 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_heterogeneous_slopes 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_heterogeneous_slopes 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_heterogeneous_slopes 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_heterogeneous_slopes post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_heterogeneous_slopes post_minus_pre contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_heterogeneous_slopes window_weights,TRUE,"Four post years and three pre years, including the normalized 2020."
+mayor_attacks Wooldridge_heterogeneous_slopes pre_mean_recipient_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_attacks Wooldridge_heterogeneous_slopes pre_all_exposure_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_attacks Wooldridge_heterogeneous_cohort_trend QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+mayor_attacks Wooldridge_heterogeneous_cohort_trend CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+mayor_attacks Wooldridge_heterogeneous_cohort_trend 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_heterogeneous_cohort_trend 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_heterogeneous_cohort_trend 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_heterogeneous_cohort_trend 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks Wooldridge_heterogeneous_cohort_trend post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_attacks CGBS_binary_oracle,TRUE,Unconditional aggregate reconciles with the difference in mean municipal changes.
+mayor_attacks CGBS_time_invariant_dose,TRUE,Same exposure in both collapsed rows for each municipality.
+mayor_attacks PPML_convergence_disclosure,TRUE,A nonconverged count fit cannot supply an inferential estimate.
+mayor_murders veb_fortaseg_exploratory_panel.parquet signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+mayor_murders veb_fortaseg_model_extension_plan_2026_10_26.md signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+mayor_murders 81_veb_fortaseg_exploratory_models.R signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+mayor_murders wooldridge_wild_pretrend.R signature,TRUE,"Stored fit uses the current declared input, plan and estimator source."
+mayor_murders Wooldridge_conditional_intensity QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+mayor_murders Wooldridge_conditional_intensity CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+mayor_murders Wooldridge_conditional_intensity 2018 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_intensity 2019 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_intensity 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_intensity 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_intensity 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_intensity 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_intensity post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_intensity post_minus_pre contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_intensity window_weights,TRUE,"Four post years and three pre years, including the normalized 2020."
+mayor_murders Wooldridge_conditional_intensity pre_mean_recipient_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_murders Wooldridge_conditional_intensity pre_all_exposure_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_murders Wooldridge_conditional_extensive_intensive QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+mayor_murders Wooldridge_conditional_extensive_intensive CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+mayor_murders Wooldridge_conditional_extensive_intensive 2018 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_extensive_intensive 2019 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_extensive_intensive 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_extensive_intensive 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_extensive_intensive 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_extensive_intensive 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_extensive_intensive post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_extensive_intensive post_minus_pre contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_conditional_extensive_intensive window_weights,TRUE,"Four post years and three pre years, including the normalized 2020."
+mayor_murders Wooldridge_conditional_extensive_intensive pre_mean_recipient_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_murders Wooldridge_conditional_extensive_intensive pre_all_exposure_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_murders Wooldridge_heterogeneous_slopes QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+mayor_murders Wooldridge_heterogeneous_slopes CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+mayor_murders Wooldridge_heterogeneous_slopes 2018 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_heterogeneous_slopes 2019 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_heterogeneous_slopes 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_heterogeneous_slopes 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_heterogeneous_slopes 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_heterogeneous_slopes 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_heterogeneous_slopes post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_heterogeneous_slopes post_minus_pre contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_heterogeneous_slopes window_weights,TRUE,"Four post years and three pre years, including the normalized 2020."
+mayor_murders Wooldridge_heterogeneous_slopes pre_mean_recipient_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_murders Wooldridge_heterogeneous_slopes pre_all_exposure_leads draw_accounting,TRUE,"A successful pretest must retain all 9,999 draws; failures stay explicit."
+mayor_murders Wooldridge_heterogeneous_cohort_trend QR_coefficients,TRUE,Independent QR solution on the stored within-transformed design.
+mayor_murders Wooldridge_heterogeneous_cohort_trend CRV1_covariance,TRUE,Independent state score aggregation and CRV1 sandwich.
+mayor_murders Wooldridge_heterogeneous_cohort_trend 2021 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_heterogeneous_cohort_trend 2022 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_heterogeneous_cohort_trend 2023 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_heterogeneous_cohort_trend 2024 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders Wooldridge_heterogeneous_cohort_trend post_average_vs_2020 contrast,TRUE,Contrast point and uncertainty reconstructed from QR coefficients and independent covariance.
+mayor_murders CGBS_binary_oracle,TRUE,Unconditional aggregate reconciles with the difference in mean municipal changes.
+mayor_murders CGBS_time_invariant_dose,TRUE,Same exposure in both collapsed rows for each municipality.

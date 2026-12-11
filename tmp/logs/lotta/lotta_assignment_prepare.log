@@ -1,0 +1,15 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Wrote models/lotta_assignment_fit_plan (10 rows, 18 cols)
+Wrote diagnostics/lotta_assignment_samples (486 rows, 6 cols)
+Wrote diagnostics/lotta_assignment_input_summary (2 rows, 13 cols)
+Wrote diagnostics/lotta_assignment_source_manifest (65 rows, 3 cols)
+Wrote diagnostics/lotta_assignment_package_versions (10 rows, 3 cols)
+Preparation only: assignment sample, fixed plan and source manifest written; no model fit.

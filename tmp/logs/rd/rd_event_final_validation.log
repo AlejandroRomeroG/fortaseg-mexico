@@ -1,0 +1,113 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: rdrobust
+Loading required package: HonestDiD
+Wrote diagnostics/rd_event_sensitivity_validation_checks (46 rows, 3 cols)
+                                                          check passed
+                                                         <char> <lgcl>
+ 1:                                      input_and_event_schema   TRUE
+ 2:                                  covariance_and_sample_keys   TRUE
+ 3:                         all_planned_confidence_sets_present   TRUE
+ 4:                                 original_intervals_complete   TRUE
+ 5:                                documented_sources_unchanged   TRUE
+ 6:                    confidence_sets_use_current_joint_source   TRUE
+ 7:          security_log_balanced_sample_and_fixed_denominator   TRUE
+ 8:                               security_log_direct_rd_events   TRUE
+ 9:    security_log_independent_covariance_psd_and_polarization   TRUE
+10:                 security_log_target_original_and_bonferroni   TRUE
+11:                              security_log_effective_support   TRUE
+12:                security_log_HonestDiD_public_wrapper_oracle   TRUE
+13:           security_pc_balanced_sample_and_fixed_denominator   TRUE
+14:                                security_pc_direct_rd_events   TRUE
+15:     security_pc_independent_covariance_psd_and_polarization   TRUE
+16:                  security_pc_target_original_and_bonferroni   TRUE
+17:                               security_pc_effective_support   TRUE
+18:                 security_pc_HonestDiD_public_wrapper_oracle   TRUE
+19:        inegi_homicide_balanced_sample_and_fixed_denominator   TRUE
+20:                             inegi_homicide_direct_rd_events   TRUE
+21:  inegi_homicide_independent_covariance_psd_and_polarization   TRUE
+22:               inegi_homicide_target_original_and_bonferroni   TRUE
+23:                            inegi_homicide_effective_support   TRUE
+24:              inegi_homicide_HonestDiD_public_wrapper_oracle   TRUE
+25:       sesnsp_homicide_balanced_sample_and_fixed_denominator   TRUE
+26:                            sesnsp_homicide_direct_rd_events   TRUE
+27: sesnsp_homicide_independent_covariance_psd_and_polarization   TRUE
+28:              sesnsp_homicide_target_original_and_bonferroni   TRUE
+29:                           sesnsp_homicide_effective_support   TRUE
+30:             sesnsp_homicide_HonestDiD_public_wrapper_oracle   TRUE
+31:           total_crime_balanced_sample_and_fixed_denominator   TRUE
+32:                                total_crime_direct_rd_events   TRUE
+33:     total_crime_independent_covariance_psd_and_polarization   TRUE
+34:                  total_crime_target_original_and_bonferroni   TRUE
+35:                               total_crime_effective_support   TRUE
+36:                 total_crime_HonestDiD_public_wrapper_oracle   TRUE
+37:          narcomenudeo_balanced_sample_and_fixed_denominator   TRUE
+38:                               narcomenudeo_direct_rd_events   TRUE
+39:    narcomenudeo_independent_covariance_psd_and_polarization   TRUE
+40:                 narcomenudeo_target_original_and_bonferroni   TRUE
+41:                              narcomenudeo_effective_support   TRUE
+42:                narcomenudeo_HonestDiD_public_wrapper_oracle   TRUE
+43:                     all_confidence_grids_valid_and_interior   TRUE
+44:             confidence_sets_and_components_match_saved_grid   TRUE
+45:                        default_grid_or_documented_expansion   TRUE
+46:                                no_silent_covariance_failure   TRUE
+                                                          check passed
+                                                         <char> <lgcl>
+                                                                                                   detail
+                                                                                                   <char>
+ 1:                                 Six outcomes, eight source years, seven differences relative to 2020.
+ 2:                        Full 7x7 covariance for each outcome and explicit selection from the universe.
+ 3:                  6 outcomes x 2 confidence levels x 4 relative-magnitude bounds; no omitted failures.
+ 4:                Target is mean 2021:2022 minus 2020, explicitly distinct from main baseline 2019:2020.
+ 5:                                Panel, estimator and pre-estimation plan match recorded MD5 and bytes.
+ 6:                                             No pilot checkpoint from a different panel or covariance.
+ 7:                       Complete municipalities 1851 ; source values, score and ordering reconstructed.
+ 8:                                            Seven independent rdrobust RBC coefficients and variances.
+ 9:                                    Plus/minus polarization, minimum eigenvalue 0.0763995 ; no repair.
+10:             Direct RD on the individual target versus analytic normal intervals at both alpha levels.
+11:                                                                                Clusters in h/b: 29 30
+12:  Direct wrapper at Mbar=1, alpha=.05/6, same documented grid; covariance independently reconstructed.
+13:                       Complete municipalities 1851 ; source values, score and ordering reconstructed.
+14:                                            Seven independent rdrobust RBC coefficients and variances.
+15:                                      Plus/minus polarization, minimum eigenvalue 230.496 ; no repair.
+16:             Direct RD on the individual target versus analytic normal intervals at both alpha levels.
+17:                                                                                Clusters in h/b: 29 30
+18:  Direct wrapper at Mbar=1, alpha=.05/6, same documented grid; covariance independently reconstructed.
+19:                       Complete municipalities 2457 ; source values, score and ordering reconstructed.
+20:                                            Seven independent rdrobust RBC coefficients and variances.
+21:                                      Plus/minus polarization, minimum eigenvalue 6.48063 ; no repair.
+22:             Direct RD on the individual target versus analytic normal intervals at both alpha levels.
+23:                                                                                Clusters in h/b: 29 31
+24:  Direct wrapper at Mbar=1, alpha=.05/6, same documented grid; covariance independently reconstructed.
+25:                        Complete municipalities 957 ; source values, score and ordering reconstructed.
+26:                                            Seven independent rdrobust RBC coefficients and variances.
+27:                                      Plus/minus polarization, minimum eigenvalue 3.23591 ; no repair.
+28:             Direct RD on the individual target versus analytic normal intervals at both alpha levels.
+29:                                                                                Clusters in h/b: 28 31
+30:  Direct wrapper at Mbar=1, alpha=.05/6, same documented grid; covariance independently reconstructed.
+31:                        Complete municipalities 957 ; source values, score and ordering reconstructed.
+32:                                            Seven independent rdrobust RBC coefficients and variances.
+33:                                      Plus/minus polarization, minimum eigenvalue 815.458 ; no repair.
+34:             Direct RD on the individual target versus analytic normal intervals at both alpha levels.
+35:                                                                                Clusters in h/b: 28 31
+36:  Direct wrapper at Mbar=1, alpha=.05/6, same documented grid; covariance independently reconstructed.
+37:                        Complete municipalities 957 ; source values, score and ordering reconstructed.
+38:                                            Seven independent rdrobust RBC coefficients and variances.
+39:                                      Plus/minus polarization, minimum eigenvalue 5.00849 ; no repair.
+40:             Direct RD on the individual target versus analytic normal intervals at both alpha levels.
+41:                                                                                Clusters in h/b: 28 31
+42:  Direct wrapper at Mbar=1, alpha=.05/6, same documented grid; covariance independently reconstructed.
+43:         Every accepted grid is finite, ordered, complete and excludes the numerical search endpoints.
+44:         Intervals are grid envelopes; empty/disconnected sets and one-grid-step zero margin verified.
+45: Initial 1000 points at ±20SE; any doubling preserves grid resolution and records accepted boundaries.
+46:                    All prespecified covariance oracles and all 48 sensitivity fits are accounted for.
+                                                                                                   detail
+                                                                                                   <char>
+PASS: 46/46 independent event-sensitivity checks.

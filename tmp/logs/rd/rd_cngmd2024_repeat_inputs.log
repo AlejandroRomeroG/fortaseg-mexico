@@ -1,0 +1,18 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Wrote diagnostics/rd_cngmd2024_applicability_corrections (180 rows, 9 cols)
+Wrote cngmd/rd_cngmd2024_long (51947 rows, 7 cols)
+Wrote diagnostics/rd_cngmd2024_unmatched (100 rows, 4 cols)
+Wrote model input rd_cngmd2024_panel (14742 rows, 19 cols)
+Wrote diagnostics/rd_cngmd2024_accounting (4956 rows, 10 cols)
+Wrote diagnostics/rd_cngmd2024_applicability (10 rows, 5 cols)
+Wrote diagnostics/rd_cngmd2024_status (92 rows, 5 cols)
+Wrote diagnostics/rd_cngmd2024_sources (8 rows, 3 cols)
+CNGMD extension: 14742 municipality-years; 51947 raw measures.

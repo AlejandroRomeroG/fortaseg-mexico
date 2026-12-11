@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\caption{PPML count models for reported drug-retail offenses}
+\label{tab:robustness-ppml}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Specification & Log slope & SE & IRR & $p$-value \\
+\midrule
+PPML baseline & 0.008 & 0.051 & 1.008 & 0.871 \\
+PPML truncate at 2024 & 0.002 & 0.053 & 1.002 & 0.972 \\
+PPML trim top 1\% exposure & -0.006 & 0.072 & 0.994 & 0.937 \\
+PPML winsorize top 1\% exposure & 0.004 & 0.057 & 1.004 & 0.940 \\
+\bottomrule
+\end{tabular}
+\vspace{0.35em}
+\begin{minipage}{0.95\textwidth}
+\footnotesize
+Notes: PPML models use the count of recorded retail-drug offenses and include log population as an offset, municipality fixed effects, and state-year fixed effects. IRR is the incidence-rate ratio for a one percentage point increase in direct 2020 FORTASEG-loss exposure after 2021.
+\end{minipage}
+\end{table}

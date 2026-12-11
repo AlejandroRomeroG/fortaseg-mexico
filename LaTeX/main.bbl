@@ -1,0 +1,78 @@
+\begin{thebibliography}{}
+
+\bibitem[Callaway et~al., 2025]{callaway2021continuous}
+Callaway, B., Goodman-Bacon, A., and Sant'Anna, P. H.~C. (2025).
+\newblock Difference-in-differences with a continuous treatment.
+\newblock Manuscript dated December 31, 2025; conditionally accepted at the American Economic Review.
+
+\bibitem[Chen et~al., 2025]{chen2024adaptive}
+Chen, X., Christensen, T.~M., and Kankanala, S. (2025).
+\newblock Adaptive estimation and uniform confidence bands for nonparametric structural functions and elasticities.
+\newblock {\em Review of Economic Studies}, 92(1):162--196.
+
+\bibitem[{Consejo Nacional de Poblacion}, 2026]{conapo_population}
+{Consejo Nacional de Poblacion} (2026).
+\newblock Proyecciones de la poblacion de mexico y de las entidades federativas.
+\newblock \url{https://www.datos.gob.mx/dataset/proyecciones-de-poblacion}.
+\newblock Accessed 2026-06-17.
+
+\bibitem[de~Chaisemartin et~al., 2022]{dechaisemartin2022continuous}
+de~Chaisemartin, C., D'Haultfoeuille, X., Pasquier, F., Sow, D., and Vazquez-Bare, G. (2022).
+\newblock Difference-in-differences estimators for treatments continuously distributed at every period.
+\newblock arXiv:2201.06898.
+
+\bibitem[de~Chaisemartin et~al., 2024]{dechaisemartin2024nostayers}
+de~Chaisemartin, C., D'Haultfoeuille, X., and Vazquez-Bare, G. (2024).
+\newblock Difference-in-differences estimators with continuous treatments and no stayers.
+\newblock arXiv:2402.05432.
+
+\bibitem[{Diario Oficial de la Federación}, 2020]{dof2020fortaseg}
+{Diario Oficial de la Federación} (2020).
+\newblock Acuerdo por el que se dan a conocer los lineamientos para el otorgamiento del subsidio fortaseg 2020.
+\newblock \url{https://www.dof.gob.mx/nota_detalle_popup.php?codigo=5584605}.
+\newblock Accessed 2026-06-17.
+
+\bibitem[Evans and Owens, 2007]{evans2007cops}
+Evans, W.~N. and Owens, E.~G. (2007).
+\newblock Cops and crime.
+\newblock {\em Journal of Public Economics}, 91(1--2):181--201.
+
+\bibitem[{Instituto Nacional de Estadistica y Geografia}, 2026]{inegi_efipem}
+{Instituto Nacional de Estadistica y Geografia} (2026).
+\newblock Estadistica de finanzas publicas estatales y municipales.
+\newblock \url{https://www.inegi.org.mx/programas/finanzas/}.
+\newblock Accessed 2026-06-17.
+
+\bibitem[Mello, 2019]{mello2019morecops}
+Mello, S. (2019).
+\newblock More cops, less crime.
+\newblock {\em Journal of Public Economics}, 172:174--200.
+
+\bibitem[Rambachan and Roth, 2023]{rambachan2023credible}
+Rambachan, A. and Roth, J. (2023).
+\newblock A more credible approach to parallel trends.
+\newblock {\em Review of Economic Studies}, 90(5):2555--2591.
+
+\bibitem[Roth, 2022]{roth2022pretest}
+Roth, J. (2022).
+\newblock Pretest with caution: Event-study estimates after testing for parallel trends.
+\newblock {\em American Economic Review: Insights}, 4(3):305--322.
+
+\bibitem[Roth et~al., 2023]{roth2023trending}
+Roth, J., Sant'Anna, P. H.~C., Bilinski, A., and Poe, J. (2023).
+\newblock What's trending in difference-in-differences? a synthesis of the recent econometrics literature.
+\newblock {\em Journal of Econometrics}, 235(2):2218--2244.
+
+\bibitem[{Secretariado Ejecutivo del Sistema Nacional de Seguridad Publica}, 2026a]{sesnsp_crime}
+{Secretariado Ejecutivo del Sistema Nacional de Seguridad Publica} (2026a).
+\newblock Datos abiertos de incidencia delictiva.
+\newblock \url{https://www.gob.mx/sesnsp/acciones-y-programas/datos-abiertos-de-incidencia-delictiva}.
+\newblock Accessed 2026-06-17.
+
+\bibitem[{Secretariado Ejecutivo del Sistema Nacional de Seguridad Publica}, 2026b]{sesnsp_fortaseg}
+{Secretariado Ejecutivo del Sistema Nacional de Seguridad Publica} (2026b).
+\newblock Programa de fortalecimiento para la seguridad fortaseg.
+\newblock \url{https://www.gob.mx/sesnsp/acciones-y-programas/programa-de-fortalecimiento-para-la-seguridad-fortaseg}.
+\newblock Accessed 2026-06-17.
+
+\end{thebibliography}

@@ -1,0 +1,2801 @@
+<!doctype html>
+<html lang="en" data-visualize-standalone>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Asignaciones FORTASEG por municipio y año</title>
+<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
+
+</head>
+<body>
+<iframe id="codex-visualization" sandbox="allow-scripts" referrerpolicy="no-referrer" title="Asignaciones FORTASEG por municipio y año" data-srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot; data-visualize-standalone&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; &#x27;wasm-unsafe-eval&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src &#x27;unsafe-inline&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&quot;&gt;
+&lt;title&gt;Asignaciones FORTASEG por municipio y año&lt;/title&gt;
+&lt;style&gt;:root {
+  color-scheme: light dark;
+  background-color: var(
+    --background,
+    var(--color-background-primary, light-dark(rgb(255 255 255), rgb(24 24 24)))
+  ) !important;
+
+  /* Agent-facing contract; keep in sync with SKILL.md. */
+  --background: var(
+    --color-background-primary,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --card: color-mix(in oklab, var(--foreground) 5%, var(--background));
+  --card-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --popover: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255), rgb(45 45 45))
+  );
+  --popover-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --primary: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --primary-foreground: var(
+    --color-text-inverse,
+    light-dark(rgb(255 255 255), rgb(13 13 13))
+  );
+  --secondary: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255 / 96%), rgb(54 54 54 / 96%))
+  );
+  --secondary-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --muted: color-mix(in srgb, var(--foreground) 10%, transparent);
+  --muted-foreground: var(
+    --color-text-secondary,
+    light-dark(rgb(26 28 31 / 49.4%), rgb(255 255 255 / 49.8%))
+  );
+  --accent: var(
+    --color-background-info,
+    light-dark(rgb(229 242 255), rgb(13 39 63))
+  );
+  --accent-foreground: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --destructive: var(
+    --color-text-warning,
+    light-dark(rgb(226 85 7), rgb(255 133 73))
+  );
+  --border: var(
+    --color-border-secondary,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+  --input: var(
+    --color-border-primary,
+    light-dark(
+      rgb(26 28 31 / 11.8%),
+      color-mix(in oklab, rgb(0 0 0) 10%, transparent)
+    )
+  );
+  --ring: var(
+    --color-ring-primary,
+    light-dark(rgb(51 156 255), rgb(131 195 255 / 76%))
+  );
+  --font-size-base: var(--font-text-md-size, 16px);
+  --blue: light-dark(rgb(51 156 255), rgb(51 156 255));
+  --orange: light-dark(rgb(226 85 7), rgb(251 106 34));
+  --green: light-dark(rgb(0 162 64), rgb(64 201 119));
+  --red: light-dark(rgb(224 46 42), rgb(255 103 100));
+  --purple: light-dark(rgb(146 79 247), rgb(173 123 249));
+  --yellow: light-dark(rgb(255 195 0), rgb(255 210 64));
+  --viz-series-1: var(--primary);
+  --viz-series-2: light-dark(rgb(243 136 59), rgb(245 154 86));
+  --viz-series-3: light-dark(rgb(93 201 119), rgb(116 213 139));
+  --viz-series-4: light-dark(rgb(235 119 177), rgb(240 143 192));
+  --viz-series-5: light-dark(rgb(155 121 236), rgb(170 145 239));
+  --viz-series-6: light-dark(rgb(58 185 177), rgb(90 203 194));
+
+  /* Internal implementation variables; not part of the agent contract. */
+  --font-sans:
+    -apple-system-body, ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;,
+    Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;,
+    &quot;Segoe UI Symbol&quot;;
+  --font-mono:
+    ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;,
+    monospace;
+  --font-size-normal: max(11px, var(--font-size-base));
+  --font-size-tooltip: calc(var(--font-size-base) - 1px);
+  --font-size-small: max(11px, calc(var(--font-size-base) - 2px));
+  --font-size-h1: calc(var(--font-size-normal) * 1.7142857143);
+  --font-size-h2: calc(var(--font-size-normal) * 1.4285714286);
+  --font-size-h3: calc(var(--font-size-normal) * 1.2857142857);
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --icon-size: 16px;
+  --line-height-normal: calc(var(--font-size-normal) * 1.5);
+  --line-height-tooltip: calc(var(--font-size-tooltip) * 1.4285714286);
+  --line-height-small: calc(var(--font-size-small) + 4px);
+  --corner-shape: round;
+  --radius: var(--border-radius-lg, 8px);
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-md: calc(var(--radius) * 0.75);
+  --radius-lg: var(--radius);
+  --radius-2xl: calc(var(--radius) * 2);
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px -1px rgb(0 0 0 / 8%);
+  --checkmark-image: url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 17 17&#x27;%3E%3Cpath d=&#x27;M12.8961 3.64101C13.1297 3.41418 13.4984 3.37523 13.7779 3.56581C14.0571 3.75635 14.1554 4.11331 14.0299 4.41347L13.9615 4.53847L7.71151 13.7045C7.59411 13.8767 7.4063 13.9877 7.19881 14.0072C6.99136 14.0267 6.78564 13.9533 6.63826 13.806L2.88826 10.056L2.79842 9.9457C2.6192 9.67407 2.64927 9.30496 2.88826 9.06581C3.12738 8.82669 3.49647 8.79676 3.76815 8.97597L3.8785 9.06581L7.03084 12.2182L12.8053 3.74941L12.8961 3.64101Z&#x27;/%3E%3C/svg%3E&quot;);
+
+  /* Legacy aliases; not part of the current agent contract. */
+  --viz-bg: transparent;
+  --viz-panel: var(--card);
+  --viz-border: var(--border);
+  --viz-text: var(--foreground);
+  --viz-muted: var(--muted-foreground);
+  --viz-accent: var(--primary);
+  --viz-accent-text: var(--primary-foreground);
+  --viz-accent-bg: var(--accent);
+  --viz-font-size: var(--font-size-base);
+  --viz-warning: var(--destructive);
+}
+
+:root[data-theme=&quot;light&quot;] {
+  color-scheme: light;
+}
+
+:root[data-theme=&quot;dark&quot;] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html &gt; body {
+  /* Preserve MCP aliases for older inline renderers without creating :root cycles. */
+  --color-background-primary: var(
+    --background,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --color-text-primary: var(
+    --foreground,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --color-border-secondary: var(
+    --border,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+
+  margin: 0;
+  padding: var(--visualize-paint-gutter, 0px);
+  color: var(--foreground);
+  background: transparent !important;
+  font-family: var(--font-sans) !important;
+  -webkit-font-smoothing: antialiased;
+  font-size: var(--font-size-base);
+  line-height: calc(var(--font-size-base) * 1.625);
+  font-weight: var(--font-weight-normal);
+}
+
+.cursor-interaction {
+  cursor: var(--cursor-interaction, pointer);
+}
+
+a {
+  color: color-mix(in srgb, var(--viz-accent) 80%, var(--viz-text) 20%);
+  cursor: var(--cursor-interaction, pointer);
+  text-decoration: none;
+  text-underline-offset: 2px;
+  font-weight: inherit;
+}
+
+a:is(:hover, :focus-visible) {
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 0.5px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-block: 0;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li,
+.table {
+  font-family: var(--font-sans);
+}
+
+h1 {
+  font-size: calc(var(--font-size-base) * 1.5);
+  line-height: 1.3333333333;
+}
+
+h2 {
+  font-size: calc(var(--font-size-base) * 1.25);
+  line-height: 1.4;
+}
+h3 {
+  font-size: calc(var(--font-size-base) * 1.125);
+  line-height: 1.5555555556;
+}
+h4 {
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+}
+h5,
+h6 {
+  font-size: var(--font-size-base);
+  line-height: calc(var(--font-size-base) * 1.625);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+b,
+strong,
+th {
+  font-weight: 600;
+}
+
+code:not(pre code) {
+  display: inline;
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  word-break: break-word;
+}
+pre,
+pre code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.table {
+  width: 100%;
+  color: var(--foreground);
+  font: inherit;
+  text-align: start;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: calc(var(--font-size-base) * 0.875);
+  line-height: calc(var(--font-size-base) * 1.625);
+  font-family: var(--font-sans);
+}
+
+.table :is(th, td) {
+  padding-block: 10px;
+  padding-inline: 0 24px;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--border);
+  text-align: start;
+  vertical-align: top;
+  border-bottom-color: color-mix(in srgb, var(--foreground) 5%, transparent);
+}
+.table :is(th, td):not(:last-child) {
+  padding-inline-end: calc(var(--font-size-base) * 1.5);
+}
+
+.table-responsive &gt; .table :is(th, td) {
+  overflow-wrap: break-word;
+}
+
+.table :is(th, td):last-child {
+  padding-inline-end: 0;
+}
+
+.table :is(caption, thead th) {
+  font-weight: 600;
+}
+
+.table thead :is(th, td) {
+  border-bottom-color: var(--border-strong, var(--input));
+  padding-block: calc(var(--font-size-base) / 2);
+  line-height: var(--font-size-base);
+}
+
+.table tbody tr:last-child :is(th, td) {
+  border-bottom: 0;
+}
+.table tbody :is(th, td) {
+  padding-block: calc(var(--font-size-base) * 0.625);
+}
+
+.table.table-sm :is(th, td) {
+  padding-block: 8px;
+}
+
+.table.table-sm :is(th, td):not(:last-child) {
+  padding-inline-end: 16px;
+}
+
+.table :is(.text-end, [align=&quot;right&quot;]) {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.table :is(.text-center, [align=&quot;center&quot;]) {
+  text-align: center;
+}
+
+.table .text-nowrap {
+  white-space: nowrap;
+}
+
+#widget {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  background: transparent !important;
+}
+
+.card {
+  min-width: 0;
+  padding: 12px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  border-radius: var(--radius-2xl);
+  corner-shape: var(--corner-shape);
+  color: var(--card-foreground);
+  background: var(--card);
+}
+
+.widget {
+  min-width: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  box-shadow: 0 0 0 0.5px var(--border-strong, var(--border));
+  color: var(--foreground);
+  background: var(--background);
+}
+
+#widget &gt; :not(.card, .widget, .progress) {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  width: max-content;
+  max-width: min(
+    20rem,
+    var(--tooltip-available-width, calc(100vw - 10px)),
+    calc(100vw - 10px)
+  );
+  max-height: min(
+    var(--tooltip-available-height, calc(100vh - 10px)),
+    calc(100vh - 10px)
+  );
+  border: 1px solid var(--border);
+  corner-shape: var(--corner-shape);
+  overflow-wrap: break-word;
+  white-space: normal;
+  pointer-events: none;
+  user-select: none;
+  font-family: var(--font-sans);
+  padding: 5px 12px;
+  border-color: color-mix(
+    in oklab,
+    light-dark(var(--primary-foreground), var(--foreground)) 5%,
+    transparent
+  );
+  border-radius: var(--radius-2xl);
+  color: light-dark(var(--primary-foreground), var(--foreground));
+  background: light-dark(var(--foreground), var(--popover));
+  box-shadow: 0 8px 18px rgb(15 23 42 / 20%);
+  letter-spacing: -0.15px;
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+}
+
+.viz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(max(180px, 24%), 1fr));
+  gap: 10px;
+}
+
+.viz-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.viz-stat-value {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+.viz-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+hr {
+  width: 100%;
+  height: 1px;
+  margin-block: 6px;
+  border: 0;
+  background: var(--border);
+}
+
+.nav {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 4px;
+}
+
+.progress {
+  display: flex;
+  height: 8px;
+  margin-block: calc((var(--line-height-normal, 1.5em) - 8px) / 2);
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+}
+
+.progress-bar:only-child {
+  border-radius: var(--radius-full);
+}
+
+.progress-bar {
+  height: 100%;
+  flex-shrink: 0;
+  border: 0;
+  background: var(--viz-series-1);
+}
+
+.viz-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  color: color-mix(in srgb, var(--foreground) 40%, var(--muted-foreground));
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  font-family: var(--font-sans);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1;
+}
+
+small,
+.text-small {
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.viz-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.viz-controls &gt; .form-label {
+  display: grid;
+  min-width: min(100%, 260px);
+  flex: 1 1 280px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin-bottom: 0;
+}
+
+.viz-controls &gt; .form-label &gt; :is(.form-control, .form-range, .form-select) {
+  grid-column: 1 / -1;
+}
+
+.btn,
+.nav-link,
+.form-check-input,
+.form-control,
+.form-range,
+.form-select {
+  font: inherit;
+}
+
+/* Match inline alignment without overriding a containing flex or grid layout. */
+.btn,
+.nav-link,
+.form-control,
+.form-select,
+.form-range,
+.form-check {
+  vertical-align: middle;
+}
+
+.btn,
+.nav-link {
+  appearance: button;
+  display: inline-flex;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0 8px;
+  -webkit-app-region: no-drag;
+  border: 1px solid var(--input);
+  corner-shape: var(--corner-shape);
+  cursor: var(--cursor-interaction, pointer);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-font-smoothing: inherit;
+  font-family: var(--font-sans);
+  height: fit-content;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  padding-inline: var(--control-spacing, 12px);
+  border-color: transparent;
+  border-radius: var(--radius-full);
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+}
+
+.btn {
+  border-color: var(--border);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+}
+
+.btn:is(.btn-block, .viz-tile) {
+  inline-size: 100%;
+}
+
+.btn.viz-tile {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+a.btn {
+  cursor: var(--cursor-interaction, pointer);
+  text-decoration: none;
+}
+
+.btn:not(:disabled):hover {
+  background: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.nav-link:not(:disabled):not([aria-disabled=&quot;true&quot;]):hover {
+  background: color-mix(in srgb, var(--foreground) 10%, transparent);
+}
+
+.btn-primary {
+  border-color: var(--border);
+  color: var(--primary-foreground);
+  background: var(--foreground);
+  background-clip: border-box;
+}
+
+.btn-primary .text-muted {
+  color: color-mix(in srgb, var(--primary-foreground) 50%, transparent);
+}
+
+.btn-primary:not(:disabled):hover {
+  background: color-mix(in srgb, var(--foreground) 80%, transparent);
+  background-clip: border-box;
+}
+
+.btn-ghost {
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.btn-ghost:not(:disabled):hover {
+  color: var(--muted-foreground);
+  background: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.nav-pills .nav-link {
+  min-width: 0;
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.nav-justified .nav-link {
+  flex: 1 1 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.nav-pills .nav-link.active {
+  color: var(--foreground);
+  background: var(--muted);
+}
+
+/* Shared preview chrome; product styles stay inside each variant. */
+.viz-dotted-background {
+  background-image: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--foreground) 14%, transparent) 0.8px,
+    transparent 0.8px
+  );
+  background-position: center;
+  background-size: 16px 16px;
+}
+
+.viz-carousel {
+  position: relative;
+  min-width: 0;
+}
+
+.viz-carousel:has(&gt; .viz-carousel-controls) {
+  min-height: calc(60px + var(--viz-carousel-picker-height, 0px));
+  padding-bottom: 60px;
+}
+
+.viz-carousel &gt; [data-variant][hidden] {
+  display: none !important;
+}
+
+.viz-carousel &gt; [data-variant] {
+  isolation: isolate;
+}
+
+.viz-carousel-controls {
+  --viz-carousel-hover: light-dark(
+    color-mix(in srgb, var(--foreground) 5.4%, transparent),
+    color-mix(in srgb, var(--foreground) 7.8%, transparent)
+  );
+  position: absolute;
+  z-index: 2;
+  bottom: 8px;
+  left: 50%;
+  display: flex;
+  width: max-content;
+  /* Leave room for the host&#x27;s design-controls launcher at the trailing edge. */
+  max-width: calc(100% - 96px);
+  align-items: center;
+  gap: 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-sans);
+  /* Match the settings dropdown chrome independently of the content font size. */
+  font-size: 13px;
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+  transform: translateX(-50%);
+  user-select: none;
+}
+
+/* Keep authored mockup button styles out of the shared carousel chrome. */
+.viz-carousel-controls button,
+.viz-carousel-picker &gt; summary {
+  display: flex !important;
+  height: auto !important;
+  min-height: 30px;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px;
+  padding: 0 6px !important;
+  -webkit-app-region: no-drag;
+  border: 0 !important;
+  border-radius: 14px !important;
+  color: inherit !important;
+  background: transparent !important;
+  font: inherit !important;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.viz-carousel-controls &gt; button,
+.viz-carousel-picker &gt; summary {
+  position: relative;
+  isolation: isolate;
+}
+
+.viz-carousel-controls &gt; button {
+  --icon-size: 16px;
+  width: 30px !important;
+  padding: 0 !important;
+}
+
+.viz-carousel-picker &gt; summary {
+  padding-inline: 12px !important;
+}
+
+.viz-carousel-controls .viz-carousel-caret {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  margin: 0;
+  color: inherit;
+  transform: rotate(180deg);
+}
+
+.viz-carousel-controls &gt; button &gt; svg,
+.viz-carousel-controls .viz-carousel-caret,
+.viz-carousel-count {
+  opacity: 0.5;
+}
+
+.viz-carousel-controls &gt; button::before,
+.viz-carousel-picker &gt; summary::before {
+  position: absolute;
+  z-index: -1;
+  inset: 3px;
+  border-radius: 12px;
+  content: &quot;&quot;;
+  pointer-events: none;
+}
+
+.viz-carousel-controls &gt; button:hover::before,
+.viz-carousel-picker &gt; summary:hover::before {
+  background: var(--viz-carousel-hover);
+}
+
+.viz-carousel-controls &gt; button,
+.viz-carousel-controls [data-lucide],
+.viz-carousel-controls .lucide {
+  flex-shrink: 0;
+}
+
+.viz-carousel-picker {
+  min-width: 0;
+}
+
+.viz-carousel-picker &gt; summary {
+  min-width: 0;
+  list-style: none;
+}
+
+.viz-carousel-picker &gt; summary::-webkit-details-marker {
+  display: none;
+}
+
+.viz-carousel-count {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.viz-carousel-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.viz-carousel-options {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 4px);
+  left: 0;
+  display: flex;
+  max-height: 240px;
+  flex-direction: column;
+  gap: 2px;
+  overflow: auto;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--background);
+  box-shadow: 0 4px 12px light-dark(rgb(0 0 0 / 6%), rgb(0 0 0 / 25%));
+}
+
+.viz-carousel-options &gt; button {
+  border-radius: max(0px, calc(var(--radius-lg) - 5px)) !important;
+  width: 100% !important;
+  min-height: 28px;
+  justify-content: flex-start !important;
+  padding: 4px 8px !important;
+  font-size: var(--font-size-small) !important;
+  text-align: start;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.viz-carousel-options &gt; [aria-current=&quot;true&quot;],
+.viz-carousel-options &gt; button:hover {
+  background: var(--viz-carousel-hover) !important;
+}
+
+.btn:disabled,
+.nav-link:disabled,
+.nav-link[aria-disabled=&quot;true&quot;] {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+[data-lucide] {
+  stroke-width: 1.6;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--foreground);
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  padding: 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  padding-inline: calc(4px + var(--control-spacing, 12px) / 2);
+  border-color: var(--input);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--popover) 96%, transparent);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.4285714286;
+}
+.form-control:is(
+  [type=&quot;file&quot;],
+  [type=&quot;date&quot;],
+  [type=&quot;datetime-local&quot;],
+  [type=&quot;month&quot;],
+  [type=&quot;week&quot;],
+  [type=&quot;color&quot;]
+) {
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  line-height: 18px;
+}
+.form-control:is(
+  [type=&quot;date&quot;],
+  [type=&quot;datetime-local&quot;],
+  [type=&quot;month&quot;],
+  [type=&quot;week&quot;]
+) {
+  padding-inline: var(--control-spacing, 12px);
+}
+
+.form-control::placeholder {
+  color: var(--muted-foreground);
+}
+
+.form-control[type=&quot;file&quot;] {
+  overflow: hidden;
+  cursor: var(--cursor-interaction, pointer);
+  padding: 0;
+}
+
+.form-control[type=&quot;file&quot;]::file-selector-button {
+  padding: 0 8px;
+  border: 0;
+  border-right: 1px solid var(--input);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: inherit;
+  font: inherit;
+  min-height: calc(10px + 2 * var(--control-spacing, 12px));
+  padding-inline: var(--control-spacing, 12px);
+  margin-inline-end: var(--control-spacing, 12px);
+}
+
+.form-control[type=&quot;file&quot;]:not(:disabled):hover::file-selector-button {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-control-color[type=&quot;color&quot;] {
+  width: 40px;
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  padding: 3px;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch {
+  border: 0;
+  border-radius: calc(var(--radius-lg) - 4px);
+  corner-shape: var(--corner-shape);
+}
+
+textarea.form-control {
+  height: auto;
+  resize: vertical;
+  min-height: 96px;
+  padding: 8px 10px;
+}
+
+.form-control:focus-visible {
+  border-color: var(--ring);
+  box-shadow: none;
+}
+.form-control:disabled {
+  color: var(--muted-foreground);
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  opacity: 1;
+}
+.form-control[aria-invalid=&quot;true&quot;] {
+  border-color: var(--red);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--red) 20%, transparent);
+}
+
+.form-control:disabled,
+.form-select:disabled {
+  cursor: not-allowed;
+}
+
+.form-select {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: fit-content;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  margin: 0;
+  /* The secondary icon role is 14px at compact density and 16px at web density. */
+  --icon-size: calc(10px + var(--control-spacing, 12px) / 2);
+  /* Settings dropdowns retain a 12px inset and a 4px text-to-chevron gap. */
+  padding: 0 calc(16px + var(--icon-size)) 0 12px;
+  outline: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background-color: var(--secondary);
+  background-image:
+    linear-gradient(
+      45deg,
+      transparent calc(50% - 0.6px),
+      var(--muted-foreground) calc(50% - 0.6px) calc(50% + 0.6px),
+      transparent calc(50% + 0.6px)
+    ),
+    linear-gradient(
+      135deg,
+      transparent calc(50% - 0.6px),
+      var(--muted-foreground) calc(50% - 0.6px) calc(50% + 0.6px),
+      transparent calc(50% + 0.6px)
+    );
+  background-position:
+    calc(100% - 12px - var(--icon-size) / 2) 50%,
+    calc(100% - 12px - var(--icon-size) * 0.18) 50%;
+  background-repeat: no-repeat;
+  background-size: calc(var(--icon-size) * 0.32) calc(var(--icon-size) * 0.32);
+  cursor: var(--cursor-interaction, default);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+}
+
+.form-select option {
+  color: var(--popover-foreground);
+  background-color: var(--popover);
+}
+
+.form-select:not(:disabled):hover {
+  background-color: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.form-select:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+}
+.form-select:disabled {
+  opacity: 0.4;
+}
+
+.form-check {
+  display: flex;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  align-items: center;
+  gap: 6px;
+}
+
+.form-check-input {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  margin: 0;
+  border: 1px solid var(--input);
+  color: var(--primary-foreground);
+  background-color: transparent;
+  cursor: var(--cursor-interaction, default);
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    box-shadow 150ms;
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+  corner-shape: round;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  width: calc(10px + var(--control-spacing, 12px) / 2);
+  height: calc(10px + var(--control-spacing, 12px) / 2);
+  border-color: var(--border-strong, var(--input));
+  border-radius: calc(var(--radius-sm) / 2);
+  background-color: transparent;
+  color: var(--foreground);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input:not(:disabled):not(:checked):hover {
+  background-color: var(--card);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:is(:checked, :indeterminate) {
+  border-color: var(--border-strong, var(--input));
+  background-color: color-mix(in srgb, var(--popover) 96%, transparent);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:checked::before {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-foreground);
+  content: &quot;&quot;;
+  mask: var(--checkmark-image) center / 12px 12px no-repeat;
+  background-color: var(--foreground);
+}
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:indeterminate::before {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 65%;
+  height: 6.65%;
+  margin: auto;
+  border-radius: var(--radius-full);
+  background: var(--foreground);
+  mask: none;
+  content: &quot;&quot;;
+}
+
+.form-check-input[type=&quot;radio&quot;] {
+  border-radius: var(--radius-full);
+  width: 16px;
+  height: 16px;
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--input);
+}
+
+.form-check-input[type=&quot;radio&quot;]:checked {
+  border: 0;
+  background: radial-gradient(
+    circle,
+    var(--primary-foreground) 0 3px,
+    var(--foreground) 3px
+  );
+  box-shadow: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;]:focus-visible {
+  border-color: var(--ring);
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled {
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+}
+.form-check:not(.form-switch) .form-check-input[type=&quot;radio&quot;]:disabled,
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;radio&quot;]:disabled
+  + .form-check-label {
+  opacity: 0.5;
+}
+
+.form-switch .form-check-input:disabled,
+.form-switch .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-check-label {
+  color: var(--foreground);
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-switch .form-check-input {
+  position: relative;
+  width: 32px;
+  height: 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+  box-shadow: none;
+  transition: background-color 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  border: 1px solid light-dark(var(--primary-foreground), var(--foreground));
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-sm);
+  content: &quot;&quot;;
+  transform: translate(2px, -50%);
+  transition: transform 200ms cubic-bezier(0, 0, 0.2, 1);
+  border-color: #fff;
+  background: #fff;
+}
+
+.form-switch .form-check-input:checked {
+  background: var(--blue);
+}
+
+.form-switch .form-check-input:checked::before {
+  transform: translate(14px, -50%);
+}
+
+.form-switch .form-check-input:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+  outline: none;
+}
+
+.form-range {
+  appearance: none;
+  display: block;
+  width: 100%;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  accent-color: var(--primary);
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  outline: none;
+  border-radius: var(--radius-full);
+  color: var(--foreground);
+  background: transparent;
+}
+
+.form-range::-webkit-slider-runnable-track {
+  background: var(--form-range-track, var(--border));
+  height: 2px;
+  border-radius: var(--radius-full);
+}
+
+.form-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  margin-top: -9px;
+  border-color: transparent;
+  background: currentColor;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Outline the native track and thumb, preserving the larger input hit area. */
+.form-range:focus-visible::-webkit-slider-runnable-track {
+  outline: 2px auto Highlight;
+  outline-color: -webkit-focus-ring-color;
+}
+
+.form-range::-moz-range-track {
+  background: var(--form-range-track, var(--border));
+  height: 2px;
+  border-radius: var(--radius-full);
+}
+
+.form-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  border-color: transparent;
+  background: currentColor;
+  box-shadow: var(--shadow-sm);
+}
+
+.form-range:focus-visible::-moz-range-thumb {
+  outline: 2px solid Highlight;
+  outline-offset: 2px;
+}
+
+.form-range:disabled {
+  opacity: 1;
+  cursor: default;
+}
+
+.btn:not(.btn-primary, .viz-tile):is(
+  [aria-pressed=&quot;true&quot;],
+  [aria-selected=&quot;true&quot;],
+  .is-selected
+) {
+  border-color: transparent;
+  color: var(--primary-foreground);
+  background: var(--blue);
+}
+
+.btn.viz-tile:is([aria-pressed=&quot;true&quot;], [aria-selected=&quot;true&quot;], .is-selected) {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.btn:focus-visible,
+.nav-link:focus-visible {
+  outline-offset: 2px;
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.viz-carousel-controls :is(button, summary):focus-visible {
+  outline: 2px solid var(--ring) !important;
+  outline-offset: 2px !important;
+}
+
+/* Web recipes are the default, including on renderers without inline style queries. */
+@supports (border-radius: if(style(--corner-shape: round): 1px; else: 2px)) {
+  /* Match the host&#x27;s proportional text-sm scale at every text preference. */
+  .tooltip,
+  .viz-badge,
+  .btn,
+  .nav-link,
+  .form-control,
+  .form-select {
+    font-size: if(
+      style(--corner-shape: round): round(
+          nearest,
+          calc(var(--font-size-base) * 14 / 16),
+          1px
+        );
+        else: round(nearest, calc(var(--font-size-base) * 13 / 14), 1px)
+    );
+  }
+
+  .btn,
+  .nav-link,
+  .form-select {
+    border-radius: if(
+      style(--corner-shape: round): var(--radius-full); else: var(--radius-lg)
+    );
+  }
+
+  .form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+    border-radius: if(
+      style(--corner-shape: round): calc(var(--radius-sm) / 2);
+        else: calc(var(--radius-lg) * 0.4)
+    );
+  }
+
+  .tooltip {
+    font-weight: if(
+      style(--corner-shape: round): 600; else: var(--font-weight-normal)
+    );
+  }
+}
+
+@media (pointer: coarse) {
+  .viz-carousel:has(&gt; .viz-carousel-controls) {
+    min-height: calc(76px + var(--viz-carousel-picker-height, 0px));
+    padding-bottom: 76px;
+  }
+
+  .btn,
+  .nav-link,
+  .viz-carousel-controls button,
+  .viz-carousel-picker &gt; summary,
+  .form-control,
+  .form-select {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* Keep small-screen WebKit from zooming when a text field receives focus. */
+  .form-control,
+  .form-select {
+    font-size: max(16px, calc(var(--font-size-base) * 14 / 16));
+    font-size: max(
+      16px,
+      round(nearest, calc(var(--font-size-base) * 14 / 16), 1px)
+    );
+  }
+  .form-control:is(
+    [type=&quot;file&quot;],
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;week&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;color&quot;]
+  ) {
+    height: 44px;
+    min-height: 44px;
+    font-size: max(16px, calc(var(--font-size-base) * 14 / 16));
+    font-size: max(
+      16px,
+      round(nearest, calc(var(--font-size-base) * 14 / 16), 1px)
+    );
+  }
+
+  .form-control[type=&quot;file&quot;]::file-selector-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .form-control-color[type=&quot;color&quot;] {
+    width: 44px;
+    height: 44px;
+  }
+
+  .form-control:is(
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;week&quot;]
+  ) {
+    min-width: 0;
+    max-width: 100%;
+    padding-block: 8px;
+  }
+
+  .form-check {
+    min-height: 44px;
+    padding-inline: 15px;
+  }
+
+  .form-check-input {
+    position: relative;
+  }
+
+  .form-check-input::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 44px;
+    height: 44px;
+    content: &quot;&quot;;
+    transform: translate(-50%, -50%);
+  }
+
+  .form-check-label {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .form-range {
+    height: 44px;
+    touch-action: pan-y;
+  }
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#widget &gt; svg {
+  width: 100%;
+}
+
+/* Model-authored chart rules can otherwise stretch icons after these styles load. */
+svg.lucide {
+  display: block;
+  width: var(--icon-size) !important;
+  height: var(--icon-size) !important;
+  flex: none;
+  margin: 0 !important;
+  stroke-width: 1.6;
+}
+
+.text-warning,
+.text-destructive {
+  color: var(--destructive);
+}
+
+html&gt;body{padding:0}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;script type=&quot;application/json&quot; id=&quot;codex-visualization-widget-state&quot;&gt;__CODEX_VISUALIZATION_WIDGET_STATE__&lt;/script&gt;
+&lt;script&gt;(() =&gt; {
+  const root = document.documentElement;
+  const mediaQuery = globalThis.matchMedia(&quot;(prefers-color-scheme: dark)&quot;);
+  const apply = Reflect.apply;
+  const isArray = Array.isArray;
+  const hasOwn = Object.hasOwn;
+  const parentWindow = globalThis.parent;
+  const stringify = JSON.stringify;
+  const parse = JSON.parse;
+  const encode = TextEncoder.prototype.encode.bind(new TextEncoder());
+  const initialStateElement = document.getElementById(
+    &quot;codex-visualization-widget-state&quot;,
+  );
+  const initialGlobals = parse(initialStateElement?.textContent ?? &quot;{}&quot;);
+  initialStateElement?.remove();
+  /** @type {Record&lt;string, unknown&gt; | null} */
+  let state = initialGlobals.widgetState ?? null;
+  const statePersistence = initialGlobals.statePersistence ?? &quot;none&quot;;
+  let nextStateRequestId = 0;
+  /** @type {Map&lt;number, { resolve: () =&gt; void; reject: (error: Error) =&gt; void; timeout: ReturnType&lt;typeof globalThis.setTimeout&gt;; serializedState: string }&gt;} */
+  const pendingStateWrites = new Map();
+  const persistenceError = () =&gt;
+    Object.assign(
+      new Error(&quot;The host could not persist the widget state update&quot;),
+      {
+        code: -32000,
+        data: { code: &quot;widget_state_persistence_failed&quot;, retryable: false },
+      },
+    );
+  /**
+   * @param {object} prototype
+   * @param {string} property
+   */
+  const getPrototypeGetter = (prototype, property) =&gt; {
+    // oxlint-disable-next-line typescript/unbound-method -- invoked through captured Reflect.apply
+    const getter = Object.getOwnPropertyDescriptor(prototype, property)?.get;
+    if (getter == null) {
+      throw new Error(`Missing ${property} getter`);
+    }
+    return getter;
+  };
+  const getMessageData = getPrototypeGetter(MessageEvent.prototype, &quot;data&quot;);
+  const getMessagePorts = getPrototypeGetter(MessageEvent.prototype, &quot;ports&quot;);
+  const getMessageSource = getPrototypeGetter(MessageEvent.prototype, &quot;source&quot;);
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const addHostMessageListener = MessagePort.prototype.addEventListener;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const postHostMessage = MessagePort.prototype.postMessage;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const startHostPort = MessagePort.prototype.start;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const stopMessagePropagation = Event.prototype.stopImmediatePropagation;
+  /** @type {MessagePort | null} */
+  let hostPort = null;
+  const postToHost = (type, payload) =&gt; {
+    if (hostPort != null) {
+      apply(postHostMessage, hostPort, [{ type, ...payload }]);
+    }
+  };
+  const openExternal = ({ href }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;open-external&quot;, { href });
+    }
+  };
+  const sendFollowUpMessage = ({ context, prompt, title }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;follow-up&quot;, { context, prompt, title });
+    }
+    return Promise.resolve();
+  };
+  /**
+   * @param {Record&lt;string, unknown&gt; | ((previous: Record&lt;string, unknown&gt; | null) =&gt; Record&lt;string, unknown&gt;)} next
+   * @returns {Promise&lt;void&gt;}
+   */
+  const setWidgetState = async (next) =&gt; {
+    const nextState = typeof next === &quot;function&quot; ? next(state) : next;
+    if (
+      nextState == null ||
+      typeof nextState !== &quot;object&quot; ||
+      isArray(nextState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const inputState = stringify(
+      nextState,
+      (_key, /** @type {unknown} */ value) =&gt; {
+        if (
+          typeof value === &quot;undefined&quot; ||
+          typeof value === &quot;function&quot; ||
+          typeof value === &quot;symbol&quot; ||
+          (typeof value === &quot;number&quot; &amp;&amp; !Number.isFinite(value))
+        ) {
+          throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+        }
+        return value;
+      },
+    );
+    const parsedState = parse(inputState);
+    if (
+      parsedState == null ||
+      typeof parsedState !== &quot;object&quot; ||
+      isArray(parsedState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const storedState = {
+      modelContent: null,
+      privateContent: null,
+      ...parsedState,
+    };
+    const serializedState = stringify(storedState);
+    if (encode(serializedState).length &gt; 16 * 1024) {
+      throw new TypeError(
+        &quot;Widget state must be a JSON object of at most 16 KiB&quot;,
+      );
+    }
+    if (
+      hasOwn(storedState, &quot;imageIds&quot;) &amp;&amp;
+      (!isArray(storedState.imageIds) ||
+        storedState.imageIds.some(
+          (/** @type {unknown} */ id) =&gt; typeof id !== &quot;string&quot;,
+        ))
+    ) {
+      throw new TypeError(&quot;Widget state imageIds must be an array of strings&quot;);
+    }
+    if (storedState.imageIds?.length &gt; 0) {
+      throw Object.assign(
+        new TypeError(&quot;Visualization state does not support image attachments&quot;),
+        { code: -32602, data: { code: &quot;images_unsupported&quot; } },
+      );
+    }
+    state = storedState;
+    globalThis.openai.widgetState = state;
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: { widgetState: state } },
+      }),
+    );
+    if (statePersistence === &quot;none&quot;) {
+      throw persistenceError();
+    }
+    const id = ++nextStateRequestId;
+    return new Promise((resolve, reject) =&gt; {
+      const timeout = globalThis.setTimeout(() =&gt; {
+        pendingStateWrites.delete(id);
+        reject(persistenceError());
+      }, 30_000);
+      pendingStateWrites.set(id, { resolve, reject, timeout, serializedState });
+      postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+    });
+  };
+  const syncTheme = () =&gt; {
+    const theme = mediaQuery.matches ? &quot;dark&quot; : &quot;light&quot;;
+    root.dataset.theme = theme;
+    globalThis.openai = {
+      ...globalThis.openai,
+      openExternal,
+      sendFollowUpMessage,
+      setWidgetState,
+      theme,
+      visualizationStyleVariables: {},
+      visualizationTheme: theme,
+      widgetState: state,
+      statePersistence,
+      stateModelContext: &quot;none&quot;,
+    };
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: globalThis.openai },
+      }),
+    );
+  };
+  const sendHeight = () =&gt; {
+    postToHost(&quot;height&quot;, {
+      height: Math.ceil(
+        Math.max(
+          document.body.scrollHeight,
+          document.body.getBoundingClientRect().height,
+        ),
+      ),
+    });
+  };
+
+  globalThis.addEventListener(
+    &quot;message&quot;,
+    (event) =&gt; {
+      const data = apply(getMessageData, event, []);
+      const ports = apply(getMessagePorts, event, []);
+      const source = apply(getMessageSource, event, []);
+      if (
+        hostPort != null ||
+        source !== parentWindow ||
+        typeof data !== &quot;object&quot; ||
+        data?.type !== &quot;codex-visualization-initialize&quot; ||
+        !isArray(ports) ||
+        ports.length !== 1
+      ) {
+        return;
+      }
+      apply(stopMessagePropagation, event, []);
+      const nextHostPort = ports[0];
+      try {
+        apply(addHostMessageListener, nextHostPort, [
+          &quot;message&quot;,
+          (event) =&gt; {
+            const data = apply(getMessageData, event, []);
+            if (typeof data === &quot;object&quot; &amp;&amp; data?.type === &quot;measure&quot;) {
+              sendHeight();
+            } else if (
+              typeof data === &quot;object&quot; &amp;&amp;
+              data?.type === &quot;widget-state-result&quot;
+            ) {
+              /** @type {unknown} */
+              const id = data.id;
+              if (typeof id !== &quot;number&quot;) {
+                return;
+              }
+              const pending = pendingStateWrites.get(id);
+              if (pending != null) {
+                pendingStateWrites.delete(id);
+                globalThis.clearTimeout(pending.timeout);
+                if (data.ok === true) {
+                  pending.resolve();
+                } else {
+                  pending.reject(persistenceError());
+                }
+              }
+            }
+          },
+        ]);
+        apply(startHostPort, nextHostPort, []);
+      } catch {
+        return;
+      }
+      hostPort = nextHostPort;
+      for (const [id, { serializedState }] of pendingStateWrites) {
+        postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+      }
+      sendHeight();
+    },
+    { capture: true },
+  );
+  document.currentScript?.remove();
+  mediaQuery.addEventListener(&quot;change&quot;, syncTheme);
+  globalThis.addEventListener(&quot;click&quot;, (event) =&gt; {
+    if (event.defaultPrevented) {
+      return;
+    }
+    let element = null;
+    if (event.target instanceof globalThis.Element) {
+      element = event.target;
+    } else if (event.target instanceof globalThis.Node) {
+      element = event.target.parentElement;
+    }
+    const link = element?.closest(&quot;a[href]&quot;);
+    const href = link?.getAttribute(&quot;href&quot;);
+    if (href == null) {
+      return;
+    }
+    if (href.startsWith(&quot;#&quot;)) {
+      let id;
+      try {
+        id = decodeURIComponent(href.slice(1));
+      } catch {
+        return;
+      }
+      const target = id.length === 0 ? root : document.getElementById(id);
+      if (
+        target == null ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      event.preventDefault();
+      postToHost(&quot;scroll-to&quot;, {
+        top: target.getBoundingClientRect().top + globalThis.scrollY,
+      });
+      return;
+    }
+    event.preventDefault();
+    openExternal({ href });
+  });
+  new ResizeObserver(sendHeight).observe(document.body);
+  syncTheme();
+})();
+&lt;/script&gt;
+&lt;section id=&quot;fortaseg-municipios-anios&quot; aria-label=&quot;Matriz de asignaciones FORTASEG por municipio y año&quot;&gt;
+  &lt;style&gt;
+    #fortaseg-municipios-anios { color: var(--foreground); }
+    #fortaseg-municipios-anios .hm-context { margin: 6px 0 14px; }
+    #fortaseg-municipios-anios .hm-legend { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 18px; margin: 8px 0; }
+    #fortaseg-municipios-anios .hm-legend-item { display: inline-flex; align-items: center; gap: 6px; }
+    #fortaseg-municipios-anios .hm-swatch { display: inline-block; width: 24px; height: 15px; }
+    #fortaseg-municipios-anios .hm-scroll { max-height: 680px; overflow-y: auto; overscroll-behavior-y: contain; scrollbar-gutter: stable; }
+    #fortaseg-municipios-anios .hm-header { display: block; width: 100%; }
+    #fortaseg-municipios-anios .hm-body { display: block; width: 100%; }
+    #fortaseg-municipios-anios .hm-body text, #fortaseg-municipios-anios .hm-header text { fill: var(--foreground); font-size: 12px; font-weight: 400; }
+    #fortaseg-municipios-anios .hm-cell-mark { fill: var(--viz-series-1); }
+    #fortaseg-municipios-anios .hm-empty { fill: var(--muted); }
+    #fortaseg-municipios-anios .hm-detail { display: block; min-height: 3em; margin-top: 10px; }
+    #fortaseg-municipios-anios .hm-note { margin-top: 6px; }
+  &lt;/style&gt;
+  &lt;h3&gt;Asignaciones FORTASEG por municipio&lt;/h3&gt;
+  &lt;div class=&quot;hm-context text-small&quot;&gt;370 municipios, incluidas las 16 alcaldías de CDMX · 2016–2020&lt;/div&gt;
+  &lt;div class=&quot;hm-legend text-small&quot; aria-label=&quot;Leyenda de asignaciones&quot;&gt;
+    &lt;span class=&quot;hm-legend-item&quot;&gt;&lt;span class=&quot;hm-swatch&quot; style=&quot;background:var(--muted)&quot;&gt;&lt;/span&gt;— Sin asignación&lt;/span&gt;
+    &lt;span class=&quot;hm-legend-item&quot;&gt;&lt;span class=&quot;hm-swatch&quot; style=&quot;background:color-mix(in srgb, var(--viz-series-1) 16%, var(--background))&quot;&gt;&lt;/span&gt;Menor monto&lt;/span&gt;
+    &lt;span class=&quot;hm-legend-item&quot;&gt;&lt;span class=&quot;hm-swatch&quot; style=&quot;background:color-mix(in srgb, var(--viz-series-1) 50%, var(--background))&quot;&gt;&lt;/span&gt;Mayor monto&lt;/span&gt;
+    &lt;span&gt;Valores: millones de pesos nominales&lt;/span&gt;
+  &lt;/div&gt;
+  &lt;svg class=&quot;hm-header&quot; role=&quot;img&quot; aria-label=&quot;Columnas de años y número de municipios con asignación&quot;&gt;&lt;/svg&gt;
+  &lt;div class=&quot;hm-scroll&quot; role=&quot;region&quot; aria-label=&quot;Los 370 municipios, ordenados por entidad y clave municipal; desplazamiento vertical&quot;&gt;
+    &lt;svg class=&quot;hm-body&quot; role=&quot;group&quot; aria-label=&quot;Municipios en filas y asignaciones anuales en columnas&quot;&gt;&lt;/svg&gt;
+  &lt;/div&gt;
+  &lt;output id=&quot;fortaseg-matrix-detail&quot; class=&quot;hm-detail text-small&quot; aria-live=&quot;polite&quot;&gt;Municipio y año seleccionados: —&lt;/output&gt;
+  &lt;div class=&quot;hm-note text-small&quot;&gt;Asignación, no gasto ejercido. En 2016 se suman los componentes principal y complementario.&lt;/div&gt;
+  &lt;script type=&quot;application/json&quot; id=&quot;fortaseg-matrix-data&quot;&gt;{&quot;years&quot;:[2016,2017,2018,2019,2020],&quot;rows&quot;:[{&quot;id&quot;:&quot;01001&quot;,&quot;name&quot;:&quot;Aguascalientes&quot;,&quot;state&quot;:&quot;Aguascalientes&quot;,&quot;values&quot;:[68755827.0,49435313.0,46963547.0,33068519.0,34060575.0]},{&quot;id&quot;:&quot;01003&quot;,&quot;name&quot;:&quot;Calvillo&quot;,&quot;state&quot;:&quot;Aguascalientes&quot;,&quot;values&quot;:[0.0,10000000.0,10000000.0,5969949.0,6149047.0]},{&quot;id&quot;:&quot;01005&quot;,&quot;name&quot;:&quot;Jesús María&quot;,&quot;state&quot;:&quot;Aguascalientes&quot;,&quot;values&quot;:[14406820.0,10000000.0,10000000.0,7225781.0,7442554.0]},{&quot;id&quot;:&quot;01011&quot;,&quot;name&quot;:&quot;San Francisco de los Romo&quot;,&quot;state&quot;:&quot;Aguascalientes&quot;,&quot;values&quot;:[2889525.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;02001&quot;,&quot;name&quot;:&quot;Ensenada&quot;,&quot;state&quot;:&quot;Baja California&quot;,&quot;values&quot;:[60988014.0,48790411.0,46350890.0,19716245.0,20307732.0]},{&quot;id&quot;:&quot;02002&quot;,&quot;name&quot;:&quot;Mexicali&quot;,&quot;state&quot;:&quot;Baja California&quot;,&quot;values&quot;:[106406408.0,76492747.0,72668110.0,40846654.0,40882812.0]},{&quot;id&quot;:&quot;02003&quot;,&quot;name&quot;:&quot;Tecate&quot;,&quot;state&quot;:&quot;Baja California&quot;,&quot;values&quot;:[15849418.0,12831125.0,13331052.0,12361418.0,9955695.0]},{&quot;id&quot;:&quot;02004&quot;,&quot;name&quot;:&quot;Tijuana&quot;,&quot;state&quot;:&quot;Baja California&quot;,&quot;values&quot;:[80900160.0,72810144.0,74516570.0,54419559.0,47755747.0]},{&quot;id&quot;:&quot;02005&quot;,&quot;name&quot;:&quot;Playas de Rosarito&quot;,&quot;state&quot;:&quot;Baja California&quot;,&quot;values&quot;:[17333223.0,12668870.0,13162475.0,17219298.0,16002969.0]},{&quot;id&quot;:&quot;03001&quot;,&quot;name&quot;:&quot;Comondú&quot;,&quot;state&quot;:&quot;Baja California Sur&quot;,&quot;values&quot;:[13889525.0,10000000.0,10310509.0,0.0,6000000.0]},{&quot;id&quot;:&quot;03002&quot;,&quot;name&quot;:&quot;Mulegé&quot;,&quot;state&quot;:&quot;Baja California Sur&quot;,&quot;values&quot;:[13889525.0,10000000.0,10000000.0,0.0,5845555.0]},{&quot;id&quot;:&quot;03003&quot;,&quot;name&quot;:&quot;La Paz&quot;,&quot;state&quot;:&quot;Baja California Sur&quot;,&quot;values&quot;:[17414849.0,16544107.0,17833292.0,22710157.0,19891424.0]},{&quot;id&quot;:&quot;03008&quot;,&quot;name&quot;:&quot;Los Cabos&quot;,&quot;state&quot;:&quot;Baja California Sur&quot;,&quot;values&quot;:[15833355.0,14093290.0,14642394.0,17786541.0,16699356.0]},{&quot;id&quot;:&quot;04002&quot;,&quot;name&quot;:&quot;Campeche&quot;,&quot;state&quot;:&quot;Campeche&quot;,&quot;values&quot;:[13771131.0,13082574.0,12428445.0,10772552.0,11095729.0]},{&quot;id&quot;:&quot;04003&quot;,&quot;name&quot;:&quot;Carmen&quot;,&quot;state&quot;:&quot;Campeche&quot;,&quot;values&quot;:[13734397.0,12045533.0,12514852.0,10020760.0,10044612.0]},{&quot;id&quot;:&quot;04010&quot;,&quot;name&quot;:&quot;Calakmul&quot;,&quot;state&quot;:&quot;Campeche&quot;,&quot;values&quot;:[2889525.0,0.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;05002&quot;,&quot;name&quot;:&quot;Acuña&quot;,&quot;state&quot;:&quot;Coahuila de Zaragoza&quot;,&quot;values&quot;:[15937211.0,10586778.0,10000000.0,9782525.0,10076001.0]},{&quot;id&quot;:&quot;05004&quot;,&quot;name&quot;:&quot;Arteaga&quot;,&quot;state&quot;:&quot;Coahuila de Zaragoza&quot;,&quot;values&quot;:[11268681.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;05009&quot;,&quot;name&quot;:&quot;Francisco I. Madero&quot;,&quot;state&quot;:&quot;Coahuila de Zaragoza&quot;,&quot;values&quot;:[0.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;05010&quot;,&quot;name&quot;:&quot;Frontera&quot;,&quot;state&quot;:&quot;Coahuila de Zaragoza&quot;,&quot;values&quot;:[13889525.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;05017&quot;,&quot;name&quot;:&quot;Matamoros&quot;,&quot;state&quot;:&quot;Coahuila de Zaragoza&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,10461943.0,10775801.0]},{&quot;id&quot;:&quot;05018&quot;,&quot;name&quot;:&quot;Monclova&quot;,&quot;state&quot;:&quot;Coahuila de Zaragoza&quot;,&quot;values&quot;:[18460677.0,13451515.0,13140727.0,11922943.0,12280631.0]},{&quot;id&quot;:&quot;05020&quot;,&quot;name&quot;:&quot;Múzquiz&quot;,&quot;state&quot;:&quot;Coahuila de Zaragoza&quot;,&quot;values&quot;:[2889525.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;05024&quot;,&quot;name&quot;:&quot;Parras&quot;,&quot;state&quot;:&quot;Coahuila de Zaragoza&quot;,&quot;values&quot;:[11000000.0,0.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;05025&quot;,&quot;name&quot;:&quot;Piedras Negras&quot;,&quot;state&quot;:&quot;Coahuila de Zaragoza&quot;,&quot;values&quot;:[17433861.0,11395782.0,10434357.0,12165924.0,12530902.0]},{&quot;id&quot;:&quot;05027&quot;,&quot;name&quot;:&quot;Ramos Arizpe&quot;,&quot;state&quot;:&quot;Coahuila de Zaragoza&quot;,&quot;values&quot;:[14633402.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;05028&quot;,&quot;name&quot;:&quot;Sabinas&quot;,&quot;state&quot;:&quot;Coahuila de Zaragoza&quot;,&quot;values&quot;:[12526951.0,10021561.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;05030&quot;,&quot;name&quot;:&quot;Saltillo&quot;,&quot;state&quot;:&quot;Coahuila de Zaragoza&quot;,&quot;values&quot;:[59014374.0,42608116.0,40477710.0,28293569.0,27911701.0]},{&quot;id&quot;:&quot;05033&quot;,&quot;name&quot;:&quot;San Pedro&quot;,&quot;state&quot;:&quot;Coahuila de Zaragoza&quot;,&quot;values&quot;:[2889525.0,10000000.0,0.0,9511920.0,9797278.0]},{&quot;id&quot;:&quot;05035&quot;,&quot;name&quot;:&quot;Torreón&quot;,&quot;state&quot;:&quot;Coahuila de Zaragoza&quot;,&quot;values&quot;:[46796101.0,29012626.0,27042349.0,19807215.0,18745327.0]},{&quot;id&quot;:&quot;06002&quot;,&quot;name&quot;:&quot;Colima&quot;,&quot;state&quot;:&quot;Colima&quot;,&quot;values&quot;:[12959239.0,12311277.0,13270622.0,18581986.0,18548730.0]},{&quot;id&quot;:&quot;06007&quot;,&quot;name&quot;:&quot;Manzanillo&quot;,&quot;state&quot;:&quot;Colima&quot;,&quot;values&quot;:[14198587.0,12778728.0,13276613.0,21255086.0,18135402.0]},{&quot;id&quot;:&quot;06009&quot;,&quot;name&quot;:&quot;Tecomán&quot;,&quot;state&quot;:&quot;Colima&quot;,&quot;values&quot;:[11949049.0,10754144.0,11173148.0,25534769.0,22428798.0]},{&quot;id&quot;:&quot;06010&quot;,&quot;name&quot;:&quot;Villa de Álvarez&quot;,&quot;state&quot;:&quot;Colima&quot;,&quot;values&quot;:[15312541.0,10681206.0,11097368.0,10232492.0,10539467.0]},{&quot;id&quot;:&quot;07019&quot;,&quot;name&quot;:&quot;Comitán de Domínguez&quot;,&quot;state&quot;:&quot;Chiapas&quot;,&quot;values&quot;:[14473871.0,10000000.0,10000000.0,15887247.0,15061479.0]},{&quot;id&quot;:&quot;07027&quot;,&quot;name&quot;:&quot;Chiapa de Corzo&quot;,&quot;state&quot;:&quot;Chiapas&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,14713443.0,14439024.0]},{&quot;id&quot;:&quot;07031&quot;,&quot;name&quot;:&quot;Chilón&quot;,&quot;state&quot;:&quot;Chiapas&quot;,&quot;values&quot;:[0.0,0.0,0.0,14089247.0,14120404.0]},{&quot;id&quot;:&quot;07052&quot;,&quot;name&quot;:&quot;Las Margaritas&quot;,&quot;state&quot;:&quot;Chiapas&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,14517012.0,14325008.0]},{&quot;id&quot;:&quot;07057&quot;,&quot;name&quot;:&quot;Motozintla&quot;,&quot;state&quot;:&quot;Chiapas&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;07059&quot;,&quot;name&quot;:&quot;Ocosingo&quot;,&quot;state&quot;:&quot;Chiapas&quot;,&quot;values&quot;:[15417385.0,11605119.0,11892599.0,15883832.0,15174185.0]},{&quot;id&quot;:&quot;07065&quot;,&quot;name&quot;:&quot;Palenque&quot;,&quot;state&quot;:&quot;Chiapas&quot;,&quot;values&quot;:[13942187.0,10000000.0,10389621.0,15936296.0,15260024.0]},{&quot;id&quot;:&quot;07074&quot;,&quot;name&quot;:&quot;Reforma&quot;,&quot;state&quot;:&quot;Chiapas&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;07078&quot;,&quot;name&quot;:&quot;San Cristóbal de las Casas&quot;,&quot;state&quot;:&quot;Chiapas&quot;,&quot;values&quot;:[16447072.0,11467662.0,12808073.0,16703485.0,15691041.0]},{&quot;id&quot;:&quot;07087&quot;,&quot;name&quot;:&quot;Suchiate&quot;,&quot;state&quot;:&quot;Chiapas&quot;,&quot;values&quot;:[11000000.0,10000000.0,11168862.0,0.0,0.0]},{&quot;id&quot;:&quot;07089&quot;,&quot;name&quot;:&quot;Tapachula&quot;,&quot;state&quot;:&quot;Chiapas&quot;,&quot;values&quot;:[15850700.0,14265630.0,15933085.0,21278203.0,17972762.0]},{&quot;id&quot;:&quot;07097&quot;,&quot;name&quot;:&quot;Tonalá&quot;,&quot;state&quot;:&quot;Chiapas&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,14577801.0,14375381.0]},{&quot;id&quot;:&quot;07101&quot;,&quot;name&quot;:&quot;Tuxtla Gutiérrez&quot;,&quot;state&quot;:&quot;Chiapas&quot;,&quot;values&quot;:[30649303.0,29116838.0,29116838.0,31016179.0,26936321.0]},{&quot;id&quot;:&quot;07108&quot;,&quot;name&quot;:&quot;Villaflores&quot;,&quot;state&quot;:&quot;Chiapas&quot;,&quot;values&quot;:[0.0,0.0,0.0,14467515.0,14340338.0]},{&quot;id&quot;:&quot;08002&quot;,&quot;name&quot;:&quot;Aldama&quot;,&quot;state&quot;:&quot;Chihuahua&quot;,&quot;values&quot;:[0.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;08011&quot;,&quot;name&quot;:&quot;Camargo&quot;,&quot;state&quot;:&quot;Chihuahua&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;08017&quot;,&quot;name&quot;:&quot;Cuauhtémoc&quot;,&quot;state&quot;:&quot;Chihuahua&quot;,&quot;values&quot;:[12269652.0,11395689.0,10256120.0,13853621.0,11723725.0]},{&quot;id&quot;:&quot;08019&quot;,&quot;name&quot;:&quot;Chihuahua&quot;,&quot;state&quot;:&quot;Chihuahua&quot;,&quot;values&quot;:[51103991.0,48548791.0,46121351.0,38299359.0,32381213.0]},{&quot;id&quot;:&quot;08021&quot;,&quot;name&quot;:&quot;Delicias&quot;,&quot;state&quot;:&quot;Chihuahua&quot;,&quot;values&quot;:[12320689.0,11628437.0,10898470.0,9283490.0,9561995.0]},{&quot;id&quot;:&quot;08032&quot;,&quot;name&quot;:&quot;Hidalgo del Parral&quot;,&quot;state&quot;:&quot;Chihuahua&quot;,&quot;values&quot;:[11000000.0,10397104.0,10066070.0,11154400.0,11489032.0]},{&quot;id&quot;:&quot;08037&quot;,&quot;name&quot;:&quot;Juárez&quot;,&quot;state&quot;:&quot;Chihuahua&quot;,&quot;values&quot;:[79302597.0,71372337.0,70319746.0,43892134.0,35611273.0]},{&quot;id&quot;:&quot;08045&quot;,&quot;name&quot;:&quot;Meoqui&quot;,&quot;state&quot;:&quot;Chihuahua&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;09002&quot;,&quot;name&quot;:&quot;Azcapotzalco&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[20357860.0,17268155.0,17268155.0,9345632.0,9626001.0]},{&quot;id&quot;:&quot;09003&quot;,&quot;name&quot;:&quot;Coyoacán&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[25811443.0,21094958.0,21094958.0,10638285.0,10957434.0]},{&quot;id&quot;:&quot;09004&quot;,&quot;name&quot;:&quot;Cuajimalpa de Morelos&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[13799079.0,12665830.0,14146290.0,6559384.0,6756166.0]},{&quot;id&quot;:&quot;09005&quot;,&quot;name&quot;:&quot;Gustavo A. Madero&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[49994505.0,44995054.0,44995054.0,17155582.0,17670249.0]},{&quot;id&quot;:&quot;09006&quot;,&quot;name&quot;:&quot;Iztacalco&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[19044041.0,16346243.0,16346243.0,8752760.0,9015343.0]},{&quot;id&quot;:&quot;09007&quot;,&quot;name&quot;:&quot;Iztapalapa&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[71071476.0,63964328.0,71440872.0,21521045.0,22166676.0]},{&quot;id&quot;:&quot;09008&quot;,&quot;name&quot;:&quot;La Magdalena Contreras&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[13959202.0,11629319.0,11629319.0,7050772.0,7262295.0]},{&quot;id&quot;:&quot;09009&quot;,&quot;name&quot;:&quot;Milpa Alta&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,6735673.0,6937743.0]},{&quot;id&quot;:&quot;09010&quot;,&quot;name&quot;:&quot;Álvaro Obregón&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[27027317.0,21948142.0,24513576.0,11984241.0,12343768.0]},{&quot;id&quot;:&quot;09011&quot;,&quot;name&quot;:&quot;Tláhuac&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[16793444.0,14766989.0,14766989.0,9031842.0,9302797.0]},{&quot;id&quot;:&quot;09012&quot;,&quot;name&quot;:&quot;Tlalpan&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[25137458.0,20622020.0,20622020.0,11309280.0,11648558.0]},{&quot;id&quot;:&quot;09013&quot;,&quot;name&quot;:&quot;Xochimilco&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[19772866.0,16857662.0,16857662.0,8974238.0,9243465.0]},{&quot;id&quot;:&quot;09014&quot;,&quot;name&quot;:&quot;Benito Juárez&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[20321361.0,17242543.0,17242543.0,10896335.0,11223225.0]},{&quot;id&quot;:&quot;09015&quot;,&quot;name&quot;:&quot;Cuauhtémoc&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[40104513.0,36094062.0,40312958.0,12248630.0,12616089.0]},{&quot;id&quot;:&quot;09016&quot;,&quot;name&quot;:&quot;Miguel Hidalgo&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[20551929.0,17404334.0,17404334.0,11704606.0,12055744.0]},{&quot;id&quot;:&quot;09017&quot;,&quot;name&quot;:&quot;Venustiano Carranza&quot;,&quot;state&quot;:&quot;Ciudad de México&quot;,&quot;values&quot;:[23536886.0,19498891.0,19498891.0,12649881.0,13029377.0]},{&quot;id&quot;:&quot;10005&quot;,&quot;name&quot;:&quot;Durango&quot;,&quot;state&quot;:&quot;Durango&quot;,&quot;values&quot;:[26207430.0,24897058.0,26671766.0,23019866.0,23710462.0]},{&quot;id&quot;:&quot;10007&quot;,&quot;name&quot;:&quot;Gómez Palacio&quot;,&quot;state&quot;:&quot;Durango&quot;,&quot;values&quot;:[20196425.0,14577699.0,14984294.0,11381097.0,11722530.0]},{&quot;id&quot;:&quot;10012&quot;,&quot;name&quot;:&quot;Lerdo&quot;,&quot;state&quot;:&quot;Durango&quot;,&quot;values&quot;:[14445593.0,10000000.0,10000000.0,7525627.0,7751396.0]},{&quot;id&quot;:&quot;10023&quot;,&quot;name&quot;:&quot;Pueblo Nuevo&quot;,&quot;state&quot;:&quot;Durango&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,0.0,6000000.0]},{&quot;id&quot;:&quot;11001&quot;,&quot;name&quot;:&quot;Abasolo&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;11002&quot;,&quot;name&quot;:&quot;Acámbaro&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[13889525.0,0.0,10000000.0,12962579.0,13351456.0]},{&quot;id&quot;:&quot;11003&quot;,&quot;name&quot;:&quot;San Miguel de Allende&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[14824609.0,10984158.0,11412123.0,9473426.0,9757629.0]},{&quot;id&quot;:&quot;11004&quot;,&quot;name&quot;:&quot;Apaseo el Alto&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[13889525.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;11005&quot;,&quot;name&quot;:&quot;Apaseo el Grande&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[13889525.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;11007&quot;,&quot;name&quot;:&quot;Celaya&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[20951468.0,18856321.0,19591002.0,18424175.0,17213553.0]},{&quot;id&quot;:&quot;11009&quot;,&quot;name&quot;:&quot;Comonfort&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;11011&quot;,&quot;name&quot;:&quot;Cortazar&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;11014&quot;,&quot;name&quot;:&quot;Dolores Hidalgo Cuna de la Independencia Nacional&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[11731033.0,10728113.0,10518874.0,9868127.0,9317919.0]},{&quot;id&quot;:&quot;11015&quot;,&quot;name&quot;:&quot;Guanajuato&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[16621306.0,12705552.0,13695621.0,11138687.0,11472848.0]},{&quot;id&quot;:&quot;11017&quot;,&quot;name&quot;:&quot;Irapuato&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[21289732.0,19160759.0,19907301.0,17972906.0,17028599.0]},{&quot;id&quot;:&quot;11020&quot;,&quot;name&quot;:&quot;León&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[103687274.0,70598681.0,67068747.0,38330656.0,33753955.0]},{&quot;id&quot;:&quot;11021&quot;,&quot;name&quot;:&quot;Moroleón&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[0.0,0.0,11105594.0,0.0,0.0]},{&quot;id&quot;:&quot;11023&quot;,&quot;name&quot;:&quot;Pénjamo&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[11014119.0,10000000.0,10000000.0,16014214.0,15344455.0]},{&quot;id&quot;:&quot;11025&quot;,&quot;name&quot;:&quot;Purísima del Rincón&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[0.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;11027&quot;,&quot;name&quot;:&quot;Salamanca&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[13642249.0,11663486.0,12117919.0,13834467.0,14249501.0]},{&quot;id&quot;:&quot;11028&quot;,&quot;name&quot;:&quot;Salvatierra&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[13889525.0,10000000.0,10000000.0,17128850.0,15819364.0]},{&quot;id&quot;:&quot;11030&quot;,&quot;name&quot;:&quot;San Felipe&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,7723596.0,7955304.0]},{&quot;id&quot;:&quot;11031&quot;,&quot;name&quot;:&quot;San Francisco del Rincón&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,9688029.0,9910805.0]},{&quot;id&quot;:&quot;11032&quot;,&quot;name&quot;:&quot;San José de Iturbide&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[0.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;11033&quot;,&quot;name&quot;:&quot;San Luis de la Paz&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[0.0,10000000.0,10000000.0,10459595.0,8494102.0]},{&quot;id&quot;:&quot;11037&quot;,&quot;name&quot;:&quot;Silao de la Victoria&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[12790242.0,11957925.0,12423830.0,11729150.0,10468343.0]},{&quot;id&quot;:&quot;11041&quot;,&quot;name&quot;:&quot;Uriangato&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;11042&quot;,&quot;name&quot;:&quot;Valle de Santiago&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[11000000.0,0.0,10000000.0,9505193.0,8771461.0]},{&quot;id&quot;:&quot;11044&quot;,&quot;name&quot;:&quot;Villagrán&quot;,&quot;state&quot;:&quot;Guanajuato&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;12001&quot;,&quot;name&quot;:&quot;Acapulco de Juárez&quot;,&quot;state&quot;:&quot;Guerrero&quot;,&quot;values&quot;:[49919854.0,44927869.0,42681476.0,37118417.0,38231970.0]},{&quot;id&quot;:&quot;12021&quot;,&quot;name&quot;:&quot;Coyuca de Benítez&quot;,&quot;state&quot;:&quot;Guerrero&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;12028&quot;,&quot;name&quot;:&quot;Chilapa de Álvarez&quot;,&quot;state&quot;:&quot;Guerrero&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,23656655.0,20939223.0]},{&quot;id&quot;:&quot;12029&quot;,&quot;name&quot;:&quot;Chilpancingo de los Bravo&quot;,&quot;state&quot;:&quot;Guerrero&quot;,&quot;values&quot;:[19595651.0,15160160.0,14402152.0,26259709.0,23258211.0]},{&quot;id&quot;:&quot;12035&quot;,&quot;name&quot;:&quot;Iguala de la Independencia&quot;,&quot;state&quot;:&quot;Guerrero&quot;,&quot;values&quot;:[11147016.0,10032314.0,10032314.0,20954173.0,19241903.0]},{&quot;id&quot;:&quot;12038&quot;,&quot;name&quot;:&quot;Zihuatanejo de Azueta&quot;,&quot;state&quot;:&quot;Guerrero&quot;,&quot;values&quot;:[12098074.0,10888267.0,11312496.0,19441194.0,16005477.0]},{&quot;id&quot;:&quot;12055&quot;,&quot;name&quot;:&quot;Taxco de Alarcón&quot;,&quot;state&quot;:&quot;Guerrero&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,13884707.0,14033740.0]},{&quot;id&quot;:&quot;12066&quot;,&quot;name&quot;:&quot;Tlapa de Comonfort&quot;,&quot;state&quot;:&quot;Guerrero&quot;,&quot;values&quot;:[13889525.0,0.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;13003&quot;,&quot;name&quot;:&quot;Actopan&quot;,&quot;state&quot;:&quot;Hidalgo&quot;,&quot;values&quot;:[0.0,0.0,0.0,0.0,5407004.0]},{&quot;id&quot;:&quot;13028&quot;,&quot;name&quot;:&quot;Huejutla de Reyes&quot;,&quot;state&quot;:&quot;Hidalgo&quot;,&quot;values&quot;:[13928200.0,10000000.0,10000000.0,11394918.0,9627356.0]},{&quot;id&quot;:&quot;13030&quot;,&quot;name&quot;:&quot;Ixmiquilpan&quot;,&quot;state&quot;:&quot;Hidalgo&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;13048&quot;,&quot;name&quot;:&quot;Pachuca de Soto&quot;,&quot;state&quot;:&quot;Hidalgo&quot;,&quot;values&quot;:[16593745.0,15764058.0,16130224.0,18087600.0,18630228.0]},{&quot;id&quot;:&quot;13051&quot;,&quot;name&quot;:&quot;Mineral de la Reforma&quot;,&quot;state&quot;:&quot;Hidalgo&quot;,&quot;values&quot;:[16008231.0,10817176.0,10127987.0,10903002.0,10904396.0]},{&quot;id&quot;:&quot;13061&quot;,&quot;name&quot;:&quot;Tepeapulco&quot;,&quot;state&quot;:&quot;Hidalgo&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;13063&quot;,&quot;name&quot;:&quot;Tepeji del Río de Ocampo&quot;,&quot;state&quot;:&quot;Hidalgo&quot;,&quot;values&quot;:[13889525.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;13069&quot;,&quot;name&quot;:&quot;Tizayuca&quot;,&quot;state&quot;:&quot;Hidalgo&quot;,&quot;values&quot;:[11709550.0,10000000.0,10000000.0,11986444.0,12346037.0]},{&quot;id&quot;:&quot;13076&quot;,&quot;name&quot;:&quot;Tula de Allende&quot;,&quot;state&quot;:&quot;Hidalgo&quot;,&quot;values&quot;:[12454524.0,10585564.0,10000000.0,12735531.0,12673825.0]},{&quot;id&quot;:&quot;13077&quot;,&quot;name&quot;:&quot;Tulancingo de Bravo&quot;,&quot;state&quot;:&quot;Hidalgo&quot;,&quot;values&quot;:[13167550.0,10534040.0,10910826.0,13231039.0,13053929.0]},{&quot;id&quot;:&quot;13083&quot;,&quot;name&quot;:&quot;Zempoala&quot;,&quot;state&quot;:&quot;Hidalgo&quot;,&quot;values&quot;:[11000000.0,0.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;14008&quot;,&quot;name&quot;:&quot;Arandas&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;14015&quot;,&quot;name&quot;:&quot;Autlán de Navarro&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;14022&quot;,&quot;name&quot;:&quot;Cihuatlán&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;14023&quot;,&quot;name&quot;:&quot;Zapotlán el Grande&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[11000000.0,10640373.0,10486344.0,8590572.0,8848289.0]},{&quot;id&quot;:&quot;14030&quot;,&quot;name&quot;:&quot;Chapala&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[0.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;14039&quot;,&quot;name&quot;:&quot;Guadalajara&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[80439930.0,76417934.0,72597037.0,54037974.0,55659113.0]},{&quot;id&quot;:&quot;14053&quot;,&quot;name&quot;:&quot;Lagos de Moreno&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[11205286.0,10000000.0,10389621.0,10096156.0,8624607.0]},{&quot;id&quot;:&quot;14063&quot;,&quot;name&quot;:&quot;Ocotlán&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,7933519.0,8171525.0]},{&quot;id&quot;:&quot;14067&quot;,&quot;name&quot;:&quot;Puerto Vallarta&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[15446902.0,13822115.0,14360653.0,12807054.0,12729006.0]},{&quot;id&quot;:&quot;14070&quot;,&quot;name&quot;:&quot;El Salto&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[11788232.0,10071530.0,10037769.0,9560367.0,8819406.0]},{&quot;id&quot;:&quot;14073&quot;,&quot;name&quot;:&quot;San Juan de los Lagos&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;14083&quot;,&quot;name&quot;:&quot;Tala&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;14093&quot;,&quot;name&quot;:&quot;Tepatitlán de Morelos&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[11322914.0,10000000.0,10000000.0,7538118.0,7764262.0]},{&quot;id&quot;:&quot;14094&quot;,&quot;name&quot;:&quot;Tequila&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[0.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;14097&quot;,&quot;name&quot;:&quot;Tlajomulco de Zúñiga&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[17291760.0,15562584.0,16168934.0,16625916.0,17124693.0]},{&quot;id&quot;:&quot;14098&quot;,&quot;name&quot;:&quot;San Pedro Tlaquepaque&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[23042156.0,20737940.0,21545933.0,19257041.0,19834752.0]},{&quot;id&quot;:&quot;14101&quot;,&quot;name&quot;:&quot;Tonalá&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[17956491.0,15583104.0,16190254.0,15364131.0,15825055.0]},{&quot;id&quot;:&quot;14120&quot;,&quot;name&quot;:&quot;Zapopan&quot;,&quot;state&quot;:&quot;Jalisco&quot;,&quot;values&quot;:[71079278.0,63971350.0,60772782.0,36878305.0,37984654.0]},{&quot;id&quot;:&quot;15002&quot;,&quot;name&quot;:&quot;Acolman&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[12636007.0,11754107.0,10578696.0,8940716.0,9208937.0]},{&quot;id&quot;:&quot;15005&quot;,&quot;name&quot;:&quot;Almoloya de Juárez&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[11365715.0,10954386.0,10000000.0,8197452.0,7641457.0]},{&quot;id&quot;:&quot;15009&quot;,&quot;name&quot;:&quot;Amecameca&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,0.0,6000000.0]},{&quot;id&quot;:&quot;15011&quot;,&quot;name&quot;:&quot;Atenco&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;15013&quot;,&quot;name&quot;:&quot;Atizapán de Zaragoza&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[15712943.0,14008797.0,14554608.0,21098711.0,17339037.0]},{&quot;id&quot;:&quot;15014&quot;,&quot;name&quot;:&quot;Atlacomulco&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[0.0,10000000.0,10000000.0,7216378.0,7432869.0]},{&quot;id&quot;:&quot;15018&quot;,&quot;name&quot;:&quot;Calimaya&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;15020&quot;,&quot;name&quot;:&quot;Coacalco de Berriozábal&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[13785143.0,12656051.0,13149157.0,13027044.0,12068391.0]},{&quot;id&quot;:&quot;15023&quot;,&quot;name&quot;:&quot;Coyotepec&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;15024&quot;,&quot;name&quot;:&quot;Cuautitlán&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[13000000.0,12105113.0,12576753.0,11323256.0,10539193.0]},{&quot;id&quot;:&quot;15025&quot;,&quot;name&quot;:&quot;Chalco&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[15007451.0,13513750.0,14040273.0,13615421.0,14023884.0]},{&quot;id&quot;:&quot;15029&quot;,&quot;name&quot;:&quot;Chicoloapan&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[15889525.0,11647075.0,10883855.0,10096264.0,10399152.0]},{&quot;id&quot;:&quot;15030&quot;,&quot;name&quot;:&quot;Chiconcuac&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;15031&quot;,&quot;name&quot;:&quot;Chimalhuacán&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[18663451.0,16797106.0,17451556.0,21541339.0,18972698.0]},{&quot;id&quot;:&quot;15033&quot;,&quot;name&quot;:&quot;Ecatepec de Morelos&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[51154354.0,46038919.0,47832690.0,45937263.0,44142085.0]},{&quot;id&quot;:&quot;15035&quot;,&quot;name&quot;:&quot;Huehuetoca&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[13000000.0,11421474.0,10279327.0,10362621.0,9227665.0]},{&quot;id&quot;:&quot;15037&quot;,&quot;name&quot;:&quot;Huixquilucan&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[13000000.0,12105113.0,12576753.0,12149462.0,12196509.0]},{&quot;id&quot;:&quot;15039&quot;,&quot;name&quot;:&quot;Ixtapaluca&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[16603800.0,14633915.0,15204082.0,16318358.0,16062229.0]},{&quot;id&quot;:&quot;15040&quot;,&quot;name&quot;:&quot;Ixtapan de la Sal&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;15042&quot;,&quot;name&quot;:&quot;Ixtlahuaca&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[2889525.0,10000000.0,10000000.0,7417389.0,7639911.0]},{&quot;id&quot;:&quot;15044&quot;,&quot;name&quot;:&quot;Jaltenco&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;15045&quot;,&quot;name&quot;:&quot;Jilotepec&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[0.0,10000000.0,0.0,7874904.0,6718531.0]},{&quot;id&quot;:&quot;15051&quot;,&quot;name&quot;:&quot;Lerma&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[12439631.0,11655616.0,10721699.0,8142037.0,8386298.0]},{&quot;id&quot;:&quot;15053&quot;,&quot;name&quot;:&quot;Melchor Ocampo&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[11000000.0,0.0,0.0,0.0,6000000.0]},{&quot;id&quot;:&quot;15054&quot;,&quot;name&quot;:&quot;Metepec&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[13000000.0,12105113.0,12576753.0,10388978.0,10700647.0]},{&quot;id&quot;:&quot;15057&quot;,&quot;name&quot;:&quot;Naucalpan de Juárez&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[30725208.0,27652687.0,28730092.0,35424958.0,30287295.0]},{&quot;id&quot;:&quot;15058&quot;,&quot;name&quot;:&quot;Nezahualcóyotl&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[50665825.0,36965450.0,41286199.0,35082782.0,28717800.0]},{&quot;id&quot;:&quot;15059&quot;,&quot;name&quot;:&quot;Nextlalpan&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[11000000.0,0.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;15060&quot;,&quot;name&quot;:&quot;Nicolás Romero&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[14390977.0,13081167.0,13590836.0,12740847.0,12618421.0]},{&quot;id&quot;:&quot;15062&quot;,&quot;name&quot;:&quot;Ocoyoacac&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,7209236.0,0.0]},{&quot;id&quot;:&quot;15070&quot;,&quot;name&quot;:&quot;La Paz&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[13153590.0,12212888.0,12688727.0,14128729.0,12687390.0]},{&quot;id&quot;:&quot;15074&quot;,&quot;name&quot;:&quot;San Felipe del Progreso&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[0.0,10000000.0,10000000.0,6564577.0,6761514.0]},{&quot;id&quot;:&quot;15076&quot;,&quot;name&quot;:&quot;San Mateo Atenco&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[14135982.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;15081&quot;,&quot;name&quot;:&quot;Tecámac&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[19326419.0,14078229.0,14626746.0,18030362.0,16495250.0]},{&quot;id&quot;:&quot;15082&quot;,&quot;name&quot;:&quot;Tejupilco&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[0.0,0.0,0.0,8319385.0,0.0]},{&quot;id&quot;:&quot;15087&quot;,&quot;name&quot;:&quot;Temoaya&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,6486935.0,6681543.0]},{&quot;id&quot;:&quot;15088&quot;,&quot;name&quot;:&quot;Tenancingo&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[0.0,10000000.0,10000000.0,8952124.0,8620980.0]},{&quot;id&quot;:&quot;15090&quot;,&quot;name&quot;:&quot;Tenango del Valle&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;15091&quot;,&quot;name&quot;:&quot;Teoloyucan&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;15092&quot;,&quot;name&quot;:&quot;Teotihuacán&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[13889525.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;15095&quot;,&quot;name&quot;:&quot;Tepotzotlán&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[14759403.0,10000000.0,10000000.0,8855957.0,9121636.0]},{&quot;id&quot;:&quot;15099&quot;,&quot;name&quot;:&quot;Texcoco&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[13420766.0,12400366.0,12883510.0,15389813.0,14738056.0]},{&quot;id&quot;:&quot;15101&quot;,&quot;name&quot;:&quot;Tianguistenco&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[0.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;15103&quot;,&quot;name&quot;:&quot;Tlalmanalco&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;15104&quot;,&quot;name&quot;:&quot;Tlalnepantla de Baz&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[23977208.0,21579487.0,22420268.0,28582872.0,24379806.0]},{&quot;id&quot;:&quot;15106&quot;,&quot;name&quot;:&quot;Toluca&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[31045563.0,29493285.0,31791523.0,32407816.0,29670565.0]},{&quot;id&quot;:&quot;15108&quot;,&quot;name&quot;:&quot;Tultepec&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[11899412.0,10897144.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;15109&quot;,&quot;name&quot;:&quot;Tultitlán&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[17635635.0,15357958.0,15956336.0,17766505.0,16267335.0]},{&quot;id&quot;:&quot;15110&quot;,&quot;name&quot;:&quot;Valle de Bravo&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;15114&quot;,&quot;name&quot;:&quot;Villa Victoria&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[0.0,0.0,0.0,7275452.0,7493716.0]},{&quot;id&quot;:&quot;15118&quot;,&quot;name&quot;:&quot;Zinacantepec&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[12295172.0,11610532.0,10449479.0,8300475.0,8549489.0]},{&quot;id&quot;:&quot;15120&quot;,&quot;name&quot;:&quot;Zumpango&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[15889525.0,12105113.0,12195446.0,13123949.0,10678531.0]},{&quot;id&quot;:&quot;15121&quot;,&quot;name&quot;:&quot;Cuautitlán Izcalli&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[25969151.0,17891813.0,18588915.0,19840404.0,18562741.0]},{&quot;id&quot;:&quot;15122&quot;,&quot;name&quot;:&quot;Valle de Chalco Solidaridad&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[18341317.0,13512683.0,14039165.0,13838217.0,13261730.0]},{&quot;id&quot;:&quot;15124&quot;,&quot;name&quot;:&quot;San José del Rincón&quot;,&quot;state&quot;:&quot;México&quot;,&quot;values&quot;:[0.0,0.0,0.0,7149883.0,0.0]},{&quot;id&quot;:&quot;16006&quot;,&quot;name&quot;:&quot;Apatzingán&quot;,&quot;state&quot;:&quot;Michoacán de Ocampo&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,18283037.0,16568246.0]},{&quot;id&quot;:&quot;16034&quot;,&quot;name&quot;:&quot;Hidalgo&quot;,&quot;state&quot;:&quot;Michoacán de Ocampo&quot;,&quot;values&quot;:[0.0,10000000.0,10000000.0,8726615.0,8988413.0]},{&quot;id&quot;:&quot;16052&quot;,&quot;name&quot;:&quot;Lázaro Cárdenas&quot;,&quot;state&quot;:&quot;Michoacán de Ocampo&quot;,&quot;values&quot;:[12752653.0,11931548.0,11034367.0,14138188.0,13803458.0]},{&quot;id&quot;:&quot;16053&quot;,&quot;name&quot;:&quot;Morelia&quot;,&quot;state&quot;:&quot;Michoacán de Ocampo&quot;,&quot;values&quot;:[88028596.0,63205558.0,60045280.0,24244507.0,24971842.0]},{&quot;id&quot;:&quot;16066&quot;,&quot;name&quot;:&quot;Pátzcuaro&quot;,&quot;state&quot;:&quot;Michoacán de Ocampo&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;16069&quot;,&quot;name&quot;:&quot;La Piedad&quot;,&quot;state&quot;:&quot;Michoacán de Ocampo&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,12721913.0,13103570.0]},{&quot;id&quot;:&quot;16088&quot;,&quot;name&quot;:&quot;Tarímbaro&quot;,&quot;state&quot;:&quot;Michoacán de Ocampo&quot;,&quot;values&quot;:[11000000.0,0.0,0.0,7101634.0,7314683.0]},{&quot;id&quot;:&quot;16102&quot;,&quot;name&quot;:&quot;Uruapan&quot;,&quot;state&quot;:&quot;Michoacán de Ocampo&quot;,&quot;values&quot;:[14406008.0,12965407.0,13470566.0,14613015.0,12357763.0]},{&quot;id&quot;:&quot;16108&quot;,&quot;name&quot;:&quot;Zamora&quot;,&quot;state&quot;:&quot;Michoacán de Ocampo&quot;,&quot;values&quot;:[12695320.0,11425788.0,11552188.0,17917232.0,16356434.0]},{&quot;id&quot;:&quot;16112&quot;,&quot;name&quot;:&quot;Zitácuaro&quot;,&quot;state&quot;:&quot;Michoacán de Ocampo&quot;,&quot;values&quot;:[11989725.0,10139456.0,10534510.0,9502394.0,9787466.0]},{&quot;id&quot;:&quot;17004&quot;,&quot;name&quot;:&quot;Ayala&quot;,&quot;state&quot;:&quot;Morelos&quot;,&quot;values&quot;:[11000000.0,0.0,10000000.0,9092795.0,0.0]},{&quot;id&quot;:&quot;17006&quot;,&quot;name&quot;:&quot;Cuautla&quot;,&quot;state&quot;:&quot;Morelos&quot;,&quot;values&quot;:[15473068.0,13840475.0,14543877.0,13016988.0,10505730.0]},{&quot;id&quot;:&quot;17007&quot;,&quot;name&quot;:&quot;Cuernavaca&quot;,&quot;state&quot;:&quot;Morelos&quot;,&quot;values&quot;:[25465063.0,19792506.0,22105976.0,18893828.0,19460643.0]},{&quot;id&quot;:&quot;17008&quot;,&quot;name&quot;:&quot;Emiliano Zapata&quot;,&quot;state&quot;:&quot;Morelos&quot;,&quot;values&quot;:[11209643.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;17009&quot;,&quot;name&quot;:&quot;Huitzilac&quot;,&quot;state&quot;:&quot;Morelos&quot;,&quot;values&quot;:[11000000.0,0.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;17011&quot;,&quot;name&quot;:&quot;Jiutepec&quot;,&quot;state&quot;:&quot;Morelos&quot;,&quot;values&quot;:[17389312.0,12076166.0,13447717.0,9783940.0,10026022.0]},{&quot;id&quot;:&quot;17012&quot;,&quot;name&quot;:&quot;Jojutla&quot;,&quot;state&quot;:&quot;Morelos&quot;,&quot;values&quot;:[13909410.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;17018&quot;,&quot;name&quot;:&quot;Temixco&quot;,&quot;state&quot;:&quot;Morelos&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,11735090.0,10309296.0]},{&quot;id&quot;:&quot;17020&quot;,&quot;name&quot;:&quot;Tepoztlán&quot;,&quot;state&quot;:&quot;Morelos&quot;,&quot;values&quot;:[0.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;17028&quot;,&quot;name&quot;:&quot;Xochitepec&quot;,&quot;state&quot;:&quot;Morelos&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;17029&quot;,&quot;name&quot;:&quot;Yautepec&quot;,&quot;state&quot;:&quot;Morelos&quot;,&quot;values&quot;:[12138641.0,11441056.0,11441056.0,11520443.0,9340373.0]},{&quot;id&quot;:&quot;17030&quot;,&quot;name&quot;:&quot;Yecapixtla&quot;,&quot;state&quot;:&quot;Morelos&quot;,&quot;values&quot;:[11000000.0,0.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;18004&quot;,&quot;name&quot;:&quot;Compostela&quot;,&quot;state&quot;:&quot;Nayarit&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;18015&quot;,&quot;name&quot;:&quot;Santiago Ixcuintla&quot;,&quot;state&quot;:&quot;Nayarit&quot;,&quot;values&quot;:[2889525.0,0.0,0.0,6898319.0,19050289.0]},{&quot;id&quot;:&quot;18017&quot;,&quot;name&quot;:&quot;Tepic&quot;,&quot;state&quot;:&quot;Nayarit&quot;,&quot;values&quot;:[26430200.0,25108690.0,23853255.0,18495426.0,6263250.0]},{&quot;id&quot;:&quot;18020&quot;,&quot;name&quot;:&quot;Bahía de Banderas&quot;,&quot;state&quot;:&quot;Nayarit&quot;,&quot;values&quot;:[11374174.0,10964264.0,11391022.0,7938379.0,8176530.0]},{&quot;id&quot;:&quot;19005&quot;,&quot;name&quot;:&quot;Anáhuac&quot;,&quot;state&quot;:&quot;Nuevo León&quot;,&quot;values&quot;:[11000000.0,0.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;19006&quot;,&quot;name&quot;:&quot;Apodaca&quot;,&quot;state&quot;:&quot;Nuevo León&quot;,&quot;values&quot;:[20841810.0,14948213.0,15530626.0,14731939.0,15173897.0]},{&quot;id&quot;:&quot;19009&quot;,&quot;name&quot;:&quot;Cadereyta Jiménez&quot;,&quot;state&quot;:&quot;Nuevo León&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,11239551.0,11497148.0]},{&quot;id&quot;:&quot;19018&quot;,&quot;name&quot;:&quot;García&quot;,&quot;state&quot;:&quot;Nuevo León&quot;,&quot;values&quot;:[16280239.0,11393683.0,11837604.0,11300855.0,11639881.0]},{&quot;id&quot;:&quot;19019&quot;,&quot;name&quot;:&quot;San Pedro Garza García&quot;,&quot;state&quot;:&quot;Nuevo León&quot;,&quot;values&quot;:[13096095.0,10595533.0,11008357.0,9953298.0,10251897.0]},{&quot;id&quot;:&quot;19021&quot;,&quot;name&quot;:&quot;General Escobedo&quot;,&quot;state&quot;:&quot;Nuevo León&quot;,&quot;values&quot;:[19150007.0,13976951.0,14521522.0,13901106.0,13450908.0]},{&quot;id&quot;:&quot;19026&quot;,&quot;name&quot;:&quot;Guadalupe&quot;,&quot;state&quot;:&quot;Nuevo León&quot;,&quot;values&quot;:[35097037.0,22592840.0,22592840.0,21225156.0,18210328.0]},{&quot;id&quot;:&quot;19031&quot;,&quot;name&quot;:&quot;Juárez&quot;,&quot;state&quot;:&quot;Nuevo León&quot;,&quot;values&quot;:[14683594.0,13286498.0,13328440.0,11540845.0,11887070.0]},{&quot;id&quot;:&quot;19033&quot;,&quot;name&quot;:&quot;Linares&quot;,&quot;state&quot;:&quot;Nuevo León&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;19039&quot;,&quot;name&quot;:&quot;Monterrey&quot;,&quot;state&quot;:&quot;Nuevo León&quot;,&quot;values&quot;:[91495659.0,74874878.0,71131134.0,36622677.0,32179410.0]},{&quot;id&quot;:&quot;19041&quot;,&quot;name&quot;:&quot;Pesquería&quot;,&quot;state&quot;:&quot;Nuevo León&quot;,&quot;values&quot;:[0.0,0.0,0.0,0.0,6000000.0]},{&quot;id&quot;:&quot;19045&quot;,&quot;name&quot;:&quot;Salinas Victoria&quot;,&quot;state&quot;:&quot;Nuevo León&quot;,&quot;values&quot;:[0.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;19046&quot;,&quot;name&quot;:&quot;San Nicolás de los Garza&quot;,&quot;state&quot;:&quot;Nuevo León&quot;,&quot;values&quot;:[16936472.0,14867352.0,15446615.0,13277827.0,13676162.0]},{&quot;id&quot;:&quot;19048&quot;,&quot;name&quot;:&quot;Santa Catarina&quot;,&quot;state&quot;:&quot;Nuevo León&quot;,&quot;values&quot;:[17852736.0,12346898.0,12827958.0,11398890.0,11740857.0]},{&quot;id&quot;:&quot;19049&quot;,&quot;name&quot;:&quot;Santiago&quot;,&quot;state&quot;:&quot;Nuevo León&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;20039&quot;,&quot;name&quot;:&quot;Heroica Ciudad de Huajuapan de León&quot;,&quot;state&quot;:&quot;Oaxaca&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;20043&quot;,&quot;name&quot;:&quot;Heroica Ciudad de Juchitán de Zaragoza&quot;,&quot;state&quot;:&quot;Oaxaca&quot;,&quot;values&quot;:[12021468.0,10819321.0,0.0,18168536.0,15426438.0]},{&quot;id&quot;:&quot;20067&quot;,&quot;name&quot;:&quot;Oaxaca de Juárez&quot;,&quot;state&quot;:&quot;Oaxaca&quot;,&quot;values&quot;:[21620882.0,16804649.0,18768880.0,25882228.0,23134006.0]},{&quot;id&quot;:&quot;20079&quot;,&quot;name&quot;:&quot;Salina Cruz&quot;,&quot;state&quot;:&quot;Oaxaca&quot;,&quot;values&quot;:[14095466.0,10000000.0,10110369.0,14022642.0,14094217.0]},{&quot;id&quot;:&quot;20184&quot;,&quot;name&quot;:&quot;San Juan Bautista Tuxtepec&quot;,&quot;state&quot;:&quot;Oaxaca&quot;,&quot;values&quot;:[12704255.0,11317106.0,11317106.0,17969612.0,16010706.0]},{&quot;id&quot;:&quot;20318&quot;,&quot;name&quot;:&quot;San Pedro Mixtepec&quot;,&quot;state&quot;:&quot;Oaxaca&quot;,&quot;values&quot;:[11310699.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;20385&quot;,&quot;name&quot;:&quot;Santa Cruz Xoxocotlán&quot;,&quot;state&quot;:&quot;Oaxaca&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,12710911.0,13092238.0]},{&quot;id&quot;:&quot;20390&quot;,&quot;name&quot;:&quot;Santa Lucía del Camino&quot;,&quot;state&quot;:&quot;Oaxaca&quot;,&quot;values&quot;:[0.0,0.0,0.0,11957078.0,0.0]},{&quot;id&quot;:&quot;20413&quot;,&quot;name&quot;:&quot;Santa María Huatulco&quot;,&quot;state&quot;:&quot;Oaxaca&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;20515&quot;,&quot;name&quot;:&quot;Santo Domingo Tehuantepec&quot;,&quot;state&quot;:&quot;Oaxaca&quot;,&quot;values&quot;:[0.0,0.0,0.0,0.0,4456349.0]},{&quot;id&quot;:&quot;21015&quot;,&quot;name&quot;:&quot;Amozoc&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[11000000.0,0.0,10000000.0,9753632.0,8064209.0]},{&quot;id&quot;:&quot;21019&quot;,&quot;name&quot;:&quot;Atlixco&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[11000000.0,10356440.0,10356440.0,12353982.0,10618032.0]},{&quot;id&quot;:&quot;21041&quot;,&quot;name&quot;:&quot;Cuautlancingo&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[11000000.0,10000000.0,10424000.0,9578288.0,7766231.0]},{&quot;id&quot;:&quot;21043&quot;,&quot;name&quot;:&quot;Cuetzalan del Progreso&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[0.0,0.0,0.0,9257533.0,0.0]},{&quot;id&quot;:&quot;21053&quot;,&quot;name&quot;:&quot;Chignahuapan&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[0.0,0.0,0.0,0.0,5616833.0]},{&quot;id&quot;:&quot;21071&quot;,&quot;name&quot;:&quot;Huauchinango&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[11000000.0,0.0,10000000.0,12472222.0,12846389.0]},{&quot;id&quot;:&quot;21074&quot;,&quot;name&quot;:&quot;Huejotzingo&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[0.0,10000000.0,0.0,0.0,5443454.0]},{&quot;id&quot;:&quot;21085&quot;,&quot;name&quot;:&quot;Izúcar de Matamoros&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[0.0,0.0,0.0,12777123.0,13160437.0]},{&quot;id&quot;:&quot;21114&quot;,&quot;name&quot;:&quot;Puebla&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[79974537.0,75975810.0,75000000.0,48672198.0,44087538.0]},{&quot;id&quot;:&quot;21119&quot;,&quot;name&quot;:&quot;San Andrés Cholula&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[11581794.0,10609198.0,10609198.0,11166231.0,11438238.0]},{&quot;id&quot;:&quot;21132&quot;,&quot;name&quot;:&quot;San Martín Texmelucan&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[11196582.0,10839647.0,10839647.0,10791892.0,9762282.0]},{&quot;id&quot;:&quot;21140&quot;,&quot;name&quot;:&quot;San Pedro Cholula&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[11797785.0,10000000.0,10000000.0,10499231.0,9469150.0]},{&quot;id&quot;:&quot;21154&quot;,&quot;name&quot;:&quot;Tecamachalco&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[0.0,0.0,0.0,0.0,5843777.0]},{&quot;id&quot;:&quot;21156&quot;,&quot;name&quot;:&quot;Tehuacán&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[15206301.0,12857261.0,14173942.0,15883494.0,15034366.0]},{&quot;id&quot;:&quot;21164&quot;,&quot;name&quot;:&quot;Tepeaca&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[11000000.0,0.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;21174&quot;,&quot;name&quot;:&quot;Teziutlán&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[11000000.0,0.0,10000000.0,9957956.0,8544141.0]},{&quot;id&quot;:&quot;21208&quot;,&quot;name&quot;:&quot;Zacatlán&quot;,&quot;state&quot;:&quot;Puebla&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;22006&quot;,&quot;name&quot;:&quot;Corregidora&quot;,&quot;state&quot;:&quot;Querétaro&quot;,&quot;values&quot;:[12807593.0,10911144.0,10911144.0,9906570.0,10203767.0]},{&quot;id&quot;:&quot;22011&quot;,&quot;name&quot;:&quot;El Marqués&quot;,&quot;state&quot;:&quot;Querétaro&quot;,&quot;values&quot;:[11392256.0,10000000.0,10389621.0,8975148.0,9244402.0]},{&quot;id&quot;:&quot;22012&quot;,&quot;name&quot;:&quot;Pedro Escobedo&quot;,&quot;state&quot;:&quot;Querétaro&quot;,&quot;values&quot;:[0.0,0.0,0.0,0.0,6000000.0]},{&quot;id&quot;:&quot;22014&quot;,&quot;name&quot;:&quot;Querétaro&quot;,&quot;state&quot;:&quot;Querétaro&quot;,&quot;values&quot;:[77609690.0,73729206.0,70042746.0,32164030.0,33128951.0]},{&quot;id&quot;:&quot;22016&quot;,&quot;name&quot;:&quot;San Juan del Río&quot;,&quot;state&quot;:&quot;Querétaro&quot;,&quot;values&quot;:[13961731.0,12532250.0,13020532.0,10971264.0,11300402.0]},{&quot;id&quot;:&quot;22017&quot;,&quot;name&quot;:&quot;Tequisquiapan&quot;,&quot;state&quot;:&quot;Querétaro&quot;,&quot;values&quot;:[11000000.0,0.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;23001&quot;,&quot;name&quot;:&quot;Cozumel&quot;,&quot;state&quot;:&quot;Quintana Roo&quot;,&quot;values&quot;:[14700277.0,10000000.0,10389621.0,0.0,6000000.0]},{&quot;id&quot;:&quot;23002&quot;,&quot;name&quot;:&quot;Felipe Carrillo Puerto&quot;,&quot;state&quot;:&quot;Quintana Roo&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;23003&quot;,&quot;name&quot;:&quot;Isla Mujeres&quot;,&quot;state&quot;:&quot;Quintana Roo&quot;,&quot;values&quot;:[11000000.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;23004&quot;,&quot;name&quot;:&quot;Othón P. Blanco&quot;,&quot;state&quot;:&quot;Quintana Roo&quot;,&quot;values&quot;:[13835504.0,13143729.0,14167942.0,11320371.0,11659982.0]},{&quot;id&quot;:&quot;23005&quot;,&quot;name&quot;:&quot;Benito Juárez&quot;,&quot;state&quot;:&quot;Quintana Roo&quot;,&quot;values&quot;:[51656061.0,41324849.0,39258607.0,27311913.0,28131270.0]},{&quot;id&quot;:&quot;23006&quot;,&quot;name&quot;:&quot;José María Morelos&quot;,&quot;state&quot;:&quot;Quintana Roo&quot;,&quot;values&quot;:[0.0,0.0,11347815.0,0.0,0.0]},{&quot;id&quot;:&quot;23007&quot;,&quot;name&quot;:&quot;Lázaro Cárdenas&quot;,&quot;state&quot;:&quot;Quintana Roo&quot;,&quot;values&quot;:[0.0,0.0,10292811.0,0.0,0.0]},{&quot;id&quot;:&quot;23008&quot;,&quot;name&quot;:&quot;Playa del Carmen&quot;,&quot;state&quot;:&quot;Quintana Roo&quot;,&quot;values&quot;:[15126016.0,13596948.0,14126713.0,13789013.0,13769991.0]},{&quot;id&quot;:&quot;23009&quot;,&quot;name&quot;:&quot;Tulum&quot;,&quot;state&quot;:&quot;Quintana Roo&quot;,&quot;values&quot;:[11000000.0,0.0,15466139.0,0.0,0.0]},{&quot;id&quot;:&quot;24013&quot;,&quot;name&quot;:&quot;Ciudad Valles&quot;,&quot;state&quot;:&quot;San Luis Potosí&quot;,&quot;values&quot;:[14359276.0,10000000.0,10000000.0,14652427.0,14393983.0]},{&quot;id&quot;:&quot;24020&quot;,&quot;name&quot;:&quot;Matehuala&quot;,&quot;state&quot;:&quot;San Luis Potosí&quot;,&quot;values&quot;:[11000000.0,10140959.0,10000000.0,14410019.0,14302254.0]},{&quot;id&quot;:&quot;24024&quot;,&quot;name&quot;:&quot;Rioverde&quot;,&quot;state&quot;:&quot;San Luis Potosí&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;24028&quot;,&quot;name&quot;:&quot;San Luis Potosí&quot;,&quot;state&quot;:&quot;San Luis Potosí&quot;,&quot;values&quot;:[67524368.0,64148150.0,60940743.0,35133969.0,30073063.0]},{&quot;id&quot;:&quot;24035&quot;,&quot;name&quot;:&quot;Soledad de Graciano Sánchez&quot;,&quot;state&quot;:&quot;San Luis Potosí&quot;,&quot;values&quot;:[18379516.0,12443112.0,11606154.0,15814015.0,14981310.0]},{&quot;id&quot;:&quot;24037&quot;,&quot;name&quot;:&quot;Tamazunchale&quot;,&quot;state&quot;:&quot;San Luis Potosí&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,13640584.0,0.0]},{&quot;id&quot;:&quot;24050&quot;,&quot;name&quot;:&quot;Villa de Reyes&quot;,&quot;state&quot;:&quot;San Luis Potosí&quot;,&quot;values&quot;:[0.0,0.0,0.0,12029804.0,0.0]},{&quot;id&quot;:&quot;25001&quot;,&quot;name&quot;:&quot;Ahome&quot;,&quot;state&quot;:&quot;Sinaloa&quot;,&quot;values&quot;:[33452723.0,20944123.0,18849711.0,14912499.0,13232752.0]},{&quot;id&quot;:&quot;25006&quot;,&quot;name&quot;:&quot;Culiacán&quot;,&quot;state&quot;:&quot;Sinaloa&quot;,&quot;values&quot;:[78008391.0,74107971.0,70402572.0,35836185.0,30563537.0]},{&quot;id&quot;:&quot;25008&quot;,&quot;name&quot;:&quot;Elota&quot;,&quot;state&quot;:&quot;Sinaloa&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;25010&quot;,&quot;name&quot;:&quot;El Fuerte&quot;,&quot;state&quot;:&quot;Sinaloa&quot;,&quot;values&quot;:[2889525.0,0.0,0.0,11859725.0,12215517.0]},{&quot;id&quot;:&quot;25011&quot;,&quot;name&quot;:&quot;Guasave&quot;,&quot;state&quot;:&quot;Sinaloa&quot;,&quot;values&quot;:[18801393.0,13629076.0,12266168.0,10663549.0,10983455.0]},{&quot;id&quot;:&quot;25012&quot;,&quot;name&quot;:&quot;Mazatlán&quot;,&quot;state&quot;:&quot;Sinaloa&quot;,&quot;values&quot;:[32668452.0,22891588.0,21747009.0,16849875.0,15939041.0]},{&quot;id&quot;:&quot;25013&quot;,&quot;name&quot;:&quot;Mocorito&quot;,&quot;state&quot;:&quot;Sinaloa&quot;,&quot;values&quot;:[11000000.0,0.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;25015&quot;,&quot;name&quot;:&quot;Salvador Alvarado&quot;,&quot;state&quot;:&quot;Sinaloa&quot;,&quot;values&quot;:[2889525.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;25018&quot;,&quot;name&quot;:&quot;Navolato&quot;,&quot;state&quot;:&quot;Sinaloa&quot;,&quot;values&quot;:[11270620.0,10000000.0,10000000.0,14701183.0,14454818.0]},{&quot;id&quot;:&quot;26002&quot;,&quot;name&quot;:&quot;Agua Prieta&quot;,&quot;state&quot;:&quot;Sonora&quot;,&quot;values&quot;:[11000000.0,0.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;26017&quot;,&quot;name&quot;:&quot;Caborca&quot;,&quot;state&quot;:&quot;Sonora&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;26018&quot;,&quot;name&quot;:&quot;Cajeme&quot;,&quot;state&quot;:&quot;Sonora&quot;,&quot;values&quot;:[20930604.0,18837544.0,19571493.0,23661160.0,19930839.0]},{&quot;id&quot;:&quot;26029&quot;,&quot;name&quot;:&quot;Guaymas&quot;,&quot;state&quot;:&quot;Sonora&quot;,&quot;values&quot;:[15173756.0,10084526.0,10084526.0,17191053.0,15789904.0]},{&quot;id&quot;:&quot;26030&quot;,&quot;name&quot;:&quot;Hermosillo&quot;,&quot;state&quot;:&quot;Sonora&quot;,&quot;values&quot;:[102392937.0,73582793.0,69903653.0,35170685.0,34587906.0]},{&quot;id&quot;:&quot;26042&quot;,&quot;name&quot;:&quot;Navojoa&quot;,&quot;state&quot;:&quot;Sonora&quot;,&quot;values&quot;:[11451643.0,10000000.0,10389621.0,14104271.0,13698742.0]},{&quot;id&quot;:&quot;26043&quot;,&quot;name&quot;:&quot;Nogales&quot;,&quot;state&quot;:&quot;Sonora&quot;,&quot;values&quot;:[17452572.0,11730740.0,12187794.0,18346365.0,18896756.0]},{&quot;id&quot;:&quot;26048&quot;,&quot;name&quot;:&quot;Puerto Peñasco&quot;,&quot;state&quot;:&quot;Sonora&quot;,&quot;values&quot;:[11000000.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;26055&quot;,&quot;name&quot;:&quot;San Luis Río Colorado&quot;,&quot;state&quot;:&quot;Sonora&quot;,&quot;values&quot;:[16095822.0,10337487.0,10740257.0,16254494.0,14057438.0]},{&quot;id&quot;:&quot;27001&quot;,&quot;name&quot;:&quot;Balancán&quot;,&quot;state&quot;:&quot;Tabasco&quot;,&quot;values&quot;:[11000000.0,10000000.0,10186260.0,8904662.0,0.0]},{&quot;id&quot;:&quot;27002&quot;,&quot;name&quot;:&quot;Cárdenas&quot;,&quot;state&quot;:&quot;Tabasco&quot;,&quot;values&quot;:[15507119.0,13864369.0,14404553.0,13672657.0,12764642.0]},{&quot;id&quot;:&quot;27003&quot;,&quot;name&quot;:&quot;Centla&quot;,&quot;state&quot;:&quot;Tabasco&quot;,&quot;values&quot;:[14340905.0,10000000.0,10389621.0,8608157.0,8254048.0]},{&quot;id&quot;:&quot;27004&quot;,&quot;name&quot;:&quot;Centro&quot;,&quot;state&quot;:&quot;Tabasco&quot;,&quot;values&quot;:[33999080.0,32299126.0,34816006.0,25343859.0,26104175.0]},{&quot;id&quot;:&quot;27005&quot;,&quot;name&quot;:&quot;Comalcalco&quot;,&quot;state&quot;:&quot;Tabasco&quot;,&quot;values&quot;:[14788470.0,12835992.0,13336109.0,11710965.0,10265732.0]},{&quot;id&quot;:&quot;27006&quot;,&quot;name&quot;:&quot;Cunduacán&quot;,&quot;state&quot;:&quot;Tabasco&quot;,&quot;values&quot;:[13000000.0,12016029.0,12484198.0,10394972.0,10046134.0]},{&quot;id&quot;:&quot;27007&quot;,&quot;name&quot;:&quot;Emiliano Zapata&quot;,&quot;state&quot;:&quot;Tabasco&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;27008&quot;,&quot;name&quot;:&quot;Huimanguillo&quot;,&quot;state&quot;:&quot;Tabasco&quot;,&quot;values&quot;:[16818455.0,12062254.0,12532224.0,13356125.0,10765153.0]},{&quot;id&quot;:&quot;27009&quot;,&quot;name&quot;:&quot;Jalapa&quot;,&quot;state&quot;:&quot;Tabasco&quot;,&quot;values&quot;:[11000000.0,10000000.0,10389621.0,0.0,0.0]},{&quot;id&quot;:&quot;27010&quot;,&quot;name&quot;:&quot;Jalpa de Méndez&quot;,&quot;state&quot;:&quot;Tabasco&quot;,&quot;values&quot;:[11000000.0,10000000.0,10206911.0,0.0,0.0]},{&quot;id&quot;:&quot;27012&quot;,&quot;name&quot;:&quot;Macuspana&quot;,&quot;state&quot;:&quot;Tabasco&quot;,&quot;values&quot;:[15156239.0,11536178.0,11536178.0,11252412.0,9751242.0]},{&quot;id&quot;:&quot;27013&quot;,&quot;name&quot;:&quot;Nacajuca&quot;,&quot;state&quot;:&quot;Tabasco&quot;,&quot;values&quot;:[12661111.0,11000562.0,11273280.0,8653716.0,8913327.0]},{&quot;id&quot;:&quot;27014&quot;,&quot;name&quot;:&quot;Paraíso&quot;,&quot;state&quot;:&quot;Tabasco&quot;,&quot;values&quot;:[14641607.0,10000000.0,10389621.0,8479817.0,8734212.0]},{&quot;id&quot;:&quot;27016&quot;,&quot;name&quot;:&quot;Teapa&quot;,&quot;state&quot;:&quot;Tabasco&quot;,&quot;values&quot;:[14071898.0,10000000.0,10242729.0,9192039.0,8239193.0]},{&quot;id&quot;:&quot;27017&quot;,&quot;name&quot;:&quot;Tenosique&quot;,&quot;state&quot;:&quot;Tabasco&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,9441568.0,9128871.0]},{&quot;id&quot;:&quot;28003&quot;,&quot;name&quot;:&quot;Altamira&quot;,&quot;state&quot;:&quot;Tamaulipas&quot;,&quot;values&quot;:[12631277.0,11846378.0,12307937.0,14123973.0,14138408.0]},{&quot;id&quot;:&quot;28009&quot;,&quot;name&quot;:&quot;Ciudad Madero&quot;,&quot;state&quot;:&quot;Tamaulipas&quot;,&quot;values&quot;:[12218225.0,11556538.0,12006804.0,14073665.0,14111839.0]},{&quot;id&quot;:&quot;28021&quot;,&quot;name&quot;:&quot;El Mante&quot;,&quot;state&quot;:&quot;Tamaulipas&quot;,&quot;values&quot;:[0.0,10000000.0,10000000.0,12851363.0,13236904.0]},{&quot;id&quot;:&quot;28022&quot;,&quot;name&quot;:&quot;Matamoros&quot;,&quot;state&quot;:&quot;Tamaulipas&quot;,&quot;values&quot;:[39744841.0,31795873.0,28633612.0,20027870.0,17641650.0]},{&quot;id&quot;:&quot;28027&quot;,&quot;name&quot;:&quot;Nuevo Laredo&quot;,&quot;state&quot;:&quot;Tamaulipas&quot;,&quot;values&quot;:[29049937.0,23239950.0,22106037.0,18990535.0,16863742.0]},{&quot;id&quot;:&quot;28032&quot;,&quot;name&quot;:&quot;Reynosa&quot;,&quot;state&quot;:&quot;Tamaulipas&quot;,&quot;values&quot;:[47946404.0,38357123.0,36439267.0,25201505.0,21623294.0]},{&quot;id&quot;:&quot;28033&quot;,&quot;name&quot;:&quot;Río Bravo&quot;,&quot;state&quot;:&quot;Tamaulipas&quot;,&quot;values&quot;:[11521671.0,10686639.0,10000000.0,14409220.0,14242696.0]},{&quot;id&quot;:&quot;28035&quot;,&quot;name&quot;:&quot;San Fernando&quot;,&quot;state&quot;:&quot;Tamaulipas&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;28038&quot;,&quot;name&quot;:&quot;Tampico&quot;,&quot;state&quot;:&quot;Tamaulipas&quot;,&quot;values&quot;:[14523269.0,13173997.0,13687283.0,16206325.0,15346523.0]},{&quot;id&quot;:&quot;28040&quot;,&quot;name&quot;:&quot;Valle Hermoso&quot;,&quot;state&quot;:&quot;Tamaulipas&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;28041&quot;,&quot;name&quot;:&quot;Victoria&quot;,&quot;state&quot;:&quot;Tamaulipas&quot;,&quot;values&quot;:[17568810.0,16690370.0,15927252.0,27585748.0,24028720.0]},{&quot;id&quot;:&quot;29005&quot;,&quot;name&quot;:&quot;Apizaco&quot;,&quot;state&quot;:&quot;Tlaxcala&quot;,&quot;values&quot;:[12035720.0,10178729.0,10792216.0,0.0,6000000.0]},{&quot;id&quot;:&quot;29006&quot;,&quot;name&quot;:&quot;Calpulalpan&quot;,&quot;state&quot;:&quot;Tlaxcala&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,0.0,5799799.0]},{&quot;id&quot;:&quot;29010&quot;,&quot;name&quot;:&quot;Chiautempan&quot;,&quot;state&quot;:&quot;Tlaxcala&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;29013&quot;,&quot;name&quot;:&quot;Huamantla&quot;,&quot;state&quot;:&quot;Tlaxcala&quot;,&quot;values&quot;:[13889525.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;29025&quot;,&quot;name&quot;:&quot;San Pablo del Monte&quot;,&quot;state&quot;:&quot;Tlaxcala&quot;,&quot;values&quot;:[13930287.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;29033&quot;,&quot;name&quot;:&quot;Tlaxcala&quot;,&quot;state&quot;:&quot;Tlaxcala&quot;,&quot;values&quot;:[11313050.0,10747398.0,10747398.0,8412837.0,8665222.0]},{&quot;id&quot;:&quot;30003&quot;,&quot;name&quot;:&quot;Acayucan&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,0.0,6000000.0]},{&quot;id&quot;:&quot;30028&quot;,&quot;name&quot;:&quot;Boca del Río&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[12070411.0,10000000.0,10389621.0,10670898.0,10991025.0]},{&quot;id&quot;:&quot;30038&quot;,&quot;name&quot;:&quot;Coatepec&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,9776338.0,10069628.0]},{&quot;id&quot;:&quot;30039&quot;,&quot;name&quot;:&quot;Coatzacoalcos&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[14639954.0,13255876.0,13471717.0,16207590.0,15317498.0]},{&quot;id&quot;:&quot;30044&quot;,&quot;name&quot;:&quot;Córdoba&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[13887084.0,11905689.0,12169608.0,14648168.0,14495904.0]},{&quot;id&quot;:&quot;30048&quot;,&quot;name&quot;:&quot;Cosoleacaque&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,11488749.0,11833411.0]},{&quot;id&quot;:&quot;30061&quot;,&quot;name&quot;:&quot;Las Choapas&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[0.0,0.0,0.0,0.0,6000000.0]},{&quot;id&quot;:&quot;30068&quot;,&quot;name&quot;:&quot;Fortín&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[11000000.0,0.0,0.0,9505623.0,9790792.0]},{&quot;id&quot;:&quot;30087&quot;,&quot;name&quot;:&quot;Xalapa&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[25037740.0,18578550.0,18578550.0,19461077.0,20044909.0]},{&quot;id&quot;:&quot;30102&quot;,&quot;name&quot;:&quot;Martínez de la Torre&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[11513651.0,10000000.0,10000000.0,12096627.0,12179122.0]},{&quot;id&quot;:&quot;30108&quot;,&quot;name&quot;:&quot;Minatitlán&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[11228716.0,10701816.0,10701816.0,12743778.0,13126091.0]},{&quot;id&quot;:&quot;30118&quot;,&quot;name&quot;:&quot;Orizaba&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[14609643.0,10000000.0,10052134.0,9862725.0,9173907.0]},{&quot;id&quot;:&quot;30123&quot;,&quot;name&quot;:&quot;Pánuco&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,11597732.0,11945664.0]},{&quot;id&quot;:&quot;30124&quot;,&quot;name&quot;:&quot;Papantla&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[11506723.0,10356051.0,10000000.0,13914841.0,14008402.0]},{&quot;id&quot;:&quot;30131&quot;,&quot;name&quot;:&quot;Poza Rica de Hidalgo&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[14151318.0,11321054.0,11762145.0,14655065.0,14485503.0]},{&quot;id&quot;:&quot;30141&quot;,&quot;name&quot;:&quot;San Andrés Tuxtla&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[11015604.0,10000000.0,10000000.0,10207271.0,9452608.0]},{&quot;id&quot;:&quot;30155&quot;,&quot;name&quot;:&quot;Tantoyuca&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[0.0,0.0,0.0,9177526.0,9452852.0]},{&quot;id&quot;:&quot;30158&quot;,&quot;name&quot;:&quot;Tecolutla&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[0.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;30160&quot;,&quot;name&quot;:&quot;Álamo Temapache&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[0.0,0.0,0.0,9540296.0,9826505.0]},{&quot;id&quot;:&quot;30174&quot;,&quot;name&quot;:&quot;Tierra Blanca&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[13889525.0,0.0,10000000.0,11841104.0,12196337.0]},{&quot;id&quot;:&quot;30175&quot;,&quot;name&quot;:&quot;Tihuatlán&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[11000000.0,10000000.0,0.0,0.0,6000000.0]},{&quot;id&quot;:&quot;30183&quot;,&quot;name&quot;:&quot;Tlapacoyan&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[0.0,0.0,0.0,10476332.0,0.0]},{&quot;id&quot;:&quot;30189&quot;,&quot;name&quot;:&quot;Tuxpan&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[14189416.0,10000000.0,10000000.0,11488095.0,11832738.0]},{&quot;id&quot;:&quot;30193&quot;,&quot;name&quot;:&quot;Veracruz&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[30320810.0,24256648.0,21830983.0,14609579.0,15047866.0]},{&quot;id&quot;:&quot;30204&quot;,&quot;name&quot;:&quot;Agua Dulce&quot;,&quot;state&quot;:&quot;Veracruz de Ignacio de la Llave&quot;,&quot;values&quot;:[11000000.0,0.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;31041&quot;,&quot;name&quot;:&quot;Kanasín&quot;,&quot;state&quot;:&quot;Yucatán&quot;,&quot;values&quot;:[11387019.0,10225741.0,0.0,20440447.0,16555427.0]},{&quot;id&quot;:&quot;31050&quot;,&quot;name&quot;:&quot;Mérida&quot;,&quot;state&quot;:&quot;Yucatán&quot;,&quot;values&quot;:[77738203.0,73851293.0,70158728.0,52529565.0,54105452.0]},{&quot;id&quot;:&quot;31059&quot;,&quot;name&quot;:&quot;Progreso&quot;,&quot;state&quot;:&quot;Yucatán&quot;,&quot;values&quot;:[11000000.0,10000000.0,10000000.0,0.0,6000000.0]},{&quot;id&quot;:&quot;31096&quot;,&quot;name&quot;:&quot;Tizimín&quot;,&quot;state&quot;:&quot;Yucatán&quot;,&quot;values&quot;:[0.0,10000000.0,10000000.0,0.0,0.0]},{&quot;id&quot;:&quot;31101&quot;,&quot;name&quot;:&quot;Umán&quot;,&quot;state&quot;:&quot;Yucatán&quot;,&quot;values&quot;:[13889525.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;31102&quot;,&quot;name&quot;:&quot;Valladolid&quot;,&quot;state&quot;:&quot;Yucatán&quot;,&quot;values&quot;:[11000000.0,10000000.0,10389621.0,0.0,0.0]},{&quot;id&quot;:&quot;32010&quot;,&quot;name&quot;:&quot;Fresnillo&quot;,&quot;state&quot;:&quot;Zacatecas&quot;,&quot;values&quot;:[12733673.0,11460306.0,10887291.0,15225831.0,12828175.0]},{&quot;id&quot;:&quot;32017&quot;,&quot;name&quot;:&quot;Guadalupe&quot;,&quot;state&quot;:&quot;Zacatecas&quot;,&quot;values&quot;:[15778901.0,11941235.0,10747111.0,13085437.0,13413018.0]},{&quot;id&quot;:&quot;32020&quot;,&quot;name&quot;:&quot;Jerez&quot;,&quot;state&quot;:&quot;Zacatecas&quot;,&quot;values&quot;:[11000000.0,0.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;32039&quot;,&quot;name&quot;:&quot;Río Grande&quot;,&quot;state&quot;:&quot;Zacatecas&quot;,&quot;values&quot;:[0.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;32042&quot;,&quot;name&quot;:&quot;Sombrerete&quot;,&quot;state&quot;:&quot;Zacatecas&quot;,&quot;values&quot;:[0.0,10000000.0,0.0,0.0,0.0]},{&quot;id&quot;:&quot;32056&quot;,&quot;name&quot;:&quot;Zacatecas&quot;,&quot;state&quot;:&quot;Zacatecas&quot;,&quot;values&quot;:[14753051.0,14015398.0,13314628.0,15897659.0,14973349.0]}],&quot;annualCounts&quot;:[308,300,300,252,286],&quot;maxAmount&quot;:106406408.0}&lt;/script&gt;
+  &lt;script&gt;
+    (() =&gt; {
+      const root = document.getElementById(&#x27;fortaseg-municipios-anios&#x27;);
+      const data = JSON.parse(root.querySelector(&#x27;#fortaseg-matrix-data&#x27;).textContent);
+      const svg = root.querySelector(&#x27;.hm-body&#x27;);
+      const header = root.querySelector(&#x27;.hm-header&#x27;);
+      const scroll = root.querySelector(&#x27;.hm-scroll&#x27;);
+      const detail = root.querySelector(&#x27;#fortaseg-matrix-detail&#x27;);
+      const ns = &#x27;http://www.w3.org/2000/svg&#x27;;
+      const years = data.years;
+      const money = new Intl.NumberFormat(&#x27;es-MX&#x27;, { style: &#x27;currency&#x27;, currency: &#x27;MXN&#x27;, maximumFractionDigits: 2 });
+      let selected = null;
+      let geometry = null;
+      const activeCells = new Map();
+      function node(tag, attrs, parent, text) {
+        const el = document.createElementNS(ns, tag);
+        Object.entries(attrs || {}).forEach(([k,v]) =&gt; el.setAttribute(k, String(v)));
+        if (text !== undefined) el.textContent = text;
+        if (parent) parent.appendChild(el);
+        return el;
+      }
+      function select(row, yearIndex, persist) {
+        const amount = row.values[yearIndex];
+        selected = {cvegeo: row.id, year: years[yearIndex]};
+        const kind = amount === 0 ? &#x27;Sin asignación en el padrón anual&#x27; :
+          (years[yearIndex] === 2020 ? &#x27;Monto federal convenido&#x27; : &#x27;Asignación publicada&#x27;);
+        detail.textContent = `${row.name}, ${row.state} · ${years[yearIndex]} · ${money.format(amount)} · ${kind}`;
+        activeCells.forEach((a, key) =&gt; a.setAttribute(&#x27;aria-current&#x27;, key === `${row.id}-${years[yearIndex]}` ? &#x27;true&#x27; : &#x27;false&#x27;));
+        if (persist &amp;&amp; window.openai &amp;&amp; window.openai.setWidgetState) {
+          window.openai.setWidgetState({modelContent: {municipio:row.name, entidad:row.state, cvegeo:row.id, year:years[yearIndex], assigned_nominal_mxn:amount}, privateContent:{selected}}).catch(() =&gt; {});
+        }
+      }
+      function truncate(label, maxWidth) {
+        const full = label.textContent;
+        if (label.getComputedTextLength() &lt;= maxWidth) return;
+        let lo = 0, hi = full.length;
+        while (lo &lt; hi) {
+          const m = Math.ceil((lo + hi) / 2);
+          label.textContent = full.slice(0, m) + &#x27;…&#x27;;
+          if (label.getComputedTextLength() &lt;= maxWidth) lo = m;
+          else hi = m - 1;
+        }
+        label.textContent = full.slice(0, lo) + &#x27;…&#x27;;
+      }
+      function draw() {
+        const width = Math.floor(scroll.getBoundingClientRect().width - (scroll.offsetWidth - scroll.clientWidth));
+        if (width &lt; 240) return;
+        const left = Math.max(139, Math.min(300, width * 0.46));
+        const right = 6;
+        const step = (width - left - right) / years.length;
+        const rowHeight = 39;
+        const top = 2;
+        const height = top + data.rows.length * rowHeight + 2;
+        geometry = {width, left, step, rowHeight};
+        svg.replaceChildren(); header.replaceChildren(); activeCells.clear();
+        svg.setAttribute(&#x27;viewBox&#x27;, `0 0 ${width} ${height}`);
+        svg.setAttribute(&#x27;height&#x27;, height);
+        header.setAttribute(&#x27;viewBox&#x27;, `0 0 ${width} 67`);
+        header.setAttribute(&#x27;height&#x27;, 67);
+        node(&#x27;text&#x27;, {x:2,y:17,class:&#x27;axis-title&#x27;,&#x27;data-axis&#x27;:&#x27;y&#x27;}, header, &#x27;Municipio · entidad&#x27;);
+        node(&#x27;text&#x27;, {x:left + step * 2.5,y:17,&#x27;text-anchor&#x27;:&#x27;middle&#x27;,class:&#x27;axis-title&#x27;,&#x27;data-axis&#x27;:&#x27;x&#x27;}, header, &#x27;Año&#x27;);
+        years.forEach((year, j) =&gt; {
+          const cx = left + step * (j + .5);
+          node(&#x27;text&#x27;, {x:cx,y:37,&#x27;text-anchor&#x27;:&#x27;middle&#x27;}, header, year);
+          node(&#x27;text&#x27;, {x:cx,y:56,&#x27;text-anchor&#x27;:&#x27;middle&#x27;}, header, `${data.annualCounts[j]}`);
+        });
+        node(&#x27;text&#x27;, {x:2,y:56}, header, width &lt; 420 ? &#x27;Con asignación →&#x27; : &#x27;Municipios con asignación →&#x27;);
+        const frame = node(&#x27;rect&#x27;, {x:left,y:top,width:width-left-right,height:height-top-2,fill:&#x27;none&#x27;,stroke:&#x27;var(--border)&#x27;,&#x27;stroke-width&#x27;:1,&#x27;data-chart-frame&#x27;:&#x27;&#x27;}, svg);
+        data.rows.forEach((row, i) =&gt; {
+          const y = top + i * rowHeight;
+          const lineY = y + rowHeight - 1;
+          node(&#x27;line&#x27;, {x1:0,y1:lineY,x2:width-right,y2:lineY,stroke:&#x27;var(--border)&#x27;,&#x27;stroke-width&#x27;:.5,opacity:.5}, svg);
+          const group = node(&#x27;g&#x27;, {&#x27;aria-label&#x27;:`${row.name}, ${row.state}, clave ${row.id}`}, svg);
+          const name = node(&#x27;text&#x27;, {x:3,y:y+15,&#x27;data-tooltip&#x27;:`${row.name}, ${row.state} · ${row.id}`}, group, row.name);
+          const state = node(&#x27;text&#x27;, {x:3,y:y+31,opacity:.72}, group, row.state);
+          truncate(name, left-13); truncate(state,left-13);
+          row.values.forEach((amount,j) =&gt; {
+            const x = left + step*j + 2;
+            const exact = `${row.name}, ${row.state} · ${years[j]} · ${amount &gt; 0 ? money.format(amount) + &#x27; asignados&#x27; : &#x27;Sin asignación&#x27;}`;
+            const a = node(&#x27;a&#x27;, {href:&#x27;#fortaseg-matrix-detail&#x27;,class:&#x27;hm-cell-link cursor-interaction&#x27;,&#x27;aria-label&#x27;:exact,&#x27;data-tooltip&#x27;:exact,&#x27;data-chart-hit&#x27;:&#x27;&#x27;,&#x27;data-municipality&#x27;:row.id,&#x27;data-year&#x27;:years[j]}, group);
+            const alpha = amount === 0 ? 1 : .12 + .38*Math.sqrt(amount/data.maxAmount);
+            node(&#x27;rect&#x27;, {x,y:y+3,width:Math.max(1,step-4),height:rowHeight-7,rx:1,class:amount === 0 ? &#x27;hm-empty&#x27; : &#x27;hm-cell-mark&#x27;,opacity:alpha}, a);
+            const value = amount === 0 ? &#x27;—&#x27; : (amount/1e6).toFixed(step &lt; 43 ? 0 : 1);
+            node(&#x27;text&#x27;, {x:left+step*(j+.5),y:y+24,&#x27;text-anchor&#x27;:&#x27;middle&#x27;,&#x27;pointer-events&#x27;:&#x27;none&#x27;}, a, value);
+            a.addEventListener(&#x27;click&#x27;, event =&gt; {event.preventDefault();select(row,j,true);});
+            a.addEventListener(&#x27;focus&#x27;, () =&gt; select(row,j,false));
+            activeCells.set(`${row.id}-${years[j]}`,a);
+          });
+        });
+        if (selected) {
+          const row = data.rows.find(r =&gt; r.id === selected.cvegeo);
+          const j = years.indexOf(selected.year);
+          if(row &amp;&amp; j &gt;= 0) select(row,j,false);
+        }
+        root.dataset.renderedRows = String(data.rows.length);
+        root.dataset.renderedCells = String(activeCells.size);
+      }
+      function restore(state) {
+        const stored = state &amp;&amp; state.privateContent &amp;&amp; state.privateContent.selected;
+        if (!stored) return;
+        const row = data.rows.find(r =&gt; r.id === stored.cvegeo);
+        const j = years.indexOf(stored.year);
+        if (row &amp;&amp; j &gt;= 0) select(row,j,false);
+      }
+      const observer = new ResizeObserver(draw);
+      observer.observe(scroll);
+      draw();
+      restore(window.openai &amp;&amp; window.openai.widgetState);
+      window.addEventListener(&#x27;openai:set_globals&#x27;, event =&gt; restore(event.detail &amp;&amp; event.detail.globals &amp;&amp; event.detail.globals.widgetState));
+    })();
+  &lt;/script&gt;
+&lt;/section&gt;
+
+&lt;script src=&quot;https://unpkg.com/@floating-ui/core@1.7.3/dist/floating-ui.core.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;https://unpkg.com/@floating-ui/dom@1.7.4/dist/floating-ui.dom.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  if (window.FloatingUIDOM == null) {
+    return;
+  }
+  const { autoUpdate, computePosition, flip, offset, shift, size } =
+    window.FloatingUIDOM;
+  const tooltipPlacements = new Set([&quot;top&quot;, &quot;right&quot;, &quot;bottom&quot;, &quot;left&quot;]);
+  const tooltipId = `codex-visualization-tooltip-${
+    window.crypto?.randomUUID?.() ?? Date.now().toString(36)
+  }`;
+  const tooltipGap = 5;
+  const hoverDelay = 700;
+  const skipDelay = 300;
+  let activeTrigger = null;
+  let pendingTrigger = null;
+  let tooltip = null;
+  let openTimeout = null;
+  let autoUpdateCleanup = null;
+  let positionRequest = 0;
+  let skipDelayUntil = 0;
+  let lastPointerWasTouch = false;
+  let pinnedByTouch = false;
+
+  const getTrigger = (event) =&gt; {
+    for (const target of event.composedPath()) {
+      if (target?.nodeType === Node.ELEMENT_NODE) {
+        const trigger = target.closest(&quot;[data-tooltip]&quot;);
+        if (trigger) return trigger;
+      }
+    }
+    return null;
+  };
+  const containsTarget = (trigger, target) =&gt;
+    target?.nodeType != null &amp;&amp; trigger.contains(target);
+  const getContent = (trigger) =&gt;
+    trigger.getAttribute(&quot;data-tooltip&quot;)?.trim() ?? &quot;&quot;;
+  const getPlacement = (trigger) =&gt; {
+    const placement = trigger.getAttribute(&quot;data-tooltip-placement&quot;);
+    return tooltipPlacements.has(placement) ? placement : &quot;top&quot;;
+  };
+  const getTooltip = () =&gt; {
+    if (tooltip == null) {
+      tooltip = document.createElement(&quot;div&quot;);
+      tooltip.id = tooltipId;
+      tooltip.className = &quot;tooltip&quot;;
+      tooltip.setAttribute(&quot;role&quot;, &quot;tooltip&quot;);
+    }
+    return tooltip;
+  };
+  const setDescribedBy = (trigger, described) =&gt; {
+    const ids = new Set(
+      (trigger.getAttribute(&quot;aria-describedby&quot;) ?? &quot;&quot;)
+        .split(/\s+/)
+        .filter(Boolean),
+    );
+    if (described) {
+      ids.add(tooltipId);
+    } else {
+      ids.delete(tooltipId);
+    }
+    if (ids.size === 0) {
+      trigger.removeAttribute(&quot;aria-describedby&quot;);
+    } else {
+      trigger.setAttribute(&quot;aria-describedby&quot;, [...ids].join(&quot; &quot;));
+    }
+  };
+  const clearOpenTimeout = () =&gt; {
+    if (openTimeout != null) {
+      window.clearTimeout(openTimeout);
+      openTimeout = null;
+    }
+    pendingTrigger = null;
+  };
+  const closeTooltip = (activateSkipDelay = true) =&gt; {
+    clearOpenTimeout();
+    pinnedByTouch = false;
+    positionRequest += 1;
+    autoUpdateCleanup?.();
+    autoUpdateCleanup = null;
+    if (activeTrigger == null) {
+      return;
+    }
+    setDescribedBy(activeTrigger, false);
+    activeTrigger = null;
+    tooltip?.remove();
+    if (activateSkipDelay) {
+      skipDelayUntil = Date.now() + skipDelay;
+    }
+  };
+  const updatePosition = (trigger, floating) =&gt; {
+    const request = ++positionRequest;
+    void computePosition(trigger, floating, {
+      middleware: [
+        offset(tooltipGap),
+        flip({ padding: tooltipGap }),
+        shift({ padding: tooltipGap }),
+        size({
+          padding: tooltipGap,
+          apply({ availableHeight, availableWidth, elements }) {
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-width&quot;,
+              `${Math.max(0, availableWidth)}px`,
+            );
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-height&quot;,
+              `${Math.max(0, availableHeight)}px`,
+            );
+          },
+        }),
+      ],
+      placement: getPlacement(trigger),
+      strategy: &quot;fixed&quot;,
+    })
+      .then(({ x, y }) =&gt; {
+        if (activeTrigger !== trigger || request !== positionRequest) {
+          return;
+        }
+        const scale = window.devicePixelRatio || 1;
+        floating.style.transform = `translate(${Math.round(x * scale) / scale}px, ${Math.round(y * scale) / scale}px)`;
+        floating.style.visibility = &quot;visible&quot;;
+      })
+      .catch(() =&gt; {
+        if (activeTrigger === trigger &amp;&amp; request === positionRequest) {
+          closeTooltip(false);
+        }
+      });
+  };
+  const openTooltip = (trigger) =&gt; {
+    const content = getContent(trigger);
+    if (!trigger.isConnected || content.length === 0) {
+      return;
+    }
+    clearOpenTimeout();
+    if (activeTrigger === trigger) {
+      return;
+    }
+    closeTooltip();
+    const floating = getTooltip();
+    floating.textContent = content;
+    floating.style.visibility = &quot;hidden&quot;;
+    floating.style.transform = &quot;translate(0, 0)&quot;;
+    document.body.appendChild(floating);
+    activeTrigger = trigger;
+    setDescribedBy(trigger, true);
+    autoUpdateCleanup = autoUpdate(trigger, floating, () =&gt; {
+      updatePosition(trigger, floating);
+    });
+  };
+  const requestOpen = (trigger, immediate = false) =&gt; {
+    if (
+      getContent(trigger).length === 0 ||
+      activeTrigger === trigger ||
+      pendingTrigger === trigger
+    ) {
+      return;
+    }
+    clearOpenTimeout();
+    pendingTrigger = trigger;
+    const delay =
+      immediate || activeTrigger != null || Date.now() &lt; skipDelayUntil
+        ? 0
+        : hoverDelay;
+    if (delay === 0) {
+      openTooltip(trigger);
+      return;
+    }
+    openTimeout = window.setTimeout(() =&gt; {
+      openTimeout = null;
+      pendingTrigger = null;
+      openTooltip(trigger);
+    }, delay);
+  };
+  const handlePointerOpen = (event) =&gt; {
+    if (event.pointerType === &quot;touch&quot;) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    requestOpen(trigger);
+  };
+  const handlePointer = (event) =&gt; {
+    lastPointerWasTouch =
+      event.type === &quot;pointerdown&quot; &amp;&amp; event.pointerType === &quot;touch&quot;;
+  };
+  const handleTouchClick = (event) =&gt; {
+    const isTouch = event.pointerType === &quot;touch&quot; || lastPointerWasTouch;
+    lastPointerWasTouch = false;
+    if (!isTouch || event.detail === 0) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (
+      trigger == null ||
+      !trigger.isConnected ||
+      getContent(trigger).length === 0 ||
+      (pinnedByTouch &amp;&amp; activeTrigger === trigger)
+    ) {
+      if (pinnedByTouch) {
+        closeTooltip();
+      }
+      return;
+    }
+    openTooltip(trigger);
+    pinnedByTouch = activeTrigger === trigger;
+    window.setTimeout(() =&gt; {
+      if (activeTrigger === trigger &amp;&amp; !trigger.isConnected) {
+        closeTooltip(false);
+      }
+    }, 0);
+  };
+  const handleLeave = (event) =&gt; {
+    if (pinnedByTouch) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handleFocusIn = (event) =&gt; {
+    const trigger = getTrigger(event);
+    if (trigger?.matches(&quot;:focus-visible&quot;)) {
+      requestOpen(trigger, true);
+    }
+  };
+  const handleKeyDown = (event) =&gt; {
+    if (event.key === &quot;Escape&quot;) {
+      closeTooltip();
+    }
+  };
+  const handleContextMenu = (event) =&gt; {
+    lastPointerWasTouch = false;
+    const trigger = getTrigger(event);
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handlers = {
+    pointerover: handlePointerOpen,
+    pointerdown: handlePointer,
+    pointercancel: handlePointer,
+    click: handleTouchClick,
+    pointerout: handleLeave,
+    focusin: handleFocusIn,
+    focusout: handleLeave,
+    keydown: handleKeyDown,
+    contextmenu: handleContextMenu,
+  };
+  const roots = new Map();
+  const handledEvents = new WeakSet();
+  const handleEvent = (event) =&gt; {
+    if (handledEvents.has(event)) return;
+    handledEvents.add(event);
+    handlers[event.type](event);
+  };
+  const discoverRoots = (node) =&gt; {
+    if (node.shadowRoot) listen(node.shadowRoot);
+    for (const element of node.querySelectorAll(&quot;*&quot;)) {
+      if (element.shadowRoot) listen(element.shadowRoot);
+    }
+  };
+  const listen = (root) =&gt; {
+    if (roots.has(root)) return;
+    for (const type of Object.keys(handlers)) root.addEventListener(type, handleEvent);
+    const observer = new window.MutationObserver((records) =&gt; {
+      for (const { addedNodes } of records) {
+        for (const node of addedNodes) {
+          if (node.nodeType === Node.ELEMENT_NODE) discoverRoots(node);
+        }
+      }
+      for (const [root, cleanup] of roots) {
+        if (root.host &amp;&amp; !root.host.isConnected) {
+          cleanup();
+          roots.delete(root);
+        }
+      }
+      if (activeTrigger &amp;&amp; !activeTrigger.isConnected) closeTooltip(false);
+    });
+    observer.observe(root, { childList: true, subtree: true });
+    roots.set(root, () =&gt; {
+      observer.disconnect();
+      for (const type of Object.keys(handlers)) root.removeEventListener(type, handleEvent);
+    });
+    discoverRoots(root);
+  };
+  const destroy = () =&gt; {
+    closeTooltip(false);
+    lastPointerWasTouch = false;
+    for (const cleanup of roots.values()) cleanup();
+    roots.clear();
+    tooltip = null;
+  };
+
+  // Events between children of one shadow root never reach the document.
+  listen(document);
+  window.addEventListener(&quot;pagehide&quot;, destroy, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-tabs&quot;&gt;
+(() =&gt; {
+  const selector = &#x27;.nav[role=&quot;tablist&quot;] [role=&quot;tab&quot;]&#x27;;
+  const disabled = &#x27;:disabled,[aria-disabled=&quot;true&quot;]&#x27;;
+  const selectTab = (selected) =&gt; {
+    const panelId = selected.getAttribute(&quot;aria-controls&quot;);
+    for (const tab of selected.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;)) {
+      const active = tab === selected;
+      tab.classList.toggle(&quot;active&quot;, active);
+      tab.setAttribute(&quot;aria-selected&quot;, String(active));
+      const id = tab.getAttribute(&quot;aria-controls&quot;);
+      const panel = id &amp;&amp; document.getElementById(id);
+      if (panel != null) {
+        panel.hidden = id !== panelId;
+        if (!panel.hidden &amp;&amp; selected.id) {
+          panel.setAttribute(&quot;aria-labelledby&quot;, selected.id);
+        }
+      }
+    }
+  };
+  const interact = (event) =&gt; {
+    const tab = event.target?.closest?.(selector);
+    if (event.defaultPrevented || tab == null || tab.matches(disabled)) {
+      return;
+    }
+    if (event.type === &quot;click&quot;) {
+      selectTab(tab);
+      return;
+    }
+    const tabs = Array.from(
+      tab.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;),
+    ).filter((candidate) =&gt; !candidate.matches(disabled));
+    const current = tabs.indexOf(tab);
+    let next;
+    if (event.key === &quot;ArrowRight&quot; || event.key === &quot;ArrowDown&quot;) {
+      next = (current + 1) % tabs.length;
+    } else if (event.key === &quot;ArrowLeft&quot; || event.key === &quot;ArrowUp&quot;) {
+      next = (current + tabs.length - 1) % tabs.length;
+    } else if (event.key === &quot;Home&quot;) {
+      next = 0;
+    } else if (event.key === &quot;End&quot;) {
+      next = tabs.length - 1;
+    } else {
+      return;
+    }
+    event.preventDefault();
+    tabs[next].focus();
+    selectTab(tabs[next]);
+  };
+
+  for (const list of document.querySelectorAll(&#x27;.nav[role=&quot;tablist&quot;]&#x27;)) {
+    const selected =
+      list.querySelector(&#x27;[role=&quot;tab&quot;][aria-selected=&quot;true&quot;]&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;].active&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;]&#x27;);
+    if (selected != null) {
+      selectTab(selected);
+    }
+  }
+  document.addEventListener(&quot;click&quot;, interact);
+  document.addEventListener(&quot;keydown&quot;, interact);
+  window.addEventListener(&quot;pagehide&quot;, () =&gt; {
+    document.removeEventListener(&quot;click&quot;, interact);
+    document.removeEventListener(&quot;keydown&quot;, interact);
+  }, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-carousel&quot;&gt;
+  (() =&gt; {
+    for (const root of document.querySelectorAll(&quot;.viz-carousel&quot;)) {
+      const panels = Array.from(
+        root.querySelectorAll(&quot;:scope &gt; [data-variant]&quot;),
+      );
+      if (panels.length === 0) {
+        continue;
+      }
+      root.setAttribute(&quot;role&quot;, &quot;group&quot;);
+      panels.forEach((panel, index) =&gt; {
+        panel.hidden = index !== 0;
+        panel.setAttribute(&quot;role&quot;, &quot;group&quot;);
+        if (!panel.hasAttribute(&quot;aria-label&quot;)) {
+          panel.setAttribute(&quot;aria-label&quot;, panel.dataset.variant);
+        }
+      });
+      root.dataset.activeVariant = panels[0].dataset.variant;
+      if (panels.length === 1) {
+        continue;
+      }
+
+      const controls = document.createElement(&quot;div&quot;);
+      controls.className = &quot;viz-carousel-controls&quot;;
+      // Portable copy of the settings dropdown&#x27;s legacy glyph; no 14px icon-package preset matches it.
+      // https://github.com/openai/openai/blob/master/codex/codex-apps/webview/src/icons/chevron.svg
+      controls.innerHTML = `
+      &lt;button type=&quot;button&quot; class=&quot;viz-carousel-previous cursor-interaction&quot;&gt;&lt;i data-lucide=&quot;chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+      &lt;details class=&quot;viz-carousel-picker&quot;&gt;
+        &lt;summary class=&quot;cursor-interaction&quot;&gt;
+          &lt;span class=&quot;viz-carousel-count tabular-nums&quot;&gt;&lt;/span&gt;
+          &lt;span class=&quot;viz-carousel-name&quot;&gt;&lt;/span&gt;
+          &lt;svg class=&quot;viz-carousel-caret&quot; width=&quot;14&quot; height=&quot;14&quot; viewBox=&quot;0 0 20 21&quot; fill=&quot;none&quot; aria-hidden=&quot;true&quot; focusable=&quot;false&quot;&gt;
+            &lt;path d=&quot;M15.2793 7.71101C15.539 7.45131 15.961 7.45131 16.2207 7.71101C16.4804 7.97071 16.4804 8.39272 16.2207 8.65242L10.4707 14.4024C10.211 14.6621 9.78902 14.6621 9.52932 14.4024L3.77932 8.65242L3.69436 8.54792C3.52385 8.28979 3.55205 7.93828 3.77932 7.71101C4.00659 7.48374 4.3581 7.45554 4.61623 7.62605L4.72073 7.71101L10 12.9903L15.2793 7.71101Z&quot; fill=&quot;currentColor&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;0.6&quot; /&gt;
+          &lt;/svg&gt;
+        &lt;/summary&gt;
+        &lt;div class=&quot;viz-carousel-options&quot;&gt;&lt;/div&gt;
+      &lt;/details&gt;
+      &lt;button type=&quot;button&quot; class=&quot;viz-carousel-next cursor-interaction&quot;&gt;&lt;i data-lucide=&quot;chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;`;
+      const previous = controls.querySelector(&quot;.viz-carousel-previous&quot;);
+      const next = controls.querySelector(&quot;.viz-carousel-next&quot;);
+      const picker = controls.querySelector(&quot;.viz-carousel-picker&quot;);
+      const summary = picker.querySelector(&quot;summary&quot;);
+      const count = controls.querySelector(&quot;.viz-carousel-count&quot;);
+      const name = controls.querySelector(&quot;.viz-carousel-name&quot;);
+      const options = controls.querySelector(&quot;.viz-carousel-options&quot;);
+      const status = document.createElement(&quot;span&quot;);
+      status.className = &quot;sr-only&quot;;
+      status.setAttribute(&quot;role&quot;, &quot;status&quot;);
+      status.setAttribute(&quot;aria-live&quot;, &quot;polite&quot;);
+      status.setAttribute(&quot;aria-atomic&quot;, &quot;true&quot;);
+      previous.setAttribute(
+        &quot;aria-label&quot;,
+        root.dataset.previousLabel ?? &quot;Previous variant&quot;,
+      );
+      next.setAttribute(&quot;aria-label&quot;, root.dataset.nextLabel ?? &quot;Next variant&quot;);
+
+      let active = 0;
+      let mousePointerId = null;
+      let summaryPointerHandled = false;
+      summary.addEventListener(&quot;pointerdown&quot;, (event) =&gt; {
+        summaryPointerHandled =
+          event.pointerType === &quot;mouse&quot; &amp;&amp; event.button === 0 &amp;&amp; !event.ctrlKey;
+        if (!summaryPointerHandled) {
+          return;
+        }
+        event.preventDefault();
+        summary.focus({ preventScroll: true });
+        picker.open = !picker.open;
+        mousePointerId = picker.open ? event.pointerId : null;
+      });
+      summary.addEventListener(&quot;click&quot;, (event) =&gt; {
+        if (summaryPointerHandled &amp;&amp; event.detail &gt; 0) {
+          event.preventDefault();
+        }
+      });
+      const choices = panels.map((panel, index) =&gt; {
+        const choice = document.createElement(&quot;button&quot;);
+        choice.type = &quot;button&quot;;
+        choice.className = &quot;cursor-interaction&quot;;
+        choice.textContent = panel.dataset.variant;
+        choice.addEventListener(&quot;click&quot;, () =&gt; {
+          select(index);
+          summary.focus();
+        });
+        choice.addEventListener(&quot;pointerup&quot;, (event) =&gt; {
+          if (
+            picker.open &amp;&amp;
+            event.pointerType === &quot;mouse&quot; &amp;&amp;
+            event.button === 0 &amp;&amp;
+            event.pointerId === mousePointerId
+          ) {
+            choice.click();
+          }
+        });
+        options.appendChild(choice);
+        return choice;
+      });
+      const select = (index) =&gt; {
+        const changed = active !== index;
+        active = index;
+        panels.forEach((panel, position) =&gt; {
+          panel.hidden = position !== active;
+          choices[position].setAttribute(
+            &quot;aria-current&quot;,
+            String(position === active),
+          );
+        });
+        root.dataset.activeVariant = panels[active].dataset.variant;
+        count.textContent = `${active + 1} / ${panels.length}`;
+        name.textContent = panels[active].dataset.variant;
+        picker.open = false;
+        mousePointerId = null;
+        if (changed) {
+          status.textContent = `${count.textContent}: ${name.textContent}`;
+        }
+      };
+      previous.addEventListener(&quot;click&quot;, () =&gt;
+        select((active + panels.length - 1) % panels.length),
+      );
+      next.addEventListener(&quot;click&quot;, () =&gt;
+        select((active + 1) % panels.length),
+      );
+      picker.addEventListener(&quot;keydown&quot;, (event) =&gt; {
+        if (event.key === &quot;Escape&quot; &amp;&amp; picker.open) {
+          event.preventDefault();
+          picker.open = false;
+          mousePointerId = null;
+          summary.focus();
+          return;
+        }
+        if (event.altKey || event.ctrlKey || event.metaKey) {
+          return;
+        }
+        const index = choices.indexOf(document.activeElement);
+        let nextIndex;
+        if (event.key === &quot;ArrowDown&quot;) {
+          nextIndex = index &lt; 0 ? active : (index + 1) % choices.length;
+        } else if (event.key === &quot;ArrowUp&quot;) {
+          nextIndex = index &lt; 0 ? active : (index + choices.length - 1) % choices.length;
+        } else if (picker.open &amp;&amp; event.key === &quot;Home&quot;) {
+          nextIndex = 0;
+        } else if (picker.open &amp;&amp; event.key === &quot;End&quot;) {
+          nextIndex = choices.length - 1;
+        } else {
+          return;
+        }
+        event.preventDefault();
+        picker.open = true;
+        choices[nextIndex].focus();
+      });
+      picker.addEventListener(&quot;focusout&quot;, (event) =&gt; {
+        if (!picker.contains(event.relatedTarget)) {
+          picker.open = false;
+          mousePointerId = null;
+        }
+      });
+      const dismiss = (event) =&gt; {
+        if (!summary.contains(event.target)) {
+          mousePointerId = null;
+        }
+        if (!picker.contains(event.target)) {
+          picker.open = false;
+        }
+      };
+      const endPointerSelection = () =&gt; {
+        mousePointerId = null;
+      };
+      const sizePicker = () =&gt; {
+        root.style.setProperty(
+          &quot;--viz-carousel-picker-height&quot;,
+          `${picker.open ? options.offsetHeight : 0}px`,
+        );
+      };
+      picker.addEventListener(&quot;toggle&quot;, sizePicker);
+      window.addEventListener(&quot;resize&quot;, sizePicker);
+      document.addEventListener(&quot;pointerdown&quot;, dismiss);
+      document.addEventListener(&quot;pointerup&quot;, endPointerSelection);
+      document.addEventListener(&quot;pointercancel&quot;, endPointerSelection);
+      window.addEventListener(&quot;blur&quot;, endPointerSelection);
+      window.addEventListener(
+        &quot;pagehide&quot;,
+        () =&gt; {
+          document.removeEventListener(&quot;pointerdown&quot;, dismiss);
+          document.removeEventListener(&quot;pointerup&quot;, endPointerSelection);
+          document.removeEventListener(&quot;pointercancel&quot;, endPointerSelection);
+          window.removeEventListener(&quot;blur&quot;, endPointerSelection);
+          window.removeEventListener(&quot;resize&quot;, sizePicker);
+        },
+        { once: true },
+      );
+      root.append(controls, status);
+      select(0);
+    }
+  })();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-lucide&quot; async src=&quot;https://unpkg.com/lucide@1.17.0/dist/umd/lucide.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  const initialize = () =&gt; {
+    globalThis.lucide?.createIcons({ attrs: { width: 16, height: 16 } });
+  };
+  if (globalThis.lucide != null) {
+    initialize();
+    return;
+  }
+  document
+    .getElementById(&quot;codex-visualization-lucide&quot;)
+    ?.addEventListener(&quot;load&quot;, initialize, { once: true });
+})();
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+
+<script>(() => {
+  const frame = document.getElementById("codex-visualization");
+  if (!(frame instanceof HTMLIFrameElement)) {
+    return;
+  }
+  const isShare = document.documentElement.classList.contains(
+    "visualization-share-root",
+  );
+  let viewportHeight = globalThis.innerHeight;
+  let sizeFingerprint = null;
+  let sizeWriteTimeout;
+  let lastSize = null;
+  let pendingSize = null;
+  const storageKey = `codex:visualization-widget-state-v2:${JSON.stringify([
+    globalThis.location.pathname,
+    globalThis.location.search,
+  ])}`;
+  const sizeStorageKey = `${storageKey}:share-size-v1`;
+  const parseState = (serializedState) => {
+    if (
+      typeof serializedState !== "string" ||
+      new TextEncoder().encode(serializedState).length > 16 * 1024
+    ) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    /** @type {unknown} */
+    const state = JSON.parse(serializedState);
+    if (
+      state == null ||
+      typeof state !== "object" ||
+      Array.isArray(state) ||
+      ("imageIds" in state &&
+        (!Array.isArray(state.imageIds) || state.imageIds.length > 0))
+    ) {
+      throw new TypeError("Widget state must be a JSON object");
+    }
+    const storedState = { modelContent: null, privateContent: null, ...state };
+    const canonicalState = JSON.stringify(
+      storedState,
+      (_key, /** @type {unknown} */ value) => {
+        if (typeof value === "number" && !Number.isFinite(value)) {
+          throw new TypeError("Widget state must contain finite numbers");
+        }
+        return value;
+      },
+    );
+    if (new TextEncoder().encode(canonicalState).length > 16 * 1024) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    return storedState;
+  };
+  let storage = null;
+  let state = null;
+  try {
+    const localStorage = globalThis.localStorage;
+    const probeKey = `${storageKey}:probe`;
+    localStorage.setItem(probeKey, "1");
+    localStorage.removeItem(probeKey);
+    storage = localStorage;
+    const savedState = storage.getItem(storageKey);
+    if (savedState != null) {
+      try {
+        state = parseState(savedState);
+      } catch {
+        // Invalid saved state does not disable future writes.
+      }
+    }
+  } catch {
+    storage = null;
+  }
+  const persistSize = () => {
+    globalThis.clearTimeout(sizeWriteTimeout);
+    if (pendingSize == null) {
+      return;
+    }
+    try {
+      storage?.setItem(sizeStorageKey, pendingSize);
+    } catch {
+      // A denied or full cache must not affect the visualization.
+    }
+    pendingSize = null;
+  };
+  if (isShare) {
+    globalThis.addEventListener("pagehide", persistSize);
+  }
+  const initialGlobals = {
+    widgetState: state,
+    statePersistence: storage == null ? "none" : "local",
+  };
+
+  const channel = new MessageChannel();
+  channel.port1.addEventListener("message", (event) => {
+    const data = event.data;
+    if (typeof data !== "object" || data == null) {
+      return;
+    }
+    if (data.type === "widget-state-write") {
+      if (!Number.isSafeInteger(data.id) || data.id <= 0) {
+        return;
+      }
+      let ok = false;
+      try {
+        if (storage != null) {
+          const state = parseState(data.state);
+          storage.setItem(storageKey, JSON.stringify(state));
+          ok = true;
+        }
+      } catch {
+        // Storage denial, quota limits, and invalid state return a failed receipt.
+      }
+      channel.port1.postMessage({
+        type: "widget-state-result",
+        id: data.id,
+        ok,
+      });
+      return;
+    }
+    if (data.type === "height") {
+      const height = data.height;
+      if (
+        typeof height !== "number" ||
+        !Number.isFinite(height) ||
+        height < 0
+      ) {
+        return;
+      }
+      if (height <= 10_000) {
+        const width = isShare && storage != null ? frame.clientWidth : null;
+        frame.style.height = Math.ceil(height) + "px";
+        if (isShare && storage != null) {
+          const size = JSON.stringify({
+            fingerprint: sizeFingerprint,
+            width,
+            viewportHeight: globalThis.innerHeight,
+            dark: globalThis.matchMedia("(prefers-color-scheme: dark)").matches,
+            scale: globalThis.devicePixelRatio,
+            height: Math.ceil(height),
+          });
+          if (size !== lastSize) {
+            lastSize = size;
+            pendingSize = size;
+            globalThis.clearTimeout(sizeWriteTimeout);
+            sizeWriteTimeout = globalThis.setTimeout(persistSize, 100);
+          }
+        }
+      }
+      if (isShare) {
+        // Keep unusually tall content accessible without accepting an unbounded height.
+        if (height > 10_000 && Number.parseFloat(frame.style.height) === 0) {
+          frame.style.removeProperty("height");
+        }
+        frame.scrolling = height > 10_000 ? "auto" : "no";
+        document.documentElement.classList.add("visualization-share-ready");
+      }
+      return;
+    }
+    if (data.type === "scroll-to") {
+      const top = data.top;
+      if (
+        typeof top === "number" &&
+        Number.isFinite(top) &&
+        top >= 0 &&
+        globalThis.navigator.userActivation?.isActive === true
+      ) {
+        globalThis.scrollTo({
+          top: Math.ceil(
+            globalThis.scrollY + frame.getBoundingClientRect().top + top,
+          ),
+        });
+      }
+      return;
+    }
+    if (data.type === "open-external") {
+      const rawHref = data.href;
+      if (typeof rawHref !== "string") {
+        return;
+      }
+      let href;
+      try {
+        const url = new URL(rawHref, document.baseURI);
+        if (url.protocol !== "https:") {
+          return;
+        }
+        href = url.href;
+      } catch {
+        return;
+      }
+      if (globalThis.navigator.userActivation?.isActive === true) {
+        const anchor = document.createElement("a");
+        anchor.href = href;
+        anchor.rel = "noopener noreferrer";
+        anchor.target = "_blank";
+        document.body.appendChild(anchor);
+        anchor.click();
+        anchor.remove();
+      }
+      return;
+    }
+    if (data.type === "follow-up") {
+      const prompt = data.prompt;
+      if (
+        typeof prompt !== "string" ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      const title = data.title;
+      globalThis.prompt(typeof title === "string" ? title : prompt, prompt);
+    }
+  });
+  channel.port1.start();
+  const srcdoc = frame.dataset.srcdoc;
+  if (srcdoc == null) {
+    return;
+  }
+  globalThis.addEventListener("resize", () => {
+    const height = Number.parseFloat(frame.style.height);
+    if (!isShare && (!Number.isFinite(height) || height <= viewportHeight)) {
+      frame.style.removeProperty("height");
+    }
+    viewportHeight = globalThis.innerHeight;
+    channel.port1.postMessage({ type: "measure" });
+  });
+  frame.addEventListener(
+    "load",
+    () => {
+      frame.contentWindow?.postMessage(
+        { type: "codex-visualization-initialize" },
+        "*",
+        [channel.port2],
+      );
+    },
+    { once: true },
+  );
+  // Match the trusted bootstrap element, not the same text in an authored title.
+  const frameHtml = srcdoc.replace(
+    '<script type="application/json" id="codex-visualization-widget-state">__CODEX_VISUALIZATION_WIDGET_STATE__<\/script>',
+    () =>
+      '<script type="application/json" id="codex-visualization-widget-state">' +
+      JSON.stringify(initialGlobals).replaceAll("<", "\\u003c") +
+      "<\/script>",
+  );
+  if (isShare && storage != null) {
+    // Fingerprint the rendered document, including restored widget state, without
+    // storing its content. This is a layout cache, not a security identity.
+    let hash = 5381;
+    for (let index = 0; index < frameHtml.length; index += 1) {
+      hash = (hash * 33 + frameHtml.charCodeAt(index)) % 4_294_967_296;
+    }
+    sizeFingerprint = hash.toString(36);
+    try {
+      const size = JSON.parse(storage.getItem(sizeStorageKey) ?? "null");
+      if (
+        size?.fingerprint === sizeFingerprint &&
+        size.width === frame.clientWidth &&
+        size.viewportHeight === globalThis.innerHeight &&
+        size.dark ===
+          globalThis.matchMedia("(prefers-color-scheme: dark)").matches &&
+        size.scale === globalThis.devicePixelRatio &&
+        typeof size.height === "number" &&
+        Number.isFinite(size.height) &&
+        size.height >= 0 &&
+        size.height <= 10_000
+      ) {
+        frame.style.height = size.height + "px";
+      }
+    } catch {
+      // Ignore missing or invalid cache entries and measure the live frame.
+    }
+  }
+  frame.srcdoc = frameHtml;
+  delete frame.dataset.srcdoc;
+})();
+</script>
+</body>
+</html>

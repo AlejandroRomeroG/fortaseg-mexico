@@ -1,0 +1,305 @@
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+                                                                      check
+                                                                     <char>
+ 1:                                                       dated_plan_exists
+ 2:                                           withdrawal_annual_source_keys
+ 3:                                             withdrawal_six_outcome_grid
+ 4:                                                  withdrawal_five_models
+ 5:                                                 withdrawal_fixed_config
+ 6:                                                      withdrawal_sources
+ 7:                                             withdrawal_fixed_assignment
+ 8:                                        security_log_sample_and_contrast
+ 9:                                            security_log_scale_and_order
+10:                                          security_log_tail_prior_bounds
+11:                                             security_log_support_states
+12:                                     security_log_external_drift_anchors
+13:                                         security_pc_sample_and_contrast
+14:                                             security_pc_scale_and_order
+15:                                           security_pc_tail_prior_bounds
+16:                                              security_pc_support_states
+17:                                      security_pc_external_drift_anchors
+18:                                      inegi_homicide_sample_and_contrast
+19:                                          inegi_homicide_scale_and_order
+20:                                        inegi_homicide_tail_prior_bounds
+21:                                           inegi_homicide_support_states
+22:                                   inegi_homicide_external_drift_anchors
+23:                                     sesnsp_homicide_sample_and_contrast
+24:                                         sesnsp_homicide_scale_and_order
+25:                                       sesnsp_homicide_tail_prior_bounds
+26:                                          sesnsp_homicide_support_states
+27:                                  sesnsp_homicide_external_drift_anchors
+28:                                         total_crime_sample_and_contrast
+29:                                             total_crime_scale_and_order
+30:                                           total_crime_tail_prior_bounds
+31:                                              total_crime_support_states
+32:                                      total_crime_external_drift_anchors
+33:                                        narcomenudeo_sample_and_contrast
+34:                                            narcomenudeo_scale_and_order
+35:                                          narcomenudeo_tail_prior_bounds
+36:                                             narcomenudeo_support_states
+37:                                     narcomenudeo_external_drift_anchors
+38:                                       withdrawal_chain_plan_cardinality
+39:                                                 withdrawal_summary_keys
+40:              withdrawal_inegi_homicide_iid_matched_sample_and_signature
+41:                  withdrawal_inegi_homicide_iid_matched_extension_policy
+42:                  withdrawal_inegi_homicide_iid_matched_attempt0_request
+43:                    withdrawal_inegi_homicide_iid_matched_attempt0_draws
+44:        withdrawal_inegi_homicide_iid_matched_attempt0_parameter_domains
+45:  withdrawal_inegi_homicide_iid_matched_attempt0_convergence_diagnostics
+46:                     withdrawal_inegi_homicide_iid_matched_attempt0_gate
+47:               withdrawal_inegi_homicide_iid_matched_final_draw_identity
+48:                      withdrawal_inegi_homicide_iid_matched_final_status
+49:                    withdrawal_inegi_homicide_iid_matched_summary_status
+50:  withdrawal_inegi_homicide_iid_matched_posterior_summary_original_units
+51:              withdrawal_inegi_homicide_iid_matched_fixed_bias_scenarios
+52:       withdrawal_inegi_homicide_iid_matched_posterior_predictive_checks
+53:             withdrawal_inegi_homicide_state_re_0_5_sample_and_signature
+54:                 withdrawal_inegi_homicide_state_re_0_5_extension_policy
+55:                 withdrawal_inegi_homicide_state_re_0_5_attempt0_request
+56:                   withdrawal_inegi_homicide_state_re_0_5_attempt0_draws
+57:       withdrawal_inegi_homicide_state_re_0_5_attempt0_parameter_domains
+58: withdrawal_inegi_homicide_state_re_0_5_attempt0_convergence_diagnostics
+59:                    withdrawal_inegi_homicide_state_re_0_5_attempt0_gate
+60:              withdrawal_inegi_homicide_state_re_0_5_final_draw_identity
+61:                     withdrawal_inegi_homicide_state_re_0_5_final_status
+62:               withdrawal_inegi_homicide_state_re_1_sample_and_signature
+63:                   withdrawal_inegi_homicide_state_re_1_extension_policy
+64:                   withdrawal_inegi_homicide_state_re_1_attempt0_request
+65:                     withdrawal_inegi_homicide_state_re_1_attempt0_draws
+66:         withdrawal_inegi_homicide_state_re_1_attempt0_parameter_domains
+67:   withdrawal_inegi_homicide_state_re_1_attempt0_convergence_diagnostics
+68:                      withdrawal_inegi_homicide_state_re_1_attempt0_gate
+69:                withdrawal_inegi_homicide_state_re_1_final_draw_identity
+70:                       withdrawal_inegi_homicide_state_re_1_final_status
+                                                                      check
+                                                                     <char>
+    passed
+    <lgcl>
+ 1:   TRUE
+ 2:   TRUE
+ 3:   TRUE
+ 4:   TRUE
+ 5:   TRUE
+ 6:   TRUE
+ 7:   TRUE
+ 8:   TRUE
+ 9:   TRUE
+10:   TRUE
+11:   TRUE
+12:   TRUE
+13:   TRUE
+14:   TRUE
+15:   TRUE
+16:   TRUE
+17:   TRUE
+18:   TRUE
+19:   TRUE
+20:   TRUE
+21:   TRUE
+22:   TRUE
+23:   TRUE
+24:   TRUE
+25:   TRUE
+26:   TRUE
+27:   TRUE
+28:   TRUE
+29:   TRUE
+30:   TRUE
+31:   TRUE
+32:   TRUE
+33:   TRUE
+34:   TRUE
+35:   TRUE
+36:   TRUE
+37:   TRUE
+38:   TRUE
+39:   TRUE
+40:   TRUE
+41:   TRUE
+42:   TRUE
+43:   TRUE
+44:   TRUE
+45:   TRUE
+46:   TRUE
+47:   TRUE
+48:   TRUE
+49:   TRUE
+50:   TRUE
+51:   TRUE
+52:   TRUE
+53:   TRUE
+54:   TRUE
+55:   TRUE
+56:   TRUE
+57:   TRUE
+58:   TRUE
+59:   TRUE
+60:   TRUE
+61:   TRUE
+62:   TRUE
+63:   TRUE
+64:   TRUE
+65:   TRUE
+66:   TRUE
+67:   TRUE
+68:   TRUE
+69:   TRUE
+70:   TRUE
+    passed
+    <lgcl>
+                                                                                                     detail
+                                                                                                     <char>
+ 1:                                                               Common plan required before either pilot.
+ 2:                                 Annual source checked independently before constructing paired changes.
+ 3:                                  All municipalities retained in the sample audit, including exclusions.
+ 4:                           Reference plus both RE scales and both IID references; no selective omission.
+ 5:                     Fixed c and reduced-form target; three attempts total and frozen convergence gates.
+ 6:                        Prepared sources/model texts and pre-estimation plan agree with recorded hashes.
+ 7:                                Year-repeated assignment reduced to a single fixed row per municipality.
+ 8:                                   Independent four-column matrix contrast and missing/domain selection.
+ 9:              Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+10:                Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+11:           Municipalities counted once; state indices preserve geographic groups and special recipients.
+12:         Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+13:                                   Independent four-column matrix contrast and missing/domain selection.
+14:              Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+15:                Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+16:           Municipalities counted once; state indices preserve geographic groups and special recipients.
+17:         Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+18:                                   Independent four-column matrix contrast and missing/domain selection.
+19:              Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+20:                Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+21:           Municipalities counted once; state indices preserve geographic groups and special recipients.
+22:         Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+23:                                   Independent four-column matrix contrast and missing/domain selection.
+24:              Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+25:                Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+26:           Municipalities counted once; state indices preserve geographic groups and special recipients.
+27:         Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+28:                                   Independent four-column matrix contrast and missing/domain selection.
+29:              Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+30:                Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+31:           Municipalities counted once; state indices preserve geographic groups and special recipients.
+32:         Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+33:                                   Independent four-column matrix contrast and missing/domain selection.
+34:              Stored centered/scaled outcome inverts to exact original contrast, with no log-after-mean.
+35:                Author transition limits reconstructed from empirical quantiles and adjacent score gaps.
+36:           Municipalities counted once; state indices preserve geographic groups and special recipients.
+37:         Independent differencing matrix and preperiod normal simulation; external scenario anchor only.
+38:                     30 models times 3 possible attempts times 4 chains, fixed before posterior results.
+39:                                          Summary model/outcome keys are unique; no duplicate reporting.
+40:                      Every sensitivity uses the same outcome sample and frozen current model signature.
+41:                  No attempt follows convergence; maximum three attempts, prescribed doubled iterations.
+42:            Data, units, four distinct seeds, state membership and RE prior scale independently checked.
+43:            Every attempt preserves four finite chains and the exact reduced-form jump/noise identities.
+44:                 Tail transition bounds, positive noise scales and beta precision attenuation respected.
+45:          Direct rank/folded Rhat and bulk/tail ESS for jump, transitions, noise and every state effect.
+46:                        Adaptation and all required parameters, not just the jump, determine acceptance.
+47:                                          Final retained draws exactly match the archived final attempt.
+48:                         Nonconvergence is a result of the fixed diagnostics, not silently reclassified.
+49:                                   Public summary retains the exact sample and convergence/error status.
+50:   Intercept-difference draws times original SD reproduce all credible intervals and sign probabilities.
+51: Both external anchors and every predeclared signed magnitude implement psi=delta-B without inferring B.
+52:              Independent matrix likelihood, state effects and seeds reproduce bins, tails and RMSE PPC.
+53:                      Every sensitivity uses the same outcome sample and frozen current model signature.
+54:                  No attempt follows convergence; maximum three attempts, prescribed doubled iterations.
+55:            Data, units, four distinct seeds, state membership and RE prior scale independently checked.
+56:            Every attempt preserves four finite chains and the exact reduced-form jump/noise identities.
+57:                 Tail transition bounds, positive noise scales and beta precision attenuation respected.
+58:          Direct rank/folded Rhat and bulk/tail ESS for jump, transitions, noise and every state effect.
+59:                        Adaptation and all required parameters, not just the jump, determine acceptance.
+60:                                          Final retained draws exactly match the archived final attempt.
+61:                         Nonconvergence is a result of the fixed diagnostics, not silently reclassified.
+62:                      Every sensitivity uses the same outcome sample and frozen current model signature.
+63:                  No attempt follows convergence; maximum three attempts, prescribed doubled iterations.
+64:            Data, units, four distinct seeds, state membership and RE prior scale independently checked.
+65:            Every attempt preserves four finite chains and the exact reduced-form jump/noise identities.
+66:                 Tail transition bounds, positive noise scales and beta precision attenuation respected.
+67:          Direct rank/folded Rhat and bulk/tail ESS for jump, transitions, noise and every state effect.
+68:                        Adaptation and all required parameters, not just the jump, determine acceptance.
+69:                                          Final retained draws exactly match the archived final attempt.
+70:                         Nonconvergence is a result of the fixed diagnostics, not silently reclassified.
+                                                                                                     detail
+                                                                                                     <char>
+        stage      scope
+       <char>     <char>
+ 1: available withdrawal
+ 2: available withdrawal
+ 3: available withdrawal
+ 4: available withdrawal
+ 5: available withdrawal
+ 6: available withdrawal
+ 7: available withdrawal
+ 8: available withdrawal
+ 9: available withdrawal
+10: available withdrawal
+11: available withdrawal
+12: available withdrawal
+13: available withdrawal
+14: available withdrawal
+15: available withdrawal
+16: available withdrawal
+17: available withdrawal
+18: available withdrawal
+19: available withdrawal
+20: available withdrawal
+21: available withdrawal
+22: available withdrawal
+23: available withdrawal
+24: available withdrawal
+25: available withdrawal
+26: available withdrawal
+27: available withdrawal
+28: available withdrawal
+29: available withdrawal
+30: available withdrawal
+31: available withdrawal
+32: available withdrawal
+33: available withdrawal
+34: available withdrawal
+35: available withdrawal
+36: available withdrawal
+37: available withdrawal
+38: available withdrawal
+39: available withdrawal
+40: available withdrawal
+41: available withdrawal
+42: available withdrawal
+43: available withdrawal
+44: available withdrawal
+45: available withdrawal
+46: available withdrawal
+47: available withdrawal
+48: available withdrawal
+49: available withdrawal
+50: available withdrawal
+51: available withdrawal
+52: available withdrawal
+53: available withdrawal
+54: available withdrawal
+55: available withdrawal
+56: available withdrawal
+57: available withdrawal
+58: available withdrawal
+59: available withdrawal
+60: available withdrawal
+61: available withdrawal
+62: available withdrawal
+63: available withdrawal
+64: available withdrawal
+65: available withdrawal
+66: available withdrawal
+67: available withdrawal
+68: available withdrawal
+69: available withdrawal
+70: available withdrawal
+        stage      scope
+       <char>     <char>
+
+70/70 checks passed; stage=available; scope=withdrawal.

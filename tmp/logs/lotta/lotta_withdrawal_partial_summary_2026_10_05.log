@@ -1,0 +1,39 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: jsonlite
+Loading required package: rjags
+Loading required package: coda
+Linked to JAGS 4.3.2
+Loaded modules: basemod,bugs
+Loading required package: posterior
+This is posterior version 1.7.0
+
+Attaching package: ‘posterior’
+
+The following objects are masked from ‘package:stats’:
+
+    mad, sd, var
+
+The following objects are masked from ‘package:base’:
+
+    %in%, match
+
+Wrote models/lotta_withdrawal_estimates (1 rows, 24 cols)
+Wrote models/lotta_withdrawal_diagnostics (17 rows, 12 cols)
+Wrote models/lotta_withdrawal_attempts (1 rows, 17 cols)
+Wrote models/lotta_withdrawal_drift_scenarios (14 rows, 17 cols)
+Wrote models/lotta_withdrawal_ppc (13 rows, 15 cols)
+Summarized 1 of 30 fixed models; all statuses and scenarios retained.
+       outcome_id    model_id    status    median cri95_low cri95_high
+           <char>      <char>    <char>     <num>     <num>      <num>
+1: inegi_homicide iid_matched converged -9.325208 -20.00925   1.715931
+   cri_family_low cri_family_high probability_positive
+            <num>           <num>                <num>
+1:      -23.36557        5.707276             0.048675

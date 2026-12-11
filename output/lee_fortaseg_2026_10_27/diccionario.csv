@@ -1,0 +1,18 @@
+variable,definicion
+cvegeo,Clave INEGI de cinco caracteres. Importar como texto para conservar ceros iniciales.
+entidad,Nombre en el catálogo del panel FORTASEG.
+municipio,Nombre en el catálogo del panel FORTASEG.
+anio,Año calendario. Las asignaciones proceden exclusivamente del panel 2016–2020.
+asignacion_mxn_nominales,Asignación FORTASEG en pesos nominales. En 2016 suma componentes principal y complementario. Cero: sin asignación en el padrón integrado. NA en eventos fuera de 2016–2020: no hay dato de asignación en este insumo.
+beneficiario_2016_2020,1 si tuvo asignación positiva al menos un año de 2016–2020.
+asignado_2020,1 si tuvo asignación positiva en 2020.
+grupo_fortaseg,"asignado_2020; beneficiario_anterior (2016–2019, pero no 2020); nunca_asignado_2016_2020."
+lee_ataques_registrados,"Registros de ataques fatales y atentados no fatales a alcaldes en funciones, lista descriptiva principal. Incluye Acayucan 2020 con conflicto de clasificación."
+lee_asesinatos_registrados,Registros fatales de la definición principal.
+lee_atentados_registrados,Registros no fatales de la definición principal.
+lee_ataques_sin_discrepancia_tipo,Sensibilidad: excluye el evento cuya clasificación contradice main_data. No constituye una corrección del original.
+lee_eventos_tipo_discrepante,Número de ataques con attack_type distinto al retenido en main_data. Acayucan 2020 aparece dos veces en la lista (tipos 2 y 3); main_data conserva tipo 3.
+lee_ataques_lista_ampliada,"Misma regla aplicada a _morecases.xlsx. Incluye casos adicionales de intención incierta, según README del autor. Definición distinta."
+lee_ataques_en_main,Conteo utilizando target_type/attack_type/attack_success de main_data. Puede perder ataques repetidos dentro de una celda y cambiar tipos.
+lee_fila_panel,1 si la clave municipio-año tiene una fila en main_data. No certifica observación completa de covariables ni exhaustividad del registro de violencia.
+lee_sample_original,"Bandera sample del archivo original, sin aplicar filtros posteriores de las regresiones; NA si falta bandera o fila. No se usa para delimitar el cruce."

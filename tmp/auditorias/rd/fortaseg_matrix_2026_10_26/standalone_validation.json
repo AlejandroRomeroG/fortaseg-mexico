@@ -1,0 +1,35 @@
+{
+  "source": "/Users/ale_romero/.codex/visualizations/2026/09/09/01a0875d-7c0c-7eb2-b3c2-9de561483adc/fortaseg-municipios-anios.html",
+  "source_sha256": "55590973d7a2f9336a24e781c1da71927fc74953acd8e11ea3ef1fcb92607b9e",
+  "export": "/Users/ale_romero/Downloads/DesapariciónFORTASEG/output/coauthor_2026_10_26/fortaseg-municipios-anios.html",
+  "export_sha256": "ddee8db8e5a4f78b2a38a943c95d84ee2733edb728c27aad93752431e361b174",
+  "inline_source_unchanged": true,
+  "entire_fragment_preserved": true,
+  "municipalities": 370,
+  "cells": 1850,
+  "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020
+  ],
+  "annual_counts": [
+    308,
+    300,
+    300,
+    252,
+    286
+  ],
+  "browser_qa": {
+    "browser": "Microsoft Edge",
+    "method": "Loopback preview of exact exported bytes; direct file navigation unavailable to browser tool",
+    "rendered_cells": 1850,
+    "positive_selection": "Aguascalientes, Aguascalientes · 2016 · $68,755,827.00 · Asignación publicada",
+    "zero_selection": "Calvillo, Aguascalientes · 2016 · $0.00 · Sin asignación en el padrón anual",
+    "computed_font": "system sans-serif",
+    "theme_variables_resolved": true,
+    "screenshot": "tmp/fortaseg_matrix_2026_10_26/standalone-edge.jpg"
+  },
+  "export_helper": "/Users/ale_romero/.codex/plugins/cache/openai-bundled/visualize/1.0.55/skills/visualize/scripts/render.py"
+}

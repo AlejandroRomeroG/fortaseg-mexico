@@ -1,0 +1,64 @@
+FORTASEG y Votar entre Balas: resultados exploratorios
+Fecha local: 26 de octubre de 2026.
+
+Ventana principal: 2018–2024. Previo: 2018–2020. Posterior: 2021–2024. 2017 y 2026 excluidos.
+Se cuenta cada evento una vez dentro de cada resultado, según el municipio de ocurrencia del ataque.
+Un cero es ausencia de registro coincidente bajo un supuesto de cobertura, no ausencia verificada de violencia.
+La metodología recibida documenta reconstrucción retrospectiva para los primeros años y captura mensual desde 2022.
+
+Muestra común de CGBS, Wooldridge y DiD binario: 1,970 municipios; 258 asignados en 2020 y 1,712 nunca asignados.
+Se excluyen CDMX, los 84 beneficiarios anteriores sin asignación 2020 y los casos sin exposición/covariables 2015 completas.
+Los modelos condicionales usan log población, marginación normalizada y log(1 + ingreso real por habitante) de 2015, interactuados con año.
+No se controla por gasto, ingreso o capacidades posteriores a 2021. No se cambia la muestra según el resultado.
+RD: 2,441 municipios con score 2020 observado fuera de CDMX; sin seleccionar por asignación ni por ocurrencia de eventos.
+
+RESULTADOS DE REFERENCIA (eventos registrados por municipio-año)
+
+Ataques graves a alcaldes: categoría principal
+Wooldridge: 0.004348; IC95% [-0.001808, 0.010503]; p declarado=0.4768; Holm entre 12 referencias=1.0000.
+CGBS/CCK: 0.001597; IC95% [-0.001750, 0.004944]; p declarado=0.3496; Holm entre 12 referencias=1.0000.
+RD local: -0.005230; IC95% [-0.016313, 0.005852]; p declarado=0.3550; Holm entre 12 referencias=1.0000.
+
+Asesinatos de alcaldes: categoría principal
+Wooldridge: 0.003547; IC95% [-0.001262, 0.008356]; p declarado=0.4677; Holm entre 12 referencias=1.0000.
+CGBS/CCK: 0.000243; IC95% [-0.001446, 0.001932]; p declarado=0.7776; Holm entre 12 referencias=1.0000.
+RD local: -0.005230; IC95% [-0.016313, 0.005852]; p declarado=0.3550; Holm entre 12 referencias=1.0000.
+
+Todos los eventos político-criminales
+Wooldridge: 0.338146; IC95% [0.121221, 0.555071]; p declarado=0.0077; Holm entre 12 referencias=0.0847.
+CGBS/CCK: 0.515153; IC95% [0.346828, 0.683479]; p declarado=1.99e-09; Holm entre 12 referencias=2.39e-08.
+RD local: -0.326494; IC95% [-0.927021, 0.274033]; p declarado=0.2866; Holm entre 12 referencias=1.0000.
+
+Ataques graves a alcaldes: cualquier categoría
+Wooldridge: 0.001330; IC95% [-0.001905, 0.004564]; p declarado=0.3654; Holm entre 12 referencias=1.0000.
+CGBS/CCK: 0.000208; IC95% [-0.004267, 0.004683]; p declarado=0.9274; Holm entre 12 referencias=1.0000.
+RD local: -0.005230; IC95% [-0.016313, 0.005852]; p declarado=0.3550; Holm entre 12 referencias=1.0000.
+
+INTERPRETACIÓN Y LÍMITES
+Los resultados estrechos de alcaldes no ofrecen evidencia concluyente de un cambio asociado con la retirada. Su escasez limita fuertemente la información.
+Entre los 258 asignados retenidos hay sólo 2 eventos graves contra alcaldes y 0 asesinatos de alcaldes en toda la ventana 2018–2024, bajo el filtro principal del coautor.
+El único asesinato registrado en un asignado fuera de CDMX que queda fuera de esta muestra corresponde a Tepeaca en 2018, sin intensidad fiscal observada. La pérdida de eventos por exclusiones se documenta en event_sample_attrition.csv.
+Al interpretar literalmente algunos puntos de los modelos lineales para eventos raros como efectos medios, la media contrafactual implícita sería negativa. Es una advertencia de escala y extrapolación, no una prueba formal que rechace tendencias paralelas; véase count_scale_diagnostics.csv.
+El agregado amplio del registro presenta un aumento diferencial en CGBS y en el contraste condicional de Wooldridge. No debe confundirse con ataques a alcaldes.
+En Wooldridge, el p bootstrap del agregado amplio es 0.0077, Holm entre cuatro resultados es 0.0308 y Holm entre las doce referencias es 0.0847.
+CGBS es incondicional y usa incertidumbre basada en IF municipal; no incorpora estado-año. No transforma la focalización o el cambio de captura en asignación exógena.
+El RD de referencia para el agregado amplio tiene un intervalo que incluye cero. Los resultados de alcaldes en h=30 mil tienen sólo un municipio con evento debajo y ninguno encima.
+Los diagnósticos de tendencias medias previas y los perfiles completos se guardan para cada especificación aplicable. Su no rechazo no demuestra validez causal, especialmente con tres años previos y eventos raros.
+PPML: el agregado amplio converge, pero pierde municipios y observaciones sin eventos. Los ajustes estrechos de alcaldes no convergen o están separados; sus coeficientes numéricos no se entregan como estimaciones inferenciales.
+Los ciclos electorales, la captura diferencial, la focalización y las políticas concurrentes impiden atribuir automáticamente estas diferencias a FORTASEG.
+
+INFERENCIA Y REPRODUCCIÓN
+OLS: clustering estatal CRV1, t con G−1 grados de libertad y p bootstrap restringido Webb con 9,999 réplicas para contrastes resumen.
+Los IC de OLS son t por estado, no intervalos invertidos del bootstrap. CGBS y RD conservan sus propios IC. Todos los IC de las figuras son puntuales, sin ajuste simultáneo.
+Holm se entrega por bloques de cuatro resultados, para doce referencias y para toda la familia de contrastes resumen. No se selecciona una especificación por p.
+2025 figura sólo en la sensibilidad binaria 2018–2025 y en las cuentas descriptivas separadas. Su presencia en el CSV no certifica una captura homogénea con todos los años anteriores.
+Plan: Datos/metadata/veb_fortaseg_model_extension_plan_2026_10_26.md. Es una extensión exploratoria fijada antes de estas estimaciones, no un prerregistro.
+1. Rscript Codigo/03_build_panel/80_veb_fortaseg_exploratory_inputs.R
+2. Rscript Codigo/04_analysis/81_veb_fortaseg_exploratory_models.R --outcome=mayor_attacks
+   Repetir con mayor_murders, all_political_events y mayor_attacks_any_category.
+3. Rscript Codigo/04_analysis/81_veb_fortaseg_exploratory_models.R --summarize
+4. Ejecutar Codigo/tests/13_validate_veb_fortaseg_extension.py con el Python del entorno de trabajo.
+5. Rscript Codigo/05_figures_tables/82_veb_fortaseg_exploratory_results.R
+Comprobaciones independientes: 272/272. Se concilian la agregación desde registros crudos, QR/CRV1, contrastes, draw accounting y Holm.
+Los SHA256 de las fuentes, insumos originales, salidas previas y manuscrito permanecen iguales. Validar cálculos no valida supuestos causales.
+

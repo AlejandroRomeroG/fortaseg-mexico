@@ -1,0 +1,48 @@
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage[round]{natbib}
+\usepackage[hyphens]{url}
+\usepackage{hyperref}
+\usepackage{microtype}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue
+}
+
+\title{The Disappearance of FORTASEG and Municipal Public Security Finance}
+\author{Preliminary empirical draft}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This draft studies the 2021 elimination of FORTASEG, an earmarked Mexican federal grant for municipal public security. Historical CONAPO projections recover its 100,000-inhabitant eligibility margin despite missing special-selection inputs. A difference-in-discontinuities design compares changes across this threshold, identifying a differential local withdrawal effect if the outcome discontinuity would otherwise remain stable under program continuation. For mean 2021--2022 versus 2019--2020 outcomes, the strongest reference signal is a decline of 8.97 SESNSP intentional homicides per 100,000 residents (nominal \(p=0.029\), six-outcome Holm \(p=0.173\)). Some secondary fuzzy ratios pass their six-outcome correction, but none survives adjustment over the reported specification search. Annual-discontinuity sensitivity intervals include zero for every outcome when annual counterfactual drift up to half its largest earlier change is allowed. Municipal-census data through reference year 2024 yield imprecise changes in exercised spending, staff, certification and training; no outcome survives the six-outcome adjustment. A separate national continuous-treatment DID comparison shows lower reported security spending and higher recorded retail-drug rates among recipients, but rejects parallel pretrends. The local design supplies a conditional identification strategy, while the current estimates, measurement limitations and sensitivity results leave the direction and magnitude of the withdrawal effect unresolved.
+\end{abstract}
+
+\input{sections/introduction}
+\input{sections/data}
+\input{sections/empirical_strategy}
+\input{sections/first_results}
+\input{sections/robustness}
+
+\bibliographystyle{apalike}
+\bibliography{references}
+
+\end{document}

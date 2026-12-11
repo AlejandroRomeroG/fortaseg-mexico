@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "municipios-anios",
+      "title": "Historia de asignaciones FORTASEG, municipio por año",
+      "queries": [
+        {
+          "id": "matriz-completa",
+          "source": {
+            "label": "Padrones públicos FORTASEG conciliados",
+            "files": [
+              {
+                "label": "output/coauthor_2026_10_26/fortaseg_assignments_2016_2020.csv"
+              },
+              {
+                "label": "Codigo/04_analysis/74_coauthor_ucdp_data_audit.R"
+              },
+              {
+                "label": "output/coauthor_2026_10_26/README.md"
+              }
+            ],
+            "metricDefinitions": [
+              {
+                "label": "Universo",
+                "definition": "Los 370 municipios con alguna asignación positiva en 2016–2020, incluidas 16 alcaldías de CDMX. Cada fila tiene los cinco años."
+              },
+              {
+                "label": "Monto",
+                "definition": "Asignación nominal en pesos mexicanos; cada celda muestra millones redondeados y permite consultar el importe exacto. Una escala común de color se mantiene entre años."
+              }
+            ],
+            "filters": [
+              "Al menos una asignación positiva durante 2016–2020.",
+              "Todos los estados, incluida Ciudad de México."
+            ],
+            "caveats": [
+              "La asignación administrativa no acredita efectivo recibido ni gasto ejercido.",
+              "En 2016 se suman los componentes principal y complementario; este último se vincula a compromisos pendientes SUBSEMUN de 2015.",
+              "En 2020 se utiliza el monto federal convenido.",
+              "Sin asignación significa ausencia en el padrón anual integrado, no un dato de gasto igual a cero."
+            ]
+          },
+          "columns": [
+            "year",
+            "municipalities",
+            "assigned",
+            "nominal_mxn"
+          ],
+          "rows": [
+            {
+              "year": 2016,
+              "municipalities": 370,
+              "assigned": 308,
+              "nominal_mxn": 5874397849.0
+            },
+            {
+              "year": 2017,
+              "municipalities": 370,
+              "assigned": 300,
+              "nominal_mxn": 4921700000.0
+            },
+            {
+              "year": 2018,
+              "municipalities": 370,
+              "assigned": 300,
+              "nominal_mxn": 4921700000.0
+            },
+            {
+              "year": 2019,
+              "municipalities": 370,
+              "assigned": 252,
+              "nominal_mxn": 3930824098.0
+            },
+            {
+              "year": 2020,
+              "municipalities": 370,
+              "assigned": 286,
+              "nominal_mxn": 3921700000.0
+            }
+          ],
+          "preview": {
+            "kind": "aggregate",
+            "note": "Resumen anual de las 1,850 celdas representadas para los 370 municipios."
+          },
+          "reportingPeriod": "2016–2020"
+        }
+      ]
+    }
+  ]
+}

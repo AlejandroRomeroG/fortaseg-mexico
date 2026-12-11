@@ -1,0 +1,661 @@
+cve_ent,state_name,cvegeo,municipality,year,listed,assigned,principal_2016,supplement_2016
+"02","Baja California","02001","Ensenada",2016,TRUE,TRUE,TRUE,FALSE
+"02","Baja California","02001","Ensenada",2017,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02001","Ensenada",2018,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02001","Ensenada",2019,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02001","Ensenada",2020,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02002","Mexicali",2016,TRUE,TRUE,TRUE,TRUE
+"02","Baja California","02002","Mexicali",2017,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02002","Mexicali",2018,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02002","Mexicali",2019,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02002","Mexicali",2020,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02003","Tecate",2016,TRUE,TRUE,TRUE,FALSE
+"02","Baja California","02003","Tecate",2017,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02003","Tecate",2018,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02003","Tecate",2019,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02003","Tecate",2020,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02004","Tijuana",2016,TRUE,TRUE,TRUE,FALSE
+"02","Baja California","02004","Tijuana",2017,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02004","Tijuana",2018,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02004","Tijuana",2019,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02004","Tijuana",2020,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02005","Playas de Rosarito",2016,TRUE,TRUE,TRUE,TRUE
+"02","Baja California","02005","Playas de Rosarito",2017,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02005","Playas de Rosarito",2018,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02005","Playas de Rosarito",2019,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02005","Playas de Rosarito",2020,TRUE,TRUE,FALSE,FALSE
+"02","Baja California","02006","San Quintín",2016,FALSE,FALSE,FALSE,FALSE
+"02","Baja California","02006","San Quintín",2017,FALSE,FALSE,FALSE,FALSE
+"02","Baja California","02006","San Quintín",2018,FALSE,FALSE,FALSE,FALSE
+"02","Baja California","02006","San Quintín",2019,FALSE,FALSE,FALSE,FALSE
+"02","Baja California","02006","San Quintín",2020,FALSE,FALSE,FALSE,FALSE
+"02","Baja California","02007","San Felipe",2016,FALSE,FALSE,FALSE,FALSE
+"02","Baja California","02007","San Felipe",2017,FALSE,FALSE,FALSE,FALSE
+"02","Baja California","02007","San Felipe",2018,FALSE,FALSE,FALSE,FALSE
+"02","Baja California","02007","San Felipe",2019,FALSE,FALSE,FALSE,FALSE
+"02","Baja California","02007","San Felipe",2020,FALSE,FALSE,FALSE,FALSE
+"03","Baja California Sur","03001","Comondú",2016,TRUE,TRUE,TRUE,TRUE
+"03","Baja California Sur","03001","Comondú",2017,TRUE,TRUE,FALSE,FALSE
+"03","Baja California Sur","03001","Comondú",2018,TRUE,TRUE,FALSE,FALSE
+"03","Baja California Sur","03001","Comondú",2019,FALSE,FALSE,FALSE,FALSE
+"03","Baja California Sur","03001","Comondú",2020,TRUE,TRUE,FALSE,FALSE
+"03","Baja California Sur","03002","Mulegé",2016,TRUE,TRUE,TRUE,TRUE
+"03","Baja California Sur","03002","Mulegé",2017,TRUE,TRUE,FALSE,FALSE
+"03","Baja California Sur","03002","Mulegé",2018,TRUE,TRUE,FALSE,FALSE
+"03","Baja California Sur","03002","Mulegé",2019,FALSE,FALSE,FALSE,FALSE
+"03","Baja California Sur","03002","Mulegé",2020,TRUE,TRUE,FALSE,FALSE
+"03","Baja California Sur","03003","La Paz",2016,TRUE,TRUE,TRUE,FALSE
+"03","Baja California Sur","03003","La Paz",2017,TRUE,TRUE,FALSE,FALSE
+"03","Baja California Sur","03003","La Paz",2018,TRUE,TRUE,FALSE,FALSE
+"03","Baja California Sur","03003","La Paz",2019,TRUE,TRUE,FALSE,FALSE
+"03","Baja California Sur","03003","La Paz",2020,TRUE,TRUE,FALSE,FALSE
+"03","Baja California Sur","03008","Los Cabos",2016,TRUE,TRUE,TRUE,FALSE
+"03","Baja California Sur","03008","Los Cabos",2017,TRUE,TRUE,FALSE,FALSE
+"03","Baja California Sur","03008","Los Cabos",2018,TRUE,TRUE,FALSE,FALSE
+"03","Baja California Sur","03008","Los Cabos",2019,TRUE,TRUE,FALSE,FALSE
+"03","Baja California Sur","03008","Los Cabos",2020,TRUE,TRUE,FALSE,FALSE
+"03","Baja California Sur","03009","Loreto",2016,FALSE,FALSE,FALSE,FALSE
+"03","Baja California Sur","03009","Loreto",2017,FALSE,FALSE,FALSE,FALSE
+"03","Baja California Sur","03009","Loreto",2018,FALSE,FALSE,FALSE,FALSE
+"03","Baja California Sur","03009","Loreto",2019,FALSE,FALSE,FALSE,FALSE
+"03","Baja California Sur","03009","Loreto",2020,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06001","Armería",2016,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06001","Armería",2017,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06001","Armería",2018,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06001","Armería",2019,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06001","Armería",2020,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06002","Colima",2016,TRUE,TRUE,TRUE,FALSE
+"06","Colima","06002","Colima",2017,TRUE,TRUE,FALSE,FALSE
+"06","Colima","06002","Colima",2018,TRUE,TRUE,FALSE,FALSE
+"06","Colima","06002","Colima",2019,TRUE,TRUE,FALSE,FALSE
+"06","Colima","06002","Colima",2020,TRUE,TRUE,FALSE,FALSE
+"06","Colima","06003","Comala",2016,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06003","Comala",2017,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06003","Comala",2018,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06003","Comala",2019,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06003","Comala",2020,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06004","Coquimatlán",2016,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06004","Coquimatlán",2017,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06004","Coquimatlán",2018,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06004","Coquimatlán",2019,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06004","Coquimatlán",2020,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06005","Cuauhtémoc",2016,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06005","Cuauhtémoc",2017,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06005","Cuauhtémoc",2018,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06005","Cuauhtémoc",2019,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06005","Cuauhtémoc",2020,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06006","Ixtlahuacán",2016,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06006","Ixtlahuacán",2017,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06006","Ixtlahuacán",2018,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06006","Ixtlahuacán",2019,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06006","Ixtlahuacán",2020,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06007","Manzanillo",2016,TRUE,TRUE,TRUE,FALSE
+"06","Colima","06007","Manzanillo",2017,TRUE,TRUE,FALSE,FALSE
+"06","Colima","06007","Manzanillo",2018,TRUE,TRUE,FALSE,FALSE
+"06","Colima","06007","Manzanillo",2019,TRUE,TRUE,FALSE,FALSE
+"06","Colima","06007","Manzanillo",2020,TRUE,TRUE,FALSE,FALSE
+"06","Colima","06008","Minatitlán",2016,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06008","Minatitlán",2017,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06008","Minatitlán",2018,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06008","Minatitlán",2019,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06008","Minatitlán",2020,FALSE,FALSE,FALSE,FALSE
+"06","Colima","06009","Tecomán",2016,TRUE,TRUE,TRUE,FALSE
+"06","Colima","06009","Tecomán",2017,TRUE,TRUE,FALSE,FALSE
+"06","Colima","06009","Tecomán",2018,TRUE,TRUE,FALSE,FALSE
+"06","Colima","06009","Tecomán",2019,TRUE,TRUE,FALSE,FALSE
+"06","Colima","06009","Tecomán",2020,TRUE,TRUE,FALSE,FALSE
+"06","Colima","06010","Villa de Álvarez",2016,TRUE,TRUE,TRUE,TRUE
+"06","Colima","06010","Villa de Álvarez",2017,TRUE,TRUE,FALSE,FALSE
+"06","Colima","06010","Villa de Álvarez",2018,TRUE,TRUE,FALSE,FALSE
+"06","Colima","06010","Villa de Álvarez",2019,TRUE,TRUE,FALSE,FALSE
+"06","Colima","06010","Villa de Álvarez",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09002","Azcapotzalco",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09002","Azcapotzalco",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09002","Azcapotzalco",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09002","Azcapotzalco",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09002","Azcapotzalco",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09003","Coyoacán",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09003","Coyoacán",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09003","Coyoacán",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09003","Coyoacán",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09003","Coyoacán",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09004","Cuajimalpa de Morelos",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09004","Cuajimalpa de Morelos",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09004","Cuajimalpa de Morelos",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09004","Cuajimalpa de Morelos",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09004","Cuajimalpa de Morelos",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09005","Gustavo A. Madero",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09005","Gustavo A. Madero",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09005","Gustavo A. Madero",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09005","Gustavo A. Madero",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09005","Gustavo A. Madero",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09006","Iztacalco",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09006","Iztacalco",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09006","Iztacalco",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09006","Iztacalco",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09006","Iztacalco",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09007","Iztapalapa",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09007","Iztapalapa",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09007","Iztapalapa",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09007","Iztapalapa",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09007","Iztapalapa",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09008","La Magdalena Contreras",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09008","La Magdalena Contreras",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09008","La Magdalena Contreras",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09008","La Magdalena Contreras",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09008","La Magdalena Contreras",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09009","Milpa Alta",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09009","Milpa Alta",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09009","Milpa Alta",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09009","Milpa Alta",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09009","Milpa Alta",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09010","Álvaro Obregón",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09010","Álvaro Obregón",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09010","Álvaro Obregón",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09010","Álvaro Obregón",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09010","Álvaro Obregón",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09011","Tláhuac",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09011","Tláhuac",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09011","Tláhuac",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09011","Tláhuac",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09011","Tláhuac",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09012","Tlalpan",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09012","Tlalpan",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09012","Tlalpan",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09012","Tlalpan",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09012","Tlalpan",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09013","Xochimilco",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09013","Xochimilco",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09013","Xochimilco",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09013","Xochimilco",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09013","Xochimilco",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09014","Benito Juárez",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09014","Benito Juárez",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09014","Benito Juárez",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09014","Benito Juárez",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09014","Benito Juárez",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09015","Cuauhtémoc",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09015","Cuauhtémoc",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09015","Cuauhtémoc",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09015","Cuauhtémoc",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09015","Cuauhtémoc",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09016","Miguel Hidalgo",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09016","Miguel Hidalgo",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09016","Miguel Hidalgo",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09016","Miguel Hidalgo",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09016","Miguel Hidalgo",2020,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09017","Venustiano Carranza",2016,TRUE,TRUE,TRUE,FALSE
+"09","Ciudad de México","09017","Venustiano Carranza",2017,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09017","Venustiano Carranza",2018,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09017","Venustiano Carranza",2019,TRUE,TRUE,FALSE,FALSE
+"09","Ciudad de México","09017","Venustiano Carranza",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11001","Abasolo",2016,TRUE,TRUE,TRUE,FALSE
+"11","Guanajuato","11001","Abasolo",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11001","Abasolo",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11001","Abasolo",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11001","Abasolo",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11002","Acámbaro",2016,TRUE,TRUE,TRUE,TRUE
+"11","Guanajuato","11002","Acámbaro",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11002","Acámbaro",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11002","Acámbaro",2019,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11002","Acámbaro",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11003","San Miguel de Allende",2016,TRUE,TRUE,TRUE,TRUE
+"11","Guanajuato","11003","San Miguel de Allende",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11003","San Miguel de Allende",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11003","San Miguel de Allende",2019,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11003","San Miguel de Allende",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11004","Apaseo el Alto",2016,TRUE,TRUE,TRUE,TRUE
+"11","Guanajuato","11004","Apaseo el Alto",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11004","Apaseo el Alto",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11004","Apaseo el Alto",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11004","Apaseo el Alto",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11005","Apaseo el Grande",2016,TRUE,TRUE,TRUE,TRUE
+"11","Guanajuato","11005","Apaseo el Grande",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11005","Apaseo el Grande",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11005","Apaseo el Grande",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11005","Apaseo el Grande",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11006","Atarjea",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11006","Atarjea",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11006","Atarjea",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11006","Atarjea",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11006","Atarjea",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11007","Celaya",2016,TRUE,TRUE,TRUE,FALSE
+"11","Guanajuato","11007","Celaya",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11007","Celaya",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11007","Celaya",2019,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11007","Celaya",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11008","Manuel Doblado",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11008","Manuel Doblado",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11008","Manuel Doblado",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11008","Manuel Doblado",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11008","Manuel Doblado",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11009","Comonfort",2016,TRUE,TRUE,TRUE,FALSE
+"11","Guanajuato","11009","Comonfort",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11009","Comonfort",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11009","Comonfort",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11009","Comonfort",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11010","Coroneo",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11010","Coroneo",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11010","Coroneo",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11010","Coroneo",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11010","Coroneo",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11011","Cortazar",2016,TRUE,TRUE,TRUE,FALSE
+"11","Guanajuato","11011","Cortazar",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11011","Cortazar",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11011","Cortazar",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11011","Cortazar",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11012","Cuerámaro",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11012","Cuerámaro",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11012","Cuerámaro",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11012","Cuerámaro",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11012","Cuerámaro",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11013","Doctor Mora",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11013","Doctor Mora",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11013","Doctor Mora",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11013","Doctor Mora",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11013","Doctor Mora",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11014","Dolores Hidalgo Cuna de la Independencia Nacional",2016,TRUE,TRUE,TRUE,FALSE
+"11","Guanajuato","11014","Dolores Hidalgo Cuna de la Independencia Nacional",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11014","Dolores Hidalgo Cuna de la Independencia Nacional",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11014","Dolores Hidalgo Cuna de la Independencia Nacional",2019,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11014","Dolores Hidalgo Cuna de la Independencia Nacional",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11015","Guanajuato",2016,TRUE,TRUE,TRUE,TRUE
+"11","Guanajuato","11015","Guanajuato",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11015","Guanajuato",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11015","Guanajuato",2019,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11015","Guanajuato",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11016","Huanímaro",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11016","Huanímaro",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11016","Huanímaro",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11016","Huanímaro",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11016","Huanímaro",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11017","Irapuato",2016,TRUE,TRUE,TRUE,FALSE
+"11","Guanajuato","11017","Irapuato",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11017","Irapuato",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11017","Irapuato",2019,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11017","Irapuato",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11018","Jaral del Progreso",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11018","Jaral del Progreso",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11018","Jaral del Progreso",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11018","Jaral del Progreso",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11018","Jaral del Progreso",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11019","Jerécuaro",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11019","Jerécuaro",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11019","Jerécuaro",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11019","Jerécuaro",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11019","Jerécuaro",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11020","León",2016,TRUE,TRUE,TRUE,TRUE
+"11","Guanajuato","11020","León",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11020","León",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11020","León",2019,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11020","León",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11021","Moroleón",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11021","Moroleón",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11021","Moroleón",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11021","Moroleón",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11021","Moroleón",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11022","Ocampo",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11022","Ocampo",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11022","Ocampo",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11022","Ocampo",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11022","Ocampo",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11023","Pénjamo",2016,TRUE,TRUE,TRUE,FALSE
+"11","Guanajuato","11023","Pénjamo",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11023","Pénjamo",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11023","Pénjamo",2019,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11023","Pénjamo",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11024","Pueblo Nuevo",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11024","Pueblo Nuevo",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11024","Pueblo Nuevo",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11024","Pueblo Nuevo",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11024","Pueblo Nuevo",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11025","Purísima del Rincón",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11025","Purísima del Rincón",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11025","Purísima del Rincón",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11025","Purísima del Rincón",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11025","Purísima del Rincón",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11026","Romita",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11026","Romita",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11026","Romita",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11026","Romita",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11026","Romita",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11027","Salamanca",2016,TRUE,TRUE,TRUE,FALSE
+"11","Guanajuato","11027","Salamanca",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11027","Salamanca",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11027","Salamanca",2019,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11027","Salamanca",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11028","Salvatierra",2016,TRUE,TRUE,TRUE,TRUE
+"11","Guanajuato","11028","Salvatierra",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11028","Salvatierra",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11028","Salvatierra",2019,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11028","Salvatierra",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11029","San Diego de la Unión",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11029","San Diego de la Unión",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11029","San Diego de la Unión",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11029","San Diego de la Unión",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11029","San Diego de la Unión",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11030","San Felipe",2016,TRUE,TRUE,TRUE,FALSE
+"11","Guanajuato","11030","San Felipe",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11030","San Felipe",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11030","San Felipe",2019,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11030","San Felipe",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11031","San Francisco del Rincón",2016,TRUE,TRUE,TRUE,FALSE
+"11","Guanajuato","11031","San Francisco del Rincón",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11031","San Francisco del Rincón",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11031","San Francisco del Rincón",2019,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11031","San Francisco del Rincón",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11032","San José de Iturbide",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11032","San José de Iturbide",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11032","San José de Iturbide",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11032","San José de Iturbide",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11032","San José de Iturbide",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11033","San Luis de la Paz",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11033","San Luis de la Paz",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11033","San Luis de la Paz",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11033","San Luis de la Paz",2019,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11033","San Luis de la Paz",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11034","Santa Catarina",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11034","Santa Catarina",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11034","Santa Catarina",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11034","Santa Catarina",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11034","Santa Catarina",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11035","Santa Cruz de Juventino Rosas",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11035","Santa Cruz de Juventino Rosas",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11035","Santa Cruz de Juventino Rosas",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11035","Santa Cruz de Juventino Rosas",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11035","Santa Cruz de Juventino Rosas",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11036","Santiago Maravatío",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11036","Santiago Maravatío",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11036","Santiago Maravatío",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11036","Santiago Maravatío",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11036","Santiago Maravatío",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11037","Silao de la Victoria",2016,TRUE,TRUE,TRUE,FALSE
+"11","Guanajuato","11037","Silao de la Victoria",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11037","Silao de la Victoria",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11037","Silao de la Victoria",2019,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11037","Silao de la Victoria",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11038","Tarandacuao",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11038","Tarandacuao",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11038","Tarandacuao",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11038","Tarandacuao",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11038","Tarandacuao",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11039","Tarimoro",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11039","Tarimoro",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11039","Tarimoro",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11039","Tarimoro",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11039","Tarimoro",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11040","Tierra Blanca",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11040","Tierra Blanca",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11040","Tierra Blanca",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11040","Tierra Blanca",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11040","Tierra Blanca",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11041","Uriangato",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11041","Uriangato",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11041","Uriangato",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11041","Uriangato",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11041","Uriangato",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11042","Valle de Santiago",2016,TRUE,TRUE,TRUE,FALSE
+"11","Guanajuato","11042","Valle de Santiago",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11042","Valle de Santiago",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11042","Valle de Santiago",2019,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11042","Valle de Santiago",2020,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11043","Victoria",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11043","Victoria",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11043","Victoria",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11043","Victoria",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11043","Victoria",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11044","Villagrán",2016,TRUE,TRUE,TRUE,FALSE
+"11","Guanajuato","11044","Villagrán",2017,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11044","Villagrán",2018,TRUE,TRUE,FALSE,FALSE
+"11","Guanajuato","11044","Villagrán",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11044","Villagrán",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11045","Xichú",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11045","Xichú",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11045","Xichú",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11045","Xichú",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11045","Xichú",2020,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11046","Yuriria",2016,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11046","Yuriria",2017,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11046","Yuriria",2018,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11046","Yuriria",2019,FALSE,FALSE,FALSE,FALSE
+"11","Guanajuato","11046","Yuriria",2020,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23001","Cozumel",2016,TRUE,TRUE,TRUE,TRUE
+"23","Quintana Roo","23001","Cozumel",2017,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23001","Cozumel",2018,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23001","Cozumel",2019,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23001","Cozumel",2020,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23002","Felipe Carrillo Puerto",2016,TRUE,TRUE,TRUE,FALSE
+"23","Quintana Roo","23002","Felipe Carrillo Puerto",2017,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23002","Felipe Carrillo Puerto",2018,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23002","Felipe Carrillo Puerto",2019,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23002","Felipe Carrillo Puerto",2020,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23003","Isla Mujeres",2016,TRUE,TRUE,TRUE,FALSE
+"23","Quintana Roo","23003","Isla Mujeres",2017,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23003","Isla Mujeres",2018,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23003","Isla Mujeres",2019,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23003","Isla Mujeres",2020,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23004","Othón P. Blanco",2016,TRUE,TRUE,TRUE,FALSE
+"23","Quintana Roo","23004","Othón P. Blanco",2017,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23004","Othón P. Blanco",2018,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23004","Othón P. Blanco",2019,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23004","Othón P. Blanco",2020,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23005","Benito Juárez",2016,TRUE,TRUE,TRUE,FALSE
+"23","Quintana Roo","23005","Benito Juárez",2017,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23005","Benito Juárez",2018,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23005","Benito Juárez",2019,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23005","Benito Juárez",2020,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23006","José María Morelos",2016,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23006","José María Morelos",2017,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23006","José María Morelos",2018,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23006","José María Morelos",2019,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23006","José María Morelos",2020,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23007","Lázaro Cárdenas",2016,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23007","Lázaro Cárdenas",2017,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23007","Lázaro Cárdenas",2018,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23007","Lázaro Cárdenas",2019,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23007","Lázaro Cárdenas",2020,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23008","Playa del Carmen",2016,TRUE,TRUE,TRUE,FALSE
+"23","Quintana Roo","23008","Playa del Carmen",2017,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23008","Playa del Carmen",2018,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23008","Playa del Carmen",2019,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23008","Playa del Carmen",2020,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23009","Tulum",2016,TRUE,TRUE,TRUE,FALSE
+"23","Quintana Roo","23009","Tulum",2017,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23009","Tulum",2018,TRUE,TRUE,FALSE,FALSE
+"23","Quintana Roo","23009","Tulum",2019,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23009","Tulum",2020,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23010","Bacalar",2016,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23010","Bacalar",2017,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23010","Bacalar",2018,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23010","Bacalar",2019,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23010","Bacalar",2020,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23011","Puerto Morelos",2016,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23011","Puerto Morelos",2017,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23011","Puerto Morelos",2018,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23011","Puerto Morelos",2019,FALSE,FALSE,FALSE,FALSE
+"23","Quintana Roo","23011","Puerto Morelos",2020,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25001","Ahome",2016,TRUE,TRUE,TRUE,TRUE
+"25","Sinaloa","25001","Ahome",2017,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25001","Ahome",2018,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25001","Ahome",2019,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25001","Ahome",2020,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25002","Angostura",2016,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25002","Angostura",2017,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25002","Angostura",2018,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25002","Angostura",2019,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25002","Angostura",2020,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25003","Badiraguato",2016,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25003","Badiraguato",2017,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25003","Badiraguato",2018,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25003","Badiraguato",2019,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25003","Badiraguato",2020,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25004","Concordia",2016,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25004","Concordia",2017,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25004","Concordia",2018,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25004","Concordia",2019,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25004","Concordia",2020,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25005","Cosalá",2016,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25005","Cosalá",2017,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25005","Cosalá",2018,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25005","Cosalá",2019,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25005","Cosalá",2020,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25006","Culiacán",2016,TRUE,TRUE,TRUE,FALSE
+"25","Sinaloa","25006","Culiacán",2017,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25006","Culiacán",2018,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25006","Culiacán",2019,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25006","Culiacán",2020,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25007","Choix",2016,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25007","Choix",2017,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25007","Choix",2018,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25007","Choix",2019,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25007","Choix",2020,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25008","Elota",2016,TRUE,TRUE,TRUE,FALSE
+"25","Sinaloa","25008","Elota",2017,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25008","Elota",2018,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25008","Elota",2019,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25008","Elota",2020,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25009","Escuinapa",2016,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25009","Escuinapa",2017,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25009","Escuinapa",2018,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25009","Escuinapa",2019,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25009","Escuinapa",2020,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25010","El Fuerte",2016,TRUE,TRUE,FALSE,TRUE
+"25","Sinaloa","25010","El Fuerte",2017,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25010","El Fuerte",2018,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25010","El Fuerte",2019,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25010","El Fuerte",2020,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25011","Guasave",2016,TRUE,TRUE,TRUE,TRUE
+"25","Sinaloa","25011","Guasave",2017,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25011","Guasave",2018,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25011","Guasave",2019,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25011","Guasave",2020,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25012","Mazatlán",2016,TRUE,TRUE,TRUE,TRUE
+"25","Sinaloa","25012","Mazatlán",2017,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25012","Mazatlán",2018,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25012","Mazatlán",2019,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25012","Mazatlán",2020,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25013","Mocorito",2016,TRUE,TRUE,TRUE,FALSE
+"25","Sinaloa","25013","Mocorito",2017,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25013","Mocorito",2018,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25013","Mocorito",2019,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25013","Mocorito",2020,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25014","Rosario",2016,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25014","Rosario",2017,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25014","Rosario",2018,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25014","Rosario",2019,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25014","Rosario",2020,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25015","Salvador Alvarado",2016,TRUE,TRUE,FALSE,TRUE
+"25","Sinaloa","25015","Salvador Alvarado",2017,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25015","Salvador Alvarado",2018,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25015","Salvador Alvarado",2019,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25015","Salvador Alvarado",2020,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25016","San Ignacio",2016,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25016","San Ignacio",2017,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25016","San Ignacio",2018,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25016","San Ignacio",2019,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25016","San Ignacio",2020,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25017","Sinaloa",2016,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25017","Sinaloa",2017,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25017","Sinaloa",2018,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25017","Sinaloa",2019,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25017","Sinaloa",2020,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25018","Navolato",2016,TRUE,TRUE,TRUE,FALSE
+"25","Sinaloa","25018","Navolato",2017,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25018","Navolato",2018,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25018","Navolato",2019,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25018","Navolato",2020,TRUE,TRUE,FALSE,FALSE
+"25","Sinaloa","25019","Eldorado",2016,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25019","Eldorado",2017,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25019","Eldorado",2018,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25019","Eldorado",2019,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25019","Eldorado",2020,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25020","Juan José Ríos",2016,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25020","Juan José Ríos",2017,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25020","Juan José Ríos",2018,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25020","Juan José Ríos",2019,FALSE,FALSE,FALSE,FALSE
+"25","Sinaloa","25020","Juan José Ríos",2020,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27001","Balancán",2016,TRUE,TRUE,TRUE,FALSE
+"27","Tabasco","27001","Balancán",2017,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27001","Balancán",2018,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27001","Balancán",2019,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27001","Balancán",2020,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27002","Cárdenas",2016,TRUE,TRUE,TRUE,FALSE
+"27","Tabasco","27002","Cárdenas",2017,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27002","Cárdenas",2018,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27002","Cárdenas",2019,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27002","Cárdenas",2020,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27003","Centla",2016,TRUE,TRUE,TRUE,TRUE
+"27","Tabasco","27003","Centla",2017,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27003","Centla",2018,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27003","Centla",2019,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27003","Centla",2020,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27004","Centro",2016,TRUE,TRUE,TRUE,FALSE
+"27","Tabasco","27004","Centro",2017,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27004","Centro",2018,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27004","Centro",2019,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27004","Centro",2020,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27005","Comalcalco",2016,TRUE,TRUE,TRUE,FALSE
+"27","Tabasco","27005","Comalcalco",2017,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27005","Comalcalco",2018,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27005","Comalcalco",2019,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27005","Comalcalco",2020,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27006","Cunduacán",2016,TRUE,TRUE,TRUE,FALSE
+"27","Tabasco","27006","Cunduacán",2017,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27006","Cunduacán",2018,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27006","Cunduacán",2019,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27006","Cunduacán",2020,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27007","Emiliano Zapata",2016,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27007","Emiliano Zapata",2017,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27007","Emiliano Zapata",2018,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27007","Emiliano Zapata",2019,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27007","Emiliano Zapata",2020,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27008","Huimanguillo",2016,TRUE,TRUE,TRUE,TRUE
+"27","Tabasco","27008","Huimanguillo",2017,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27008","Huimanguillo",2018,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27008","Huimanguillo",2019,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27008","Huimanguillo",2020,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27009","Jalapa",2016,TRUE,TRUE,TRUE,FALSE
+"27","Tabasco","27009","Jalapa",2017,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27009","Jalapa",2018,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27009","Jalapa",2019,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27009","Jalapa",2020,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27010","Jalpa de Méndez",2016,TRUE,TRUE,TRUE,FALSE
+"27","Tabasco","27010","Jalpa de Méndez",2017,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27010","Jalpa de Méndez",2018,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27010","Jalpa de Méndez",2019,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27010","Jalpa de Méndez",2020,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27011","Jonuta",2016,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27011","Jonuta",2017,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27011","Jonuta",2018,FALSE,TRUE,FALSE,FALSE
+"27","Tabasco","27011","Jonuta",2019,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27011","Jonuta",2020,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27012","Macuspana",2016,TRUE,TRUE,TRUE,TRUE
+"27","Tabasco","27012","Macuspana",2017,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27012","Macuspana",2018,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27012","Macuspana",2019,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27012","Macuspana",2020,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27013","Nacajuca",2016,TRUE,TRUE,TRUE,FALSE
+"27","Tabasco","27013","Nacajuca",2017,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27013","Nacajuca",2018,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27013","Nacajuca",2019,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27013","Nacajuca",2020,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27014","Paraíso",2016,TRUE,TRUE,TRUE,TRUE
+"27","Tabasco","27014","Paraíso",2017,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27014","Paraíso",2018,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27014","Paraíso",2019,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27014","Paraíso",2020,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27015","Tacotalpa",2016,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27015","Tacotalpa",2017,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27015","Tacotalpa",2018,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27015","Tacotalpa",2019,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27015","Tacotalpa",2020,FALSE,FALSE,FALSE,FALSE
+"27","Tabasco","27016","Teapa",2016,TRUE,TRUE,TRUE,TRUE
+"27","Tabasco","27016","Teapa",2017,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27016","Teapa",2018,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27016","Teapa",2019,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27016","Teapa",2020,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27017","Tenosique",2016,TRUE,TRUE,TRUE,FALSE
+"27","Tabasco","27017","Tenosique",2017,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27017","Tenosique",2018,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27017","Tenosique",2019,TRUE,TRUE,FALSE,FALSE
+"27","Tabasco","27017","Tenosique",2020,TRUE,TRUE,FALSE,FALSE

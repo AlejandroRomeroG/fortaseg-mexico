@@ -1,0 +1,17 @@
+Paneles municipales de asignaciones FORTASEG, 2016–2020
+
+fortaseg_panel_completo_2016_2020.csv: 2,478 identificadores del catálogo municipal × 5 años (12,390 filas).
+fortaseg_panel_beneficiarios_2016_2020.csv: los 370 municipios con alguna asignación en 2016–2020 × 5 años (1,850 filas). Incluye sus años sin asignación y las 16 alcaldías de CDMX.
+
+Columnas: cvegeo (clave INEGI de 5 caracteres), entidad, municipio, anio y asignacion_mxn_nominales.
+Una fila por cvegeo/anio. Orden: cvegeo y anio ascendente. CSV separado por comas, codificación UTF-8, importes sin separador de miles.
+Importar cvegeo como texto para conservar los ceros iniciales. No se agregan fórmulas de Excel a los identificadores.
+Los importes son pesos mexicanos nominales, sin deflactar. No están expresados en millones.
+Cero significa que el identificador no figura en el padrón anual completo de asignaciones. No significa que el municipio existiera en todos los años.
+Los identificadores y nombres proceden del catálogo geográfico usado en el proyecto, con atributos censales 2020 y consulta INEGI de mayo de 2026. No es una reconstrucción de límites históricos.
+El monto 2016 suma las asignaciones principal y complementaria. El complemento depende de antecedentes de SUBSEMUN 2015, pero financia metas de FORTASEG 2016.
+El monto 2020 es la asignación federal convenida. Estos archivos no miden ministraciones, recursos efectivamente recibidos ni gasto ejercido o pagado.
+
+Fuente de transformación: fortaseg_assignments_2016_2020.csv, generado por Codigo/04_analysis/74_coauthor_ucdp_data_audit.R.
+Fuentes oficiales y definiciones adicionales: public_sources.csv y README.md en esta misma carpeta.
+Reproducción: ejecutar Codigo/03_build_panel/79_export_fortaseg_simple_panels.mjs desde la raíz con el Node.js del entorno de trabajo.

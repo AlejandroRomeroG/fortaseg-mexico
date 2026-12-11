@@ -1,0 +1,7 @@
+{
+  "Codigo/04_analysis/69_wooldridge_heterogeneous_slopes_pilot.R": "1f99f60bcfab7d2db42f8ef3e590694d78c9afa1313cca4cdbe40708768676eb",
+  "Codigo/utils/wooldridge_wild_pretrend.R": "37268944fe70ab5105cd880c500487caef875710785ef9b093a7d302dcc02496",
+  "Codigo/tests/10_validate_wooldridge_wild_pretrend.R": "3cf9f04b0aaa6f12ceebf9685d7956c7a0ef3e5c84d02fc95403d0e1eeffe0c5",
+  "Codigo/tests/11_validate_wooldridge_pilot.R": "65b242abfa7c3eea92c6f3e76bf7d7a515fcf3f1ffb8f5e5b1035e9ba9621470",
+  "Codigo/05_figures_tables/70_wooldridge_pilot_figures_tables.R": "9e87b3c5770a5d7e764b207bd7ed6bf838183723c7d32f557bea9fc5a0fe2dd7"
+}

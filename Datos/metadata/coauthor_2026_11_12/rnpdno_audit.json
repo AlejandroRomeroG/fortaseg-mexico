@@ -1,0 +1,1809 @@
+{
+  "audit_date": "2026-11-12",
+  "script": "Codigo/01_download/audit_rnpdno_snapshot_2026_11_12.py",
+  "script_sha256": "e315a58f2b45a5551508787abb2f20805d00fed4372b94e771049d0595c392a4",
+  "scope": "CSV snapshot audit only; no causal analysis, no third-party code execution, no network requests",
+  "archive": {
+    "path": "Datos/raw/coauthor_2026_11_12/rnpdno/4aymz-osfstorage-archive.zip",
+    "bytes": 1127175,
+    "sha256": "880cef58ebad6e17204d31fc8f02a35db65433f1e6902ddfeb0aa82984341ece",
+    "remote_osf_hash_verified": false
+  },
+  "catalogue": {
+    "path": "Datos/processed/crosswalks/municipalities_2020_inegi.csv",
+    "sha256": "18bb9975df2f3651ac40185f1b0f4cbcd1d1432c91be607d8e6cb781ebfc6a0e",
+    "unique_municipalities": 2478,
+    "historical_boundary_crosswalk": false
+  },
+  "members": [
+    {
+      "path": "README.md",
+      "bytes": 2430,
+      "sha256": "03c4dfc22b91d22df4975e720852b8a99e0dd25f37b00adf614d4a7c0bd03c54"
+    },
+    {
+      "path": "raw/rnpdno_localizadas_sin_vida_2015_2025.parquet",
+      "bytes": 36654,
+      "sha256": "820a61068eec00d02207082d4432ad242d685123b03136f1fa4bcc02cf9a07d4"
+    },
+    {
+      "path": "raw/rnpdno_total_2015_2025.parquet",
+      "bytes": 167886,
+      "sha256": "3823e4a7279c44ec62e6e060d5a91551de73dfeaf2f7e71c2acb742305b178ad"
+    },
+    {
+      "path": "raw/rnpdno_localizadas_con_vida_2015_2025.parquet",
+      "bytes": 114583,
+      "sha256": "73ebca7c900739c58b6fb83e01378f9830f9993f772ac30f00f9046075e0cfd2"
+    },
+    {
+      "path": "raw/rnpdno_desaparecidas_no_localizadas_2015_2025.parquet",
+      "bytes": 100361,
+      "sha256": "b4f80de9be1c9114da26c7162269b3fa965922ebd140b6fc956b0886cadb5931"
+    },
+    {
+      "path": "processed/rnpdno_disappeared_not_located.csv",
+      "bytes": 1897049,
+      "sha256": "41fe8e179612ff8c2607aef4fb562b4d33a83da50b8779ae17c0ca3f2644b0a7"
+    },
+    {
+      "path": "processed/rnpdno_located_alive.csv",
+      "bytes": 2038684,
+      "sha256": "761b5715e7a91ef763bb079c8ba45784f8ae03b64a9449f3cda36c547204e6d9"
+    },
+    {
+      "path": "processed/rnpdno_located_dead.csv",
+      "bytes": 539340,
+      "sha256": "19d76726d99b30a54380e2746f4945652dcd905d75e4d2c5045d3de089df1525"
+    },
+    {
+      "path": "processed/rnpdno_total.csv",
+      "bytes": 3157014,
+      "sha256": "f85febff9d628ab7750a797d311ea292ee058ead05a1427418eef1eaf0836bbe"
+    },
+    {
+      "path": "docs/quality_report.csv",
+      "bytes": 330,
+      "sha256": "1a396221abee9b5334d7b5d2e61c66228799f5753863ca9b041d6b61ed57b5de"
+    }
+  ],
+  "profiles": {
+    "rnpdno_total": {
+      "rows": 57373,
+      "persons": 269507,
+      "columns": [
+        "cvegeo",
+        "cve_estado",
+        "state",
+        "cve_mun",
+        "municipality",
+        "male",
+        "female",
+        "undefined",
+        "total",
+        "year",
+        "month",
+        "status_id"
+      ],
+      "blank_or_na_fields": {
+        "cvegeo": 0,
+        "cve_estado": 0,
+        "state": 0,
+        "cve_mun": 0,
+        "municipality": 0,
+        "male": 0,
+        "female": 0,
+        "undefined": 0,
+        "total": 0,
+        "year": 0,
+        "month": 0,
+        "status_id": 0
+      },
+      "duplicate_keys": 0,
+      "duplicate_extra_rows": 0,
+      "sex_total_mismatch_rows": 0,
+      "negative_count_rows": 0,
+      "zero_total_rows": 0,
+      "invalid_year_month_rows": 0,
+      "wrong_status_rows": 0,
+      "invalid_geo_code_format_rows": 0,
+      "geo_arithmetic_mismatch_rows": 58,
+      "geo_arithmetic_mismatches_are_documented_99998_sentinel": true,
+      "observed_months": 132,
+      "missing_global_months": [],
+      "first_period": [
+        2015,
+        1
+      ],
+      "last_period": [
+        2025,
+        12
+      ],
+      "municipal_codes_observed": 2025,
+      "valid_municipalities_observed": 1959,
+      "rows_without_valid_municipality": 1805,
+      "persons_without_valid_municipality": 6105,
+      "percent_persons_without_valid_municipality": 2.265247284857165,
+      "codes_without_valid_municipality": [
+        "01998",
+        "01999",
+        "02998",
+        "02999",
+        "03998",
+        "03999",
+        "04998",
+        "04999",
+        "05998",
+        "05999",
+        "06998",
+        "06999",
+        "07998",
+        "07999",
+        "08998",
+        "08999",
+        "09998",
+        "09999",
+        "10998",
+        "10999",
+        "11998",
+        "11999",
+        "12998",
+        "12999",
+        "13998",
+        "13999",
+        "14998",
+        "14999",
+        "15998",
+        "15999",
+        "16998",
+        "16999",
+        "17998",
+        "17999",
+        "18998",
+        "18999",
+        "19998",
+        "19999",
+        "20998",
+        "20999",
+        "21998",
+        "21999",
+        "22998",
+        "22999",
+        "23998",
+        "23999",
+        "24998",
+        "24999",
+        "25998",
+        "25999",
+        "26998",
+        "26999",
+        "27998",
+        "27999",
+        "28998",
+        "28999",
+        "29998",
+        "29999",
+        "30998",
+        "30999",
+        "31998",
+        "31999",
+        "32998",
+        "32999",
+        "99998",
+        "99999"
+      ],
+      "all_unmatched_codes_are_sentinels": true,
+      "annual": [
+        {
+          "year": 2015,
+          "rows": 3492,
+          "persons": 13980,
+          "valid_municipalities_with_positive_record": 811,
+          "persons_without_valid_municipality": 461
+        },
+        {
+          "year": 2016,
+          "rows": 3784,
+          "persons": 15323,
+          "valid_municipalities_with_positive_record": 892,
+          "persons_without_valid_municipality": 598
+        },
+        {
+          "year": 2017,
+          "rows": 4097,
+          "persons": 17899,
+          "valid_municipalities_with_positive_record": 931,
+          "persons_without_valid_municipality": 213
+        },
+        {
+          "year": 2018,
+          "rows": 4127,
+          "persons": 18165,
+          "valid_municipalities_with_positive_record": 1025,
+          "persons_without_valid_municipality": 1116
+        },
+        {
+          "year": 2019,
+          "rows": 4875,
+          "persons": 25035,
+          "valid_municipalities_with_positive_record": 1117,
+          "persons_without_valid_municipality": 1278
+        },
+        {
+          "year": 2020,
+          "rows": 5797,
+          "persons": 25254,
+          "valid_municipalities_with_positive_record": 1251,
+          "persons_without_valid_municipality": 1051
+        },
+        {
+          "year": 2021,
+          "rows": 5888,
+          "persons": 25970,
+          "valid_municipalities_with_positive_record": 1280,
+          "persons_without_valid_municipality": 243
+        },
+        {
+          "year": 2022,
+          "rows": 5701,
+          "persons": 25092,
+          "valid_municipalities_with_positive_record": 1269,
+          "persons_without_valid_municipality": 243
+        },
+        {
+          "year": 2023,
+          "rows": 6553,
+          "persons": 32064,
+          "valid_municipalities_with_positive_record": 1324,
+          "persons_without_valid_municipality": 554
+        },
+        {
+          "year": 2024,
+          "rows": 6629,
+          "persons": 35512,
+          "valid_municipalities_with_positive_record": 1335,
+          "persons_without_valid_municipality": 233
+        },
+        {
+          "year": 2025,
+          "rows": 6430,
+          "persons": 35213,
+          "valid_municipalities_with_positive_record": 1345,
+          "persons_without_valid_municipality": 115
+        }
+      ]
+    },
+    "rnpdno_disappeared_not_located": {
+      "rows": 34617,
+      "persons": 92486,
+      "columns": [
+        "cvegeo",
+        "cve_estado",
+        "state",
+        "cve_mun",
+        "municipality",
+        "male",
+        "female",
+        "undefined",
+        "total",
+        "year",
+        "month",
+        "status_id"
+      ],
+      "blank_or_na_fields": {
+        "cvegeo": 0,
+        "cve_estado": 0,
+        "state": 0,
+        "cve_mun": 0,
+        "municipality": 1,
+        "male": 0,
+        "female": 0,
+        "undefined": 0,
+        "total": 0,
+        "year": 0,
+        "month": 0,
+        "status_id": 0
+      },
+      "duplicate_keys": 0,
+      "duplicate_extra_rows": 0,
+      "sex_total_mismatch_rows": 0,
+      "negative_count_rows": 0,
+      "zero_total_rows": 0,
+      "invalid_year_month_rows": 0,
+      "wrong_status_rows": 0,
+      "invalid_geo_code_format_rows": 0,
+      "geo_arithmetic_mismatch_rows": 47,
+      "geo_arithmetic_mismatches_are_documented_99998_sentinel": true,
+      "observed_months": 132,
+      "missing_global_months": [],
+      "first_period": [
+        2015,
+        1
+      ],
+      "last_period": [
+        2025,
+        12
+      ],
+      "municipal_codes_observed": 1778,
+      "valid_municipalities_observed": 1715,
+      "rows_without_valid_municipality": 1258,
+      "persons_without_valid_municipality": 2855,
+      "percent_persons_without_valid_municipality": 3.086953701100707,
+      "codes_without_valid_municipality": [
+        "01999",
+        "02998",
+        "02999",
+        "03998",
+        "03999",
+        "04999",
+        "05998",
+        "05999",
+        "06998",
+        "06999",
+        "07998",
+        "07999",
+        "08998",
+        "08999",
+        "09998",
+        "09999",
+        "10998",
+        "10999",
+        "11998",
+        "11999",
+        "12998",
+        "12999",
+        "13998",
+        "13999",
+        "14998",
+        "14999",
+        "15998",
+        "15999",
+        "16998",
+        "16999",
+        "17998",
+        "17999",
+        "18998",
+        "18999",
+        "19998",
+        "19999",
+        "20998",
+        "20999",
+        "21998",
+        "21999",
+        "22998",
+        "22999",
+        "23998",
+        "23999",
+        "24998",
+        "24999",
+        "25998",
+        "25999",
+        "26998",
+        "26999",
+        "27998",
+        "27999",
+        "28998",
+        "28999",
+        "29998",
+        "29999",
+        "30998",
+        "30999",
+        "31999",
+        "32998",
+        "32999",
+        "99998",
+        "99999"
+      ],
+      "all_unmatched_codes_are_sentinels": true,
+      "annual": [
+        {
+          "year": 2015,
+          "rows": 1890,
+          "persons": 4139,
+          "valid_municipalities_with_positive_record": 582,
+          "persons_without_valid_municipality": 394
+        },
+        {
+          "year": 2016,
+          "rows": 2291,
+          "persons": 5549,
+          "valid_municipalities_with_positive_record": 663,
+          "persons_without_valid_municipality": 455
+        },
+        {
+          "year": 2017,
+          "rows": 2602,
+          "persons": 6932,
+          "valid_municipalities_with_positive_record": 702,
+          "persons_without_valid_municipality": 154
+        },
+        {
+          "year": 2018,
+          "rows": 2753,
+          "persons": 6853,
+          "valid_municipalities_with_positive_record": 789,
+          "persons_without_valid_municipality": 239
+        },
+        {
+          "year": 2019,
+          "rows": 3056,
+          "persons": 8401,
+          "valid_municipalities_with_positive_record": 759,
+          "persons_without_valid_municipality": 514
+        },
+        {
+          "year": 2020,
+          "rows": 3168,
+          "persons": 7937,
+          "valid_municipalities_with_positive_record": 844,
+          "persons_without_valid_municipality": 406
+        },
+        {
+          "year": 2021,
+          "rows": 3347,
+          "persons": 8032,
+          "valid_municipalities_with_positive_record": 903,
+          "persons_without_valid_municipality": 119
+        },
+        {
+          "year": 2022,
+          "rows": 3313,
+          "persons": 8152,
+          "valid_municipalities_with_positive_record": 913,
+          "persons_without_valid_municipality": 147
+        },
+        {
+          "year": 2023,
+          "rows": 3879,
+          "persons": 10374,
+          "valid_municipalities_with_positive_record": 995,
+          "persons_without_valid_municipality": 219
+        },
+        {
+          "year": 2024,
+          "rows": 4167,
+          "persons": 13008,
+          "valid_municipalities_with_positive_record": 1011,
+          "persons_without_valid_municipality": 113
+        },
+        {
+          "year": 2025,
+          "rows": 4151,
+          "persons": 13109,
+          "valid_municipalities_with_positive_record": 1029,
+          "persons_without_valid_municipality": 95
+        }
+      ]
+    },
+    "rnpdno_located_alive": {
+      "rows": 37379,
+      "persons": 160901,
+      "columns": [
+        "cvegeo",
+        "cve_estado",
+        "state",
+        "cve_mun",
+        "municipality",
+        "male",
+        "female",
+        "undefined",
+        "total",
+        "year",
+        "month",
+        "status_id"
+      ],
+      "blank_or_na_fields": {
+        "cvegeo": 0,
+        "cve_estado": 0,
+        "state": 0,
+        "cve_mun": 0,
+        "municipality": 0,
+        "male": 0,
+        "female": 0,
+        "undefined": 0,
+        "total": 0,
+        "year": 0,
+        "month": 0,
+        "status_id": 0
+      },
+      "duplicate_keys": 0,
+      "duplicate_extra_rows": 0,
+      "sex_total_mismatch_rows": 0,
+      "negative_count_rows": 0,
+      "zero_total_rows": 0,
+      "invalid_year_month_rows": 0,
+      "wrong_status_rows": 0,
+      "invalid_geo_code_format_rows": 0,
+      "geo_arithmetic_mismatch_rows": 29,
+      "geo_arithmetic_mismatches_are_documented_99998_sentinel": true,
+      "observed_months": 132,
+      "missing_global_months": [],
+      "first_period": [
+        2015,
+        1
+      ],
+      "last_period": [
+        2025,
+        12
+      ],
+      "municipal_codes_observed": 1832,
+      "valid_municipalities_observed": 1768,
+      "rows_without_valid_municipality": 838,
+      "persons_without_valid_municipality": 2911,
+      "percent_persons_without_valid_municipality": 1.8091870156182994,
+      "codes_without_valid_municipality": [
+        "01998",
+        "01999",
+        "02998",
+        "02999",
+        "03998",
+        "03999",
+        "04998",
+        "04999",
+        "05998",
+        "05999",
+        "06998",
+        "07998",
+        "07999",
+        "08998",
+        "08999",
+        "09998",
+        "09999",
+        "10998",
+        "10999",
+        "11998",
+        "11999",
+        "12998",
+        "12999",
+        "13998",
+        "13999",
+        "14998",
+        "14999",
+        "15998",
+        "15999",
+        "16998",
+        "16999",
+        "17998",
+        "17999",
+        "18998",
+        "18999",
+        "19998",
+        "19999",
+        "20998",
+        "20999",
+        "21998",
+        "21999",
+        "22998",
+        "22999",
+        "23998",
+        "23999",
+        "24998",
+        "24999",
+        "25998",
+        "25999",
+        "26998",
+        "26999",
+        "27998",
+        "27999",
+        "28998",
+        "28999",
+        "29998",
+        "29999",
+        "30998",
+        "30999",
+        "31998",
+        "31999",
+        "32998",
+        "32999",
+        "99998"
+      ],
+      "all_unmatched_codes_are_sentinels": true,
+      "annual": [
+        {
+          "year": 2015,
+          "rows": 2237,
+          "persons": 9268,
+          "valid_municipalities_with_positive_record": 529,
+          "persons_without_valid_municipality": 59
+        },
+        {
+          "year": 2016,
+          "rows": 2319,
+          "persons": 8936,
+          "valid_municipalities_with_positive_record": 594,
+          "persons_without_valid_municipality": 106
+        },
+        {
+          "year": 2017,
+          "rows": 2439,
+          "persons": 9803,
+          "valid_municipalities_with_positive_record": 631,
+          "persons_without_valid_municipality": 40
+        },
+        {
+          "year": 2018,
+          "rows": 2302,
+          "persons": 10144,
+          "valid_municipalities_with_positive_record": 677,
+          "persons_without_valid_municipality": 836
+        },
+        {
+          "year": 2019,
+          "rows": 2890,
+          "persons": 14843,
+          "valid_municipalities_with_positive_record": 796,
+          "persons_without_valid_municipality": 668
+        },
+        {
+          "year": 2020,
+          "rows": 3877,
+          "persons": 15454,
+          "valid_municipalities_with_positive_record": 980,
+          "persons_without_valid_municipality": 569
+        },
+        {
+          "year": 2021,
+          "rows": 4049,
+          "persons": 16263,
+          "valid_municipalities_with_positive_record": 969,
+          "persons_without_valid_municipality": 111
+        },
+        {
+          "year": 2022,
+          "rows": 3921,
+          "persons": 15477,
+          "valid_municipalities_with_positive_record": 993,
+          "persons_without_valid_municipality": 88
+        },
+        {
+          "year": 2023,
+          "rows": 4519,
+          "persons": 19850,
+          "valid_municipalities_with_positive_record": 1044,
+          "persons_without_valid_municipality": 313
+        },
+        {
+          "year": 2024,
+          "rows": 4491,
+          "persons": 20689,
+          "valid_municipalities_with_positive_record": 1050,
+          "persons_without_valid_municipality": 102
+        },
+        {
+          "year": 2025,
+          "rows": 4335,
+          "persons": 20174,
+          "valid_municipalities_with_positive_record": 1022,
+          "persons_without_valid_municipality": 19
+        }
+      ]
+    },
+    "rnpdno_located_dead": {
+      "rows": 9936,
+      "persons": 15777,
+      "columns": [
+        "cvegeo",
+        "cve_estado",
+        "state",
+        "cve_mun",
+        "municipality",
+        "male",
+        "female",
+        "undefined",
+        "total",
+        "year",
+        "month",
+        "status_id"
+      ],
+      "blank_or_na_fields": {
+        "cvegeo": 0,
+        "cve_estado": 0,
+        "state": 0,
+        "cve_mun": 0,
+        "municipality": 0,
+        "male": 0,
+        "female": 0,
+        "undefined": 0,
+        "total": 0,
+        "year": 0,
+        "month": 0,
+        "status_id": 0
+      },
+      "duplicate_keys": 0,
+      "duplicate_extra_rows": 0,
+      "sex_total_mismatch_rows": 0,
+      "negative_count_rows": 0,
+      "zero_total_rows": 0,
+      "invalid_year_month_rows": 0,
+      "wrong_status_rows": 0,
+      "invalid_geo_code_format_rows": 0,
+      "geo_arithmetic_mismatch_rows": 4,
+      "geo_arithmetic_mismatches_are_documented_99998_sentinel": true,
+      "observed_months": 132,
+      "missing_global_months": [],
+      "first_period": [
+        2015,
+        1
+      ],
+      "last_period": [
+        2025,
+        12
+      ],
+      "municipal_codes_observed": 1254,
+      "valid_municipalities_observed": 1200,
+      "rows_without_valid_municipality": 240,
+      "persons_without_valid_municipality": 339,
+      "percent_persons_without_valid_municipality": 2.148697471002092,
+      "codes_without_valid_municipality": [
+        "01998",
+        "02998",
+        "02999",
+        "03998",
+        "04998",
+        "04999",
+        "06998",
+        "07998",
+        "07999",
+        "08998",
+        "08999",
+        "09998",
+        "09999",
+        "10998",
+        "11998",
+        "11999",
+        "12998",
+        "12999",
+        "13998",
+        "13999",
+        "14998",
+        "14999",
+        "15998",
+        "15999",
+        "16998",
+        "16999",
+        "17998",
+        "17999",
+        "18999",
+        "19998",
+        "19999",
+        "20998",
+        "20999",
+        "21998",
+        "21999",
+        "22999",
+        "23998",
+        "23999",
+        "24999",
+        "25998",
+        "25999",
+        "26998",
+        "26999",
+        "27999",
+        "28998",
+        "28999",
+        "29998",
+        "30998",
+        "30999",
+        "31998",
+        "31999",
+        "32998",
+        "32999",
+        "99998"
+      ],
+      "all_unmatched_codes_are_sentinels": true,
+      "annual": [
+        {
+          "year": 2015,
+          "rows": 429,
+          "persons": 573,
+          "valid_municipalities_with_positive_record": 224,
+          "persons_without_valid_municipality": 8
+        },
+        {
+          "year": 2016,
+          "rows": 563,
+          "persons": 838,
+          "valid_municipalities_with_positive_record": 252,
+          "persons_without_valid_municipality": 37
+        },
+        {
+          "year": 2017,
+          "rows": 687,
+          "persons": 1164,
+          "valid_municipalities_with_positive_record": 297,
+          "persons_without_valid_municipality": 19
+        },
+        {
+          "year": 2018,
+          "rows": 695,
+          "persons": 1168,
+          "valid_municipalities_with_positive_record": 292,
+          "persons_without_valid_municipality": 41
+        },
+        {
+          "year": 2019,
+          "rows": 960,
+          "persons": 1791,
+          "valid_municipalities_with_positive_record": 358,
+          "persons_without_valid_municipality": 96
+        },
+        {
+          "year": 2020,
+          "rows": 1143,
+          "persons": 1863,
+          "valid_municipalities_with_positive_record": 456,
+          "persons_without_valid_municipality": 76
+        },
+        {
+          "year": 2021,
+          "rows": 1113,
+          "persons": 1675,
+          "valid_municipalities_with_positive_record": 463,
+          "persons_without_valid_municipality": 13
+        },
+        {
+          "year": 2022,
+          "rows": 1001,
+          "persons": 1464,
+          "valid_municipalities_with_positive_record": 421,
+          "persons_without_valid_municipality": 8
+        },
+        {
+          "year": 2023,
+          "rows": 1200,
+          "persons": 1843,
+          "valid_municipalities_with_positive_record": 502,
+          "persons_without_valid_municipality": 22
+        },
+        {
+          "year": 2024,
+          "rows": 1147,
+          "persons": 1822,
+          "valid_municipalities_with_positive_record": 485,
+          "persons_without_valid_municipality": 18
+        },
+        {
+          "year": 2025,
+          "rows": 998,
+          "persons": 1576,
+          "valid_municipalities_with_positive_record": 438,
+          "persons_without_valid_municipality": 1
+        }
+      ]
+    }
+  },
+  "bundled_quality_report": [
+    {
+      "dataset": "rnpdno_total",
+      "schema_ok": "true",
+      "total_rows": "57373",
+      "missing_cvegeo": "0",
+      "missing_state": "0",
+      "duplicates": "0",
+      "invalid_year": "0",
+      "invalid_month": "0",
+      "sex_total_mismatch": "0",
+      "match_rate_pct": "100.0"
+    },
+    {
+      "dataset": "rnpdno_disappeared_not_located",
+      "schema_ok": "true",
+      "total_rows": "34617",
+      "missing_cvegeo": "0",
+      "missing_state": "0",
+      "duplicates": "0",
+      "invalid_year": "0",
+      "invalid_month": "0",
+      "sex_total_mismatch": "0",
+      "match_rate_pct": "100.0"
+    },
+    {
+      "dataset": "rnpdno_located_alive",
+      "schema_ok": "true",
+      "total_rows": "37379",
+      "missing_cvegeo": "0",
+      "missing_state": "0",
+      "duplicates": "0",
+      "invalid_year": "0",
+      "invalid_month": "0",
+      "sex_total_mismatch": "0",
+      "match_rate_pct": "100.0"
+    },
+    {
+      "dataset": "rnpdno_located_dead",
+      "schema_ok": "true",
+      "total_rows": "9936",
+      "missing_cvegeo": "0",
+      "missing_state": "0",
+      "duplicates": "0",
+      "invalid_year": "0",
+      "invalid_month": "0",
+      "sex_total_mismatch": "0",
+      "match_rate_pct": "100.0"
+    }
+  ],
+  "cross_status_reconciliation": {
+    "total_persons": 269507,
+    "component_persons": 269164,
+    "total_minus_components": 343,
+    "discrepant_cells": 75,
+    "cells_components_exceed_total": 40,
+    "discrepant_cells_all_four_observed": 16,
+    "discrepant_cells_with_missing_series": 59,
+    "missing_series_convention": "Absent rows contribute zero only to sums of available records in this diagnostic; they are not certified zeros or panel imputations.",
+    "annual_total_minus_components": {
+      "2022": -1,
+      "2023": -3,
+      "2024": -7,
+      "2025": 354
+    },
+    "discrepant_cells_detail": [
+      {
+        "cvegeo": "01001",
+        "year": 2025,
+        "month": 6,
+        "total": 24,
+        "component_sum": 25,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "04003",
+        "year": 2025,
+        "month": 12,
+        "total": 11,
+        "component_sum": 7,
+        "total_minus_components": 4,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "08037",
+        "year": 2022,
+        "month": 5,
+        "total": 8,
+        "component_sum": 7,
+        "total_minus_components": 1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09002",
+        "year": 2025,
+        "month": 12,
+        "total": 19,
+        "component_sum": 4,
+        "total_minus_components": 15,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09003",
+        "year": 2023,
+        "month": 4,
+        "total": 11,
+        "component_sum": 12,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09003",
+        "year": 2025,
+        "month": 8,
+        "total": 18,
+        "component_sum": 19,
+        "total_minus_components": -1,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "09003",
+        "year": 2025,
+        "month": 12,
+        "total": 15,
+        "component_sum": 3,
+        "total_minus_components": 12,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09004",
+        "year": 2025,
+        "month": 12,
+        "total": 6,
+        "component_sum": 3,
+        "total_minus_components": 3,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09005",
+        "year": 2025,
+        "month": 4,
+        "total": 21,
+        "component_sum": 22,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09005",
+        "year": 2025,
+        "month": 5,
+        "total": 38,
+        "component_sum": 39,
+        "total_minus_components": -1,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "09005",
+        "year": 2025,
+        "month": 6,
+        "total": 32,
+        "component_sum": 33,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09005",
+        "year": 2025,
+        "month": 12,
+        "total": 31,
+        "component_sum": 10,
+        "total_minus_components": 21,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09006",
+        "year": 2022,
+        "month": 5,
+        "total": 2,
+        "component_sum": 3,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09006",
+        "year": 2025,
+        "month": 4,
+        "total": 14,
+        "component_sum": 15,
+        "total_minus_components": -1,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "09006",
+        "year": 2025,
+        "month": 6,
+        "total": 21,
+        "component_sum": 22,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09006",
+        "year": 2025,
+        "month": 12,
+        "total": 8,
+        "component_sum": 2,
+        "total_minus_components": 6,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09007",
+        "year": 2025,
+        "month": 4,
+        "total": 36,
+        "component_sum": 38,
+        "total_minus_components": -2,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09007",
+        "year": 2025,
+        "month": 6,
+        "total": 40,
+        "component_sum": 41,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09007",
+        "year": 2025,
+        "month": 7,
+        "total": 53,
+        "component_sum": 54,
+        "total_minus_components": -1,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "09007",
+        "year": 2025,
+        "month": 12,
+        "total": 45,
+        "component_sum": 9,
+        "total_minus_components": 36,
+        "series_without_record": [
+          "rnpdno_located_alive"
+        ]
+      },
+      {
+        "cvegeo": "09009",
+        "year": 2025,
+        "month": 12,
+        "total": 2,
+        "component_sum": 0,
+        "total_minus_components": 2,
+        "series_without_record": [
+          "rnpdno_disappeared_not_located",
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09010",
+        "year": 2025,
+        "month": 5,
+        "total": 20,
+        "component_sum": 21,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09010",
+        "year": 2025,
+        "month": 12,
+        "total": 11,
+        "component_sum": 4,
+        "total_minus_components": 7,
+        "series_without_record": [
+          "rnpdno_located_alive"
+        ]
+      },
+      {
+        "cvegeo": "09011",
+        "year": 2025,
+        "month": 12,
+        "total": 9,
+        "component_sum": 3,
+        "total_minus_components": 6,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09012",
+        "year": 2025,
+        "month": 4,
+        "total": 13,
+        "component_sum": 14,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09012",
+        "year": 2025,
+        "month": 6,
+        "total": 17,
+        "component_sum": 18,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09012",
+        "year": 2025,
+        "month": 12,
+        "total": 19,
+        "component_sum": 5,
+        "total_minus_components": 14,
+        "series_without_record": [
+          "rnpdno_located_alive"
+        ]
+      },
+      {
+        "cvegeo": "09013",
+        "year": 2025,
+        "month": 4,
+        "total": 10,
+        "component_sum": 11,
+        "total_minus_components": -1,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "09013",
+        "year": 2025,
+        "month": 5,
+        "total": 18,
+        "component_sum": 19,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09013",
+        "year": 2025,
+        "month": 12,
+        "total": 10,
+        "component_sum": 4,
+        "total_minus_components": 6,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09014",
+        "year": 2025,
+        "month": 12,
+        "total": 10,
+        "component_sum": 4,
+        "total_minus_components": 6,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09015",
+        "year": 2023,
+        "month": 1,
+        "total": 27,
+        "component_sum": 28,
+        "total_minus_components": -1,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "09015",
+        "year": 2025,
+        "month": 4,
+        "total": 25,
+        "component_sum": 27,
+        "total_minus_components": -2,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "09015",
+        "year": 2025,
+        "month": 7,
+        "total": 47,
+        "component_sum": 48,
+        "total_minus_components": -1,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "09015",
+        "year": 2025,
+        "month": 12,
+        "total": 35,
+        "component_sum": 12,
+        "total_minus_components": 23,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09016",
+        "year": 2025,
+        "month": 12,
+        "total": 8,
+        "component_sum": 2,
+        "total_minus_components": 6,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09017",
+        "year": 2025,
+        "month": 4,
+        "total": 24,
+        "component_sum": 25,
+        "total_minus_components": -1,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "09017",
+        "year": 2025,
+        "month": 5,
+        "total": 13,
+        "component_sum": 14,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09017",
+        "year": 2025,
+        "month": 6,
+        "total": 12,
+        "component_sum": 13,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "09017",
+        "year": 2025,
+        "month": 12,
+        "total": 17,
+        "component_sum": 4,
+        "total_minus_components": 13,
+        "series_without_record": [
+          "rnpdno_located_alive"
+        ]
+      },
+      {
+        "cvegeo": "16102",
+        "year": 2024,
+        "month": 5,
+        "total": 10,
+        "component_sum": 11,
+        "total_minus_components": -1,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "19004",
+        "year": 2025,
+        "month": 12,
+        "total": 1,
+        "component_sum": 0,
+        "total_minus_components": 1,
+        "series_without_record": [
+          "rnpdno_disappeared_not_located",
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "19006",
+        "year": 2025,
+        "month": 5,
+        "total": 37,
+        "component_sum": 38,
+        "total_minus_components": -1,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "19006",
+        "year": 2025,
+        "month": 12,
+        "total": 13,
+        "component_sum": 0,
+        "total_minus_components": 13,
+        "series_without_record": [
+          "rnpdno_disappeared_not_located",
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "19009",
+        "year": 2025,
+        "month": 12,
+        "total": 6,
+        "component_sum": 1,
+        "total_minus_components": 5,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "19011",
+        "year": 2025,
+        "month": 12,
+        "total": 1,
+        "component_sum": 0,
+        "total_minus_components": 1,
+        "series_without_record": [
+          "rnpdno_disappeared_not_located",
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "19012",
+        "year": 2025,
+        "month": 12,
+        "total": 9,
+        "component_sum": 1,
+        "total_minus_components": 8,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "19018",
+        "year": 2025,
+        "month": 12,
+        "total": 23,
+        "component_sum": 7,
+        "total_minus_components": 16,
+        "series_without_record": [
+          "rnpdno_located_alive"
+        ]
+      },
+      {
+        "cvegeo": "19019",
+        "year": 2025,
+        "month": 12,
+        "total": 3,
+        "component_sum": 0,
+        "total_minus_components": 3,
+        "series_without_record": [
+          "rnpdno_disappeared_not_located",
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "19021",
+        "year": 2025,
+        "month": 12,
+        "total": 35,
+        "component_sum": 8,
+        "total_minus_components": 27,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "19022",
+        "year": 2025,
+        "month": 12,
+        "total": 1,
+        "component_sum": 0,
+        "total_minus_components": 1,
+        "series_without_record": [
+          "rnpdno_disappeared_not_located",
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "19025",
+        "year": 2025,
+        "month": 12,
+        "total": 5,
+        "component_sum": 2,
+        "total_minus_components": 3,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "19026",
+        "year": 2025,
+        "month": 6,
+        "total": 30,
+        "component_sum": 31,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "19026",
+        "year": 2025,
+        "month": 12,
+        "total": 18,
+        "component_sum": 9,
+        "total_minus_components": 9,
+        "series_without_record": [
+          "rnpdno_located_alive"
+        ]
+      },
+      {
+        "cvegeo": "19031",
+        "year": 2025,
+        "month": 12,
+        "total": 33,
+        "component_sum": 4,
+        "total_minus_components": 29,
+        "series_without_record": [
+          "rnpdno_located_alive"
+        ]
+      },
+      {
+        "cvegeo": "19038",
+        "year": 2025,
+        "month": 12,
+        "total": 8,
+        "component_sum": 5,
+        "total_minus_components": 3,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "19039",
+        "year": 2022,
+        "month": 8,
+        "total": 67,
+        "component_sum": 68,
+        "total_minus_components": -1,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "19039",
+        "year": 2025,
+        "month": 12,
+        "total": 69,
+        "component_sum": 11,
+        "total_minus_components": 58,
+        "series_without_record": [
+          "rnpdno_located_alive"
+        ]
+      },
+      {
+        "cvegeo": "19041",
+        "year": 2025,
+        "month": 12,
+        "total": 9,
+        "component_sum": 0,
+        "total_minus_components": 9,
+        "series_without_record": [
+          "rnpdno_disappeared_not_located",
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "19045",
+        "year": 2025,
+        "month": 12,
+        "total": 4,
+        "component_sum": 1,
+        "total_minus_components": 3,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "19046",
+        "year": 2025,
+        "month": 12,
+        "total": 11,
+        "component_sum": 1,
+        "total_minus_components": 10,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "19048",
+        "year": 2025,
+        "month": 12,
+        "total": 7,
+        "component_sum": 2,
+        "total_minus_components": 5,
+        "series_without_record": [
+          "rnpdno_located_alive"
+        ]
+      },
+      {
+        "cvegeo": "21069",
+        "year": 2023,
+        "month": 12,
+        "total": 1,
+        "component_sum": 2,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "21169",
+        "year": 2025,
+        "month": 2,
+        "total": 1,
+        "component_sum": 2,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "22006",
+        "year": 2025,
+        "month": 8,
+        "total": 4,
+        "component_sum": 5,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "23005",
+        "year": 2024,
+        "month": 9,
+        "total": 62,
+        "component_sum": 63,
+        "total_minus_components": -1,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "23005",
+        "year": 2025,
+        "month": 8,
+        "total": 45,
+        "component_sum": 46,
+        "total_minus_components": -1,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "24008",
+        "year": 2025,
+        "month": 7,
+        "total": 3,
+        "component_sum": 4,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "24024",
+        "year": 2024,
+        "month": 11,
+        "total": 2,
+        "component_sum": 3,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "25004",
+        "year": 2024,
+        "month": 9,
+        "total": 7,
+        "component_sum": 8,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "25010",
+        "year": 2025,
+        "month": 9,
+        "total": 1,
+        "component_sum": 2,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "25012",
+        "year": 2024,
+        "month": 4,
+        "total": 16,
+        "component_sum": 17,
+        "total_minus_components": -1,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "26048",
+        "year": 2025,
+        "month": 1,
+        "total": 1,
+        "component_sum": 2,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      },
+      {
+        "cvegeo": "27004",
+        "year": 2024,
+        "month": 3,
+        "total": 29,
+        "component_sum": 30,
+        "total_minus_components": -1,
+        "series_without_record": []
+      },
+      {
+        "cvegeo": "30011",
+        "year": 2024,
+        "month": 5,
+        "total": 0,
+        "component_sum": 1,
+        "total_minus_components": -1,
+        "series_without_record": [
+          "rnpdno_total",
+          "rnpdno_located_alive",
+          "rnpdno_located_dead"
+        ]
+      }
+    ]
+  },
+  "checks": {
+    "zip_crc_ok": true,
+    "archive_unchanged": true,
+    "catalogue_unchanged": true,
+    "all_csv_schemas_expected": true,
+    "all_keys_unique": true,
+    "all_sex_totals_reconcile": true,
+    "all_count_domains_valid": true,
+    "all_date_domains_valid": true,
+    "all_statuses_expected": true,
+    "all_geo_formats_valid": true,
+    "all_global_months_present": true,
+    "cross_status_totals_reconcile": false,
+    "all_rows_have_valid_municipality": false
+  },
+  "sources": {
+    "osf_requested": "https://osf.io/4aymz/overview",
+    "dataset_doi_linked_by_readme": "https://doi.org/10.17605/OSF.IO/4AYMZ",
+    "repository": "https://github.com/marco-escobar/rnpdno-scraper",
+    "repository_head_verified": "f93fc65b42af01ee4c04dd52bfea3f4a3122a8eb",
+    "repository_head_date_utc": "2026-05-21T21:39:22Z",
+    "readme": "https://github.com/marco-escobar/rnpdno-scraper/blob/f93fc65b42af01ee4c04dd52bfea3f4a3122a8eb/README.md",
+    "scraper": "https://github.com/marco-escobar/rnpdno-scraper/blob/f93fc65b42af01ee4c04dd52bfea3f4a3122a8eb/scripts/scrapers/scrape_rnpdno_single_status.py",
+    "cleaning": "https://github.com/marco-escobar/rnpdno-scraper/blob/f93fc65b42af01ee4c04dd52bfea3f4a3122a8eb/scripts/processing/clean_pipeline.py",
+    "row_count_correction": "https://github.com/marco-escobar/rnpdno-scraper/commit/d350fb78f82afd1bd846e630eb8ac5ea2763ae0a",
+    "rescrape_history": "https://github.com/marco-escobar/rnpdno-scraper/commit/79e526a46afd863cb97021a4984012375b7dc3a4",
+    "verification_scope": "Public GitHub README, scraper, cleaning source, tree and commit history were read. OSF web returned HTTP 403; no remote OSF checksum/version comparison was obtained. The script itself makes no network requests."
+  },
+  "interpretation_limits": [
+    "No remote OSF version or checksum comparison; source identity is documentary.",
+    "No extraction timestamp per query or verified single snapshot cutoff.",
+    "Request month is known; official meaning of the date field remains unverified.",
+    "Positive rows only; request failures can be omitted by scraper, so absence is not certified zero.",
+    "Sentinel codes are preserved; 100% nonempty geographic codes is not 100% valid municipal assignment.",
+    "README's one-row count lag is explained by the verified Tijuana correction commit.",
+    "Parquet-to-CSV sums were checked previously with R Arrow, not rerun by this standard-library script."
+  ]
+}

@@ -1,0 +1,64 @@
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Warning messages:
+1: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+2: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+                                                                    check
+                                                                   <char>
+  1:                                                    dated_plan_exists
+  2:                                           pre_estimation_plan_frozen
+  3:                              previous_inputs_and_artifacts_preserved
+  4:                                           assignment_source_contract
+  5:                                              assignment_sample_exact
+ ---                                                                     
+400:       assignment_rule2020_unknown_eta20_attempt3_probability_support
+401: assignment_rule2020_unknown_eta20_attempt3_rounding_adjustment_audit
+402:    assignment_rule2020_unknown_eta20_attempt3_predictive_calibration
+403:                                         assignment_all_ten_accounted
+404:                                         assignment_all_fits_terminal
+     passed
+     <lgcl>
+  1:   TRUE
+  2:   TRUE
+  3:   TRUE
+  4:   TRUE
+  5:   TRUE
+ ---       
+400:   TRUE
+401:   TRUE
+402:   TRUE
+403:   TRUE
+404:   TRUE
+                                                                                                            detail
+                                                                                                            <char>
+  1:                                                                     Common plan required before either pilot.
+  2: Plan bytes agree with the hash fixed before the first posterior draw; later changes require separate addenda.
+  3:                      All 93 protected pre-LoTTA inputs/results retain their recorded sizes and SHA256 hashes.
+  4:                               2457 municipalities per historical rule; positive allocation, not bank receipt.
+  5:                                Exact source rows in fixed 55k-145k domain, including special-route assignees.
+ ---                                                                                                              
+400:              Native probabilities and hinge/jump identities obey independent six-digit rounding-error bounds.
+401:              All tiny clamps and separately classified cut/knot ambiguities agree with archived audit fields.
+402:          Independent segment indexing, bounded CODA rounding and seeded replicated assignments reproduce PPC.
+403:                                       Every predeclared fit must have an explicit completed or failed record.
+404:             Unconverged fits require the planned third attempt before this audit can call the pilot complete.
+      stage      scope
+     <char>     <char>
+  1:    all assignment
+  2:    all assignment
+  3:    all assignment
+  4:    all assignment
+  5:    all assignment
+ ---                  
+400:    all assignment
+401:    all assignment
+402:    all assignment
+403:    all assignment
+404:    all assignment
+
+404/404 checks passed; stage=all; scope=assignment.

@@ -1,0 +1,23 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: rdrobust
+Loading required package: HonestDiD
+Event covariance: security_log; n=1851; PSD=TRUE; all oracles=TRUE
+Event covariance: security_pc; n=1851; PSD=TRUE; all oracles=TRUE
+Event covariance: inegi_homicide; n=2457; PSD=TRUE; all oracles=TRUE
+Event covariance: sesnsp_homicide; n=957; PSD=TRUE; all oracles=TRUE
+Event covariance: total_crime; n=957; PSD=TRUE; all oracles=TRUE
+Event covariance: narcomenudeo; n=957; PSD=TRUE; all oracles=TRUE
+Wrote models/rd_event_sensitivity_events (42 rows, 14 cols)
+Wrote models/rd_event_sensitivity_covariance (294 rows, 4 cols)
+Wrote models/rd_event_sensitivity_support (6 rows, 16 cols)
+Wrote models/rd_event_sensitivity_samples (14742 rows, 6 cols)
+Wrote models/rd_event_sensitivity_covariance_oracles (18 rows, 10 cols)
+Wrote models/rd_event_sensitivity_sources (3 rows, 3 cols)

@@ -1,0 +1,31 @@
+LoTTA — revisión de implementación y factibilidad, 5 de octubre de 2026
+
+Conclusión: hay una función oficial para estudiar únicamente asignación y población. Es viable como diagnóstico de la regla; no estima la retirada2021 sin un diseño temporal adicional. No se instaló software ni se ajustaron modelos.
+
+Fuentes/versiones
+- Artículo solicitado v3: https://arxiv.org/abs/2406.11585v3, 30jun2025. HTML/PDF local y SHA256 en source_manifest.json.
+- Paquete enlazado directamente por el artículo: https://github.com/JuliaMKowalska/LoTTA, versión0.1.0, commit1fc3a9204828502e0f6ceb3aa03d412d2b1bdbc3 de10jun2025.
+- Réplica enlazada: https://github.com/JuliaMKowalska/RDD_unknown_cutoff, HEADade681e9baf62cd4b0e63cca7cde4e74c27c7733 de10nov2025. Es posterior a v3; no llamarlo snapshot de junio. Ambos ZIP exactos y metadatos de commits conservados aquí.
+
+Implementación auditada
+- R/functions_main.R:1216–1424: LoTTA_treatment(x,t,c_prior,...), sin argumento y. c_prior numérico fija c; lista clb/cub/alpha/beta permite Beta reescalada; cstart/cend/grid y pesos permiten prior discreto (con defecto abajo).
+- inst/models/LoTTA_treatment_CONT.txt:4–7: producto de Bernoulli individuales t[i], p(x) lineal por tramos crecientes y un salto. Priors: c reescala Beta(alpha,beta); j uniforme(jlb,1); ventanas y pendientes uniformes con restricciones de probabilidad y monotonicidad. El archivo DIS cambia prior de c a categórico; c fija usa LoTTA_treatment_c.txt.
+- inst/models/LoTTA_CONT_CONT.txt:4–9: y[i] normal y t[i] Bernoulli por unidad, parámetros compartidos; y combina recta local y términos cúbicos en colas, transición logística. Permite precisiones distintas según lado y distancia. No hay estado, municipio, matriz de correlación, efectos aleatorios ni sandwich. Independencia condicional entre unidades; no son idénticamente distribuidas incondicionalmente porque p y varianza dependen de x. No se puede etiquetar la salida como posterior agrupada por estado.
+- R/functions_main.R:864, inst/models/LoTTA_CONT_CONT.txt:32–48: priors de coeficientes normales con precisión0.0001 y ajustes por longitud de ventana en términos superiores; precisiones gamma(.01,.01), multiplicadores uniformes en las colas. Efecto=(a0r−a0l)/j. Módulos de resultado binario y sharp también disponibles.
+- R/normalize.R normaliza x antes de recortes internos; especificar población histórica original y documentar el soporte inicial. R/functions_model.R:23–36 construye límites con cuantiles de x y espacios entre valores únicos; verificar soporte de prior antes de lanzar JAGS.
+
+Heterogeneidad de reglas: Apéndice D
+Sí admite una mezcla finita de reglas y señala extensión a decisores sin corte. Requiere monotonía dentro de regla, continuidad de probabilidades de regla/tipo de cumplimiento y continuidad de resultados potenciales condicionados a ambos. El cociente identifica el efecto local de cumplidores asignados mediante esa regla concreta; generalizar a todos exige independencia y homogeneidad adicionales. Su denominador es masa conjunta de cumplidores y regla, no cumplimiento global. El texto aclara que su escenario estimable tiene un salto detectable dominante y alternativos demasiado pequeños para ser detectados. Es una extensión de identificación, no código para ajustar arbitrariamente varios cortes simultáneos. Las rutas especiales FORTASEG no invalidan automáticamente esa lógica, pero tampoco prueban sus supuestos. Fuente: https://arxiv.org/html/2406.11585v3#A4
+
+Fallos/precauciones concretos del paquete
+1. R/functions_model.R:629–640: con prior$weights provisto se comprueba longitud pero no se asigna a weights. probe_custom_prior.R, ejecutado sin JAGS, devuelve closure (stats::weights) en lugar de vector; el prior sin pesos personalizados devuelve double longitud21. Un prior discreto con masa especial en100k requiere reparar y versionar este defecto antes de uso. El prior Beta continuo y el corte fijo no recorren esa rama.
+2. Defaults efectivos de LoTTA_treatment: burnin5000, sample1000, adapt500, n.chains4; comentarios dicen sample5000/adapt1000. Fijar todos explícitamente.
+3. jlb=.2 impone j>0; posterior de salto positivo no demuestra que exista salto. Revisar acumulación junto a jlb, sensibilidad a cotas justificadas, ajuste predictivo y concentración/multimodalidad de c.
+4. Rama c fijo recalcula bounds(x,25) aunque se haya pasado otro n_min; usar n_min25 o parche documentado, no asumir que respeta otro valor.
+5. Errores de run.jags se capturan devolviendo inicializaciones. Un wrapper debe exigir JAGS_output y muestras finitas, diagnósticos de cadenas, ESS/Rhat y conservación de warnings; una lista devuelta no equivale a ajuste exitoso.
+
+Dependencias locales observadas
+R4.5.3 compatible con requisitoR>=4.4.0. DESCRIPTION depende de runjags/ggplot2/ggpubr e importa stats/bayestestR/utils. Están bayestestR0.17.0 y ggplot2 4.0.3; no están LoTTA, runjags, rjags, ggpubr, coda en bibliotecas examinadas. No se detectó ejecutablejags enPATH. JAGS externo es necesario; no se instaló nada. rjags no es dependencia directa declarada de LoTTA; su necesidad depende del método/backend elegido por runjags.
+
+Piloto mínimo propuesto (sin ejecutarlo)
+Una fila por municipio y año de regla, analizar2019 y2020 por separado. X=population_rule; T=receipt_rule_year (asignación positiva, no recepción bancaria), conservar todos los municipios dentro de soporte X preespecificado. No excluir asignados debajo100k. Evitar mezcla de reglas/años. Candidato principal c fijo100k y diagnóstico desconocido con soporte y prior institucional fijados antes de outcomes; respetar huecos observacionales y reportar intervalos, no precisión artificial dentro de huecos. Usar LoTTA_treatment, no LoTTA_fuzzy_CONT con outcome seleccionado. Comparar ajuste predictivo, sensibilidad jlb y soporte, cadenas y posterior de c/j; siempre etiquetar independencia condicional y límites institucionales. No tomar MAP de c y tratarlo como conocido para inferencia posterior de efectos: se perdería incertidumbre. Para retirada2021 habría que integrar un contraste temporal/covarianza y justificar estabilidad contrafactual; esta implementación transversal no lo resuelve.

@@ -1,0 +1,11 @@
+{
+  "reference_rows": 12,
+  "event_rows": 28,
+  "figure_data_sha256": "e2ad33a236752aebd2dd2bc39d0c6af5848acdbc30e53f26e615a074d20471d0",
+  "protected_sources_unchanged": true,
+  "validation_checks": 272,
+  "visual_qa": "Both scientific figures inspected. No clipping, missing intervals or unreadable labels. Forest ticks include negative and positive values.",
+  "count_scale_diagnostics_verified": true,
+  "input_and_legacy_sha256_verified": true,
+  "figure_builder_sha256": "58d8ae6f47d43a97dbcbf353e46b3667261b424af073ec5a63de1911d52517fe"
+}

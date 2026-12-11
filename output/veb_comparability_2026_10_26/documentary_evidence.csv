@@ -1,0 +1,9 @@
+topic,local_source,evidence,extraction_lines
+retrospective,tmp/coauthor_2026_10_26/veb_methodology.txt,"In 2022, information since 2018 was collected retrospectively.",45-50
+monthly,tmp/coauthor_2026_10_26/veb_methodology.txt,"From 2022, information was collected monthly; supplied methodology describes coverage through 2024.",45-50
+search_transition,tmp/coauthor_2026_10_26/veb_methodology.txt,"Twitter searches January 2018 to February 2023; Google News examples start March 2023, with unchanged keywords and human verification claimed by authors.",127-131;159-167
+news_bias,tmp/coauthor_2026_10_26/veb_methodology.txt,"Methodology acknowledges news-source bias, high-impact-event selection and reporting constraints from violence.",109-125
+two_sources,tmp/coauthor_2026_10_26/veb_methodology.txt,Events verified against at least two consistent information sources; those sources are absent from CSV.,154-157
+fatal_taxonomy,tmp/coauthor_2026_10_26/veb_methodology.txt,Atentado is aggression without deaths; Ataque armado results in deaths; Asesinato is deprivation of life. Labels can overlap within event across victims.,85-106
+event_location,tmp/coauthor_2026_10_26/veb_dictionary.txt,"Geographic code identifies event occurrence municipality, not necessarily municipality governed by victim.",187-191
+scope_expansion,tmp/coauthor_2026_10_26/veb_methodology.txt,Original focus on electoral violence around 2022 and retrospective election comparisons for 2018–2021 expanded to continuous political-criminal violence across the political cycle. Exact event-specific scope/version flags are unavailable.,13-32

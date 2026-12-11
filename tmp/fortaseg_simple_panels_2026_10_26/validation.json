@@ -1,0 +1,91 @@
+{
+  "source": "output/coauthor_2026_10_26/fortaseg_assignments_2016_2020.csv",
+  "source_sha256": "54f59c7dbb37d941ce305aa0e6f1db377dfd6ed9ed08ca5ddd50230d734ff04e",
+  "source_unchanged": true,
+  "columns": [
+    "cvegeo",
+    "entidad",
+    "municipio",
+    "anio",
+    "asignacion_mxn_nominales"
+  ],
+  "exports": [
+    {
+      "filename": "fortaseg_panel_completo_2016_2020.csv",
+      "rows": 12390,
+      "municipalities": 2478,
+      "sha256": "0b85fd0fb705245f5722ff43ea4fe9da6f898bc7bd982fabf4fb5f30925207a0",
+      "annual_summary": [
+        {
+          "year": 2016,
+          "rows": 2478,
+          "municipalities_with_allocation": 308,
+          "assigned_nominal_mxn": 5874397849
+        },
+        {
+          "year": 2017,
+          "rows": 2478,
+          "municipalities_with_allocation": 300,
+          "assigned_nominal_mxn": 4921700000
+        },
+        {
+          "year": 2018,
+          "rows": 2478,
+          "municipalities_with_allocation": 300,
+          "assigned_nominal_mxn": 4921700000
+        },
+        {
+          "year": 2019,
+          "rows": 2478,
+          "municipalities_with_allocation": 252,
+          "assigned_nominal_mxn": 3930824098
+        },
+        {
+          "year": 2020,
+          "rows": 2478,
+          "municipalities_with_allocation": 286,
+          "assigned_nominal_mxn": 3921700000
+        }
+      ]
+    },
+    {
+      "filename": "fortaseg_panel_beneficiarios_2016_2020.csv",
+      "rows": 1850,
+      "municipalities": 370,
+      "sha256": "41363af9cdc4137d8c6b383b13f1f09fa2f1ce49586ae9a7ae16088a0a9c9ba7",
+      "annual_summary": [
+        {
+          "year": 2016,
+          "rows": 370,
+          "municipalities_with_allocation": 308,
+          "assigned_nominal_mxn": 5874397849
+        },
+        {
+          "year": 2017,
+          "rows": 370,
+          "municipalities_with_allocation": 300,
+          "assigned_nominal_mxn": 4921700000
+        },
+        {
+          "year": 2018,
+          "rows": 370,
+          "municipalities_with_allocation": 300,
+          "assigned_nominal_mxn": 4921700000
+        },
+        {
+          "year": 2019,
+          "rows": 370,
+          "municipalities_with_allocation": 252,
+          "assigned_nominal_mxn": 3930824098
+        },
+        {
+          "year": 2020,
+          "rows": 370,
+          "municipalities_with_allocation": 286,
+          "assigned_nominal_mxn": 3921700000
+        }
+      ]
+    }
+  ],
+  "preview_note": "The internal worksheet renderer displays numeric-looking identifiers without leading zeros. Exported CSV values were independently re-read and retain all five characters; import cvegeo as text in spreadsheet applications."
+}

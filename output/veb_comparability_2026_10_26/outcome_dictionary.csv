@@ -1,0 +1,9 @@
+outcome,definition,grain,zero_meaning
+all_political_events,Any of the six recorded political-criminal event types.,Unique id_evento per municipality-year; unions across victim rows,No matching record under the coverage assumption; not proof of no violence
+all_severe_legacy,"Any victim row labelled Asesinato or Atentado; legacy filter, excludes armed-attack-only events.",Unique id_evento per municipality-year; unions across victim rows,No matching record under the coverage assumption; not proof of no violence
+all_murders,Any victim row labelled Asesinato.,Unique id_evento per municipality-year; unions across victim rows,No matching record under the coverage assumption; not proof of no violence
+registry_lethal,Any victim row labelled Asesinato or Ataque armado. Methodology defines Ataque armado as aggression resulting in deaths.,Unique id_evento per municipality-year; unions across victim rows,No matching record under the coverage assumption; not proof of no violence
+registry_severe,"Any victim row labelled Asesinato, Atentado or Ataque armado.",Unique id_evento per municipality-year; unions across victim rows,No matching record under the coverage assumption; not proof of no violence
+mayor_attacks,Same row has primary category Alcalde(sa) and type Asesinato or Atentado.,Unique id_evento per municipality-year; unions across victim rows,No matching record under the coverage assumption; not proof of no violence
+mayor_murders,Same row has primary category Alcalde(sa) and type Asesinato.,Unique id_evento per municipality-year; unions across victim rows,No matching record under the coverage assumption; not proof of no violence
+mayor_attacks_any_category,Same row has any category Alcalde(sa) and type Asesinato or Atentado.,Unique id_evento per municipality-year; unions across victim rows,No matching record under the coverage assumption; not proof of no violence

@@ -1,0 +1,3 @@
+2026-10-26 15:23:03,342 INFO Notebook built and format validated; interpreter=/Users/ale_romero/Downloads/DesapariciónFORTASEG/tmp/coauthor_2026_10_26/notebook_venv/bin/python
+2026-10-26 15:23:03,798 INFO Executing notebook with kernel: fortaseg-audit
+2026-10-26 15:23:04,664 INFO Successful execution and saved-output checks: {'nbformat_valid': True, 'execution_order_valid': True, 'code_cells': 14, 'error_outputs': 0, 'embedded_png_outputs': 2, 'global_kernel_installed': False, 'builder': 'Codigo/05_figures_tables/77_coauthor_exploration_notebook.py'}

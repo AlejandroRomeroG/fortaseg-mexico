@@ -1,0 +1,21 @@
+variable,descripcion
+cvegeo,"Clave municipal de cinco digitos. Leer como texto; catalogo fijo del panel FORTASEG, no equivalencia historica de fronteras."
+entidad,Nombre de entidad en catalogo FORTASEG.
+municipio,Nombre de municipio en catalogo FORTASEG.
+beneficiario_2016_2020,1 si tuvo asignacion positiva al menos un ano 2016–2020; 370 unidades.
+asignado_2020,1 si tuvo asignacion positiva en 2020; 286 unidades.
+historia_fortaseg,Asignado 2020 / asignado solo antes de 2020 / nunca asignado 2016–2020.
+anio,Ano calendario. Panel balanceado 2016–2025; 2026 se entrega aparte.
+asignacion_mxn_nominales,Asignacion original 2016–2020 en pesos nominales; NA 2021–2025 porque el insumo acaba en 2020. No gasto ejercido.
+lee_ventana_disponible,"1 para 2016–2021; 0 despues. Disponibilidad temporal de la lista, no prueba de exhaustividad."
+veb_ventana_completa_disponible,1 para 2018–2025; 0 antes. No se usa 2017 parcial. No prueba de exhaustividad.
+veb_revision_cargo_post2021_disponible,1 para 2022–2025; excepciones de cargo revisadas solo en esta ventana. No equivale a validar todos los cargos.
+regimen_captura_veb,"Proceso documentado por VEB; 2018–2021 retrospectivo, mensual desde 2022, cambio de buscador en marzo 2023."
+lee_ataques,Ataques a alcaldes target_type1 segun lista Lee original. Municipio representado. Suma fatales y no fatales.
+lee_fatales,Resultado fatal para el alcalde segun Lee.
+lee_no_fatales,Intentos fallidos segun Lee; no todas las amenazas o secuestros.
+veb_agresiones_clave_publicada,"Eventos con cat_puesto1 Alcalde(sa), tipo Asesinato/Atentado/Ataque armado. Clave de ocurrencia publicada; incluye electos/suplentes etiquetados."
+veb_sin_electo_suplente_clave_publicada,"Filtro anterior excluyendo texto electo/electa/suplente en puestos. Cribado, no tenencia validada ni validacion de objetivo directo."
+veb_sin_electo_suplente_geo_sensibilidad,Mismo cribado; sustituye clave solo cuando municipio representado viene de vinculo Lee o se explicita en puesto1. Resto conserva clave publicada. Armonizacion incompleta.
+veb_revision_cargo_post2021,Revision parcial del cargo desde 2022: agrega 5 registros fuera de cat1Alcalde y excluye Coxquihui electo. Admite 3 registros con licencia. Geografia de sensibilidad. No valida ataques personales comparables con Lee.
+veb_revision_cargo_sin_licencia_post2021,Revision anterior excluyendo 3 registros con licencia documentada. No prueba ejercicio efectivo en todos los casos restantes.

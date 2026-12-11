@@ -1,0 +1,117 @@
+\section{Empirical Strategy}
+\label{sec:empirical-strategy}
+
+We study the disappearance of FORTASEG in 2021 as the withdrawal of an earmarked federal public-security grant. Because the program ended nationally, there is no untreated post-2020 state or calendar year. The empirical variation comes from municipalities that lost different-sized active 2020 transfers and municipalities that never received FORTASEG.
+
+We study two distinct comparisons. The local population-threshold design uses the observed eligibility margin and changes around abolition. The national exposure design compares municipalities with different final allocations using continuous-treatment DID. Both require substantive identifying assumptions: FORTASEG recipients were selected through administrative criteria related to population, crime, institutional capacity, and public-security priorities. In the national design, we define the causal objects before choosing the estimator, following \citet{callaway2021continuous}; the target is the effect of losing a particular dose relative to losing no grant, rather than the coefficient of a linear projection.
+
+\input{sections/rd_design}
+
+\subsection{Preferred CGBS Continuous-Treatment DID}
+
+Let \(D_m\) denote direct 2020 FORTASEG-loss exposure: the municipality's 2020 allocation divided by average 2017--2019 non-FORTASEG revenue, in percentage points. It is positive for 2020 recipients, zero for never recipients, and fixed before the national withdrawal. Past-only recipients are excluded because they had no active 2020 allocation to lose.
+
+The data-driven estimator of \citet{callaway2021continuous} currently requires two periods and a balanced panel. Following the authors' recommended implementation for multi-period applications, we define
+\begin{align}
+\overline Y_m^{pre} &= \frac{1}{4}\sum_{t=2017}^{2020}Y_{mt}, &
+\overline Y_m^{post} &= \frac{1}{4}\sum_{t=2021}^{2024}Y_{mt}, &
+\Delta Y_m &= \overline Y_m^{post}-\overline Y_m^{pre}.
+\end{align}
+The outcome-specific sample retains only municipalities observed in all eight years. This yields one pre and one post observation per municipality while keeping \(D_m\) unchanged on both rows.
+
+For each positive dose \(d\), the primary dose-specific estimand is
+\begin{equation}
+ATT(d\mid d)
+=E\!\left[Y_2(d)-Y_2(0)\mid D=d\right],
+\end{equation}
+the effect of dose \(d\) relative to zero for municipalities that actually experienced \(d\). The standard parallel-trends assumption is
+\begin{equation}
+E[\Delta Y(0)\mid D=d]=E[\Delta Y(0)\mid D=0]
+\quad\text{for every }d>0.
+\end{equation}
+Under this condition,
+\begin{equation}
+ATT(d\mid d)=E[\Delta Y\mid D=d]-E[\Delta Y\mid D=0].
+\end{equation}
+The scalar summary is
+\begin{equation}
+ATT^{loc}
+=E[ATT(D\mid D)\mid D>0]
+=E[\Delta Y\mid D>0]-E[\Delta Y\mid D=0].
+\end{equation}
+Thus \(ATT^{loc}\) is the positive-dose versus zero-dose DID on the same balanced sample. It averages level effects using the observed dose distribution among exposed municipalities.
+
+For the dose curve, we subtract the estimated mean change among never recipients and, among positive-dose municipalities, fit the data-adaptive cubic B-spline procedure of \citet{callaway2021continuous} and \citet{chen2024adaptive}:
+\begin{equation}
+\Delta Y_m-\widehat E[\Delta Y\mid D=0]
+=\psi_{\widehat K}(D_m)'\widehat\beta+u_m.
+\end{equation}
+The sieve dimension \(\widehat K\) is selected by the Chen--Christensen--Kankanala procedure. We report the fitted \(ATT(d\mid d)\) curve on the interior 5th--95th percentile positive-dose support with a 95 percent uniform confidence band.
+
+The derivative of this curve is not a causal marginal response under standard parallel trends. Such an interpretation requires the stronger condition that the path under every dose for the entire treated population equals the path observed for the group selecting that dose. Because pre-treatment outcomes cannot validate this strong-parallel-trends restriction, average causal responses are exploratory and are not part of the main results.
+
+The official \texttt{contdid} 0.1.0 implementation does not currently support covariates. Consequently, the preferred CGBS estimate is unconditional and does not include the state-by-year fixed effects used in earlier linear specifications. This is a substantive limitation, not a cosmetic software choice. We retain the former fixed-effects slope only as a non-primary benchmark and do not interpret it as an ATT or average causal response under heterogeneous dose effects.
+
+\subsection{Aggregate Level-Effect Event Study}
+
+The dynamic diagnostic uses the dose-distribution-weighted level effect, which \citet{callaway2021continuous} show is equivalent to binarizing positive versus zero exposure:
+\begin{equation}
+ATT_{\tau}^{loc}
+=E[Y_{m\tau}-Y_{m,2020}\mid D_m>0]
+-E[Y_{m\tau}-Y_{m,2020}\mid D_m=0].
+\end{equation}
+We estimate this quantity for 2017--2024 on the same outcome-specific balanced sample, with 2020 normalized to zero. Inference uses municipality-level influence functions and a 9,999-draw Gaussian multiplier bootstrap, yielding a band simultaneous over event years. We report Wald and max-\(t\) joint tests for 2017--2019.
+
+The leads are not pure pre-program placebos because FORTASEG operated before 2021. They show whether 2020 recipients and never recipients already had different trajectories before abolition. These tests are diagnostics, not validity proofs: non-rejection would not prove parallel trends, and no pretrend test can validate strong parallel trends \citep{roth2023trending,rambachan2023credible}.
+
+\subsection{Historical Reliance as a Secondary Exposure}
+
+For comparison with earlier versions of the design, we retain a linear TWFE benchmark using
+\begin{equation}
+Dep_m^{hist}=
+\frac{1}{5}\sum_{t=2016}^{2020}
+\frac{FORTASEG_{mt}}{Revenue_{mt}}.
+\end{equation}
+This measure captures average annual reliance on FORTASEG over the program period. It is useful for describing historical dependence, but it is neither the preferred shock measure nor a CGBS estimand because some historically exposed municipalities were no longer receiving the grant in 2020.
+
+\subsection{Extensive and Intensive Margins}
+
+As a supplementary linear benchmark, we separate losing any active grant from the association with larger losses among recipients:
+\begin{equation}
+Y_{mt}=\alpha_m+\theta_{s(m)t}
++\delta\left(Post2021_t\times R_m\right)
++\gamma\left(Post2021_t\times \widetilde{D}_m^{2020}\right)
++\varepsilon_{mt},
+\end{equation}
+where \(R_m=1\) if municipality \(m\) received FORTASEG in 2020, and \(\widetilde{D}_m^{2020}=R_m(D_m^{2020}-\bar{D}^{2020}_{+})\) is the direct-loss exposure centered among 2020 recipients. The coefficient \(\delta\) compares a 2020 recipient at the mean positive loss with never-recipient municipalities, while \(\gamma\) is an additional linear slope among recipients. Neither coefficient replaces the CGBS \(ATT(d\mid d)\) curve, and \(\gamma\) is not interpreted as a causal marginal response.
+
+\subsection{Fiscal Pass-Through}
+
+For fiscal incidence, a log outcome is less directly interpretable than a level equation. We therefore estimate
+\begin{equation}
+\frac{SecuritySpend_{mt}^{real}}{Pop_{m,2020}}
+=\alpha_m+\theta_{s(m)t}
++\lambda\left(Post2021_t\times
+\frac{FORTASEG_{m,2020}^{real}}{Pop_{m,2020}}\right)
++\varepsilon_{mt}.
+\end{equation}
+The coefficient \(\lambda\) is measured in pesos of fiscal outcome per capita per peso of 2020 FORTASEG allocation per capita. We estimate this equation for gross public-security spending, public-security spending net of the annual FORTASEG allocation, non-security municipal expenditure, the total municipal budget, own-source revenue, broad federal transfers, and FORTAMUN. This asks whether the withdrawn grant appears in gross security spending and whether exposed municipalities experienced offsetting changes in other fiscal margins. Because \(\lambda\) is a linear marginal-response parameter, it is a descriptive TWFE benchmark rather than a primary CGBS causal estimand. FORTAMUN and revenue categories are outcomes in this exercise, not controls, because they may themselves respond after the abolition. The allocation-net equation is diagnostic only: because the current fiscal data do not separate federal financing, municipal matching funds, execution, and own-source security effort, it should not be interpreted as a direct estimate of municipal effort.
+
+\subsection{Recorded Retail-Drug Offenses}
+
+The main rate specification for recorded retail-drug offenses uses the CGBS level-effect estimator and aggregate event study described above. As a separate functional-form benchmark, we also retain a linear fixed-effects PPML model for counts:
+\begin{equation}
+E[C_{mt}\mid\cdot]
+=\exp\left[
+\alpha_m+\theta_{s(m)t}
++\beta\left(Post2021_t\times D_m^{2020}\right)
++\log(Pop_{mt})
+\right],
+\end{equation}
+where \(C_{mt}\) is the count of recorded retail-drug offenses and \(\log(Pop_{mt})\) is included as an offset. PPML preserves zero counts and avoids extreme rate variation in small municipalities. We do not treat it as the same estimand as OLS on rates; it answers a related count-model question.
+
+\subsection{Inference}
+
+The CGBS dose curves use the data-adaptive CCK sieve choice and 999 bootstrap draws internal to \texttt{contdid} to form uniform confidence bands. The overall \(ATT^{loc}\) uses the package's influence-function standard error and normal confidence interval. The aggregate event study uses municipality-level influence functions and 9,999 Gaussian multiplier draws for uniform bands and max-\(t\) pretrend tests.
+
+The CGBS implementation is unconditional because \texttt{contdid} 0.1.0 does not support covariates or state-year fixed effects. The older linear benchmarks retain municipality and state-year fixed effects, municipality- or state-clustered inference, state wild-cluster bootstrap \(p\)-values, leave-one-state-out diagnostics, trimming and winsorization, population weighting, predetermined baseline covariates interacted with year, PPML count models, and Rambachan--Roth sensitivity. Those checks describe the robustness of the linear benchmark; they do not supply covariate adjustment or sensitivity analysis for the primary CGBS estimator.

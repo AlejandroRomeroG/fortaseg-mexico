@@ -1,0 +1,9 @@
+cve_ent,state_name,fiscal_municipalities,n_historical,n_assigned_2020,n_never_assigned,n_past_only,n_no_fixed,n_no_training,n_incomplete_followup,n_treated,n_donors,status
+"02","Baja California",7,5,5,2,0,2,0,0,5,0,"no_donors"
+"03","Baja California Sur",5,5,4,1,0,0,0,0,4,1,"single_donor"
+"06","Colima",10,10,4,6,0,0,0,0,4,6,"sdid"
+"09","Ciudad de México",16,16,16,0,0,0,16,0,0,0,"no_groups"
+"11","Guanajuato",46,46,17,21,8,0,2,0,17,19,"sdid"
+"23","Quintana Roo",11,10,4,2,5,1,0,0,4,1,"single_donor"
+"25","Sinaloa",20,18,6,11,3,2,0,0,6,9,"sdid"
+"27","Tabasco",17,17,11,2,4,0,1,0,10,2,"sdid"

@@ -1,0 +1,35 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: jsonlite
+Wrote models/lotta_withdrawal_scales (6 rows, 11 cols)
+Wrote models/lotta_withdrawal_support (6 rows, 11 cols)
+Wrote models/lotta_withdrawal_samples (14742 rows, 13 cols)
+Wrote models/lotta_withdrawal_state_support (184 rows, 6 cols)
+Wrote models/lotta_withdrawal_drift_anchors (12 rows, 7 cols)
+Wrote models/lotta_withdrawal_chain_plan (360 rows, 10 cols)
+Wrote models/lotta_withdrawal_sources (6 rows, 3 cols)
+Wrote models/lotta_withdrawal_model_dictionary (5 rows, 5 cols)
+Prepared six audited samples and five fixed models; no MCMC in prepare stage.
+        outcome_id n_universe n_complete n_domain     n n_left n_right n_states
+            <char>      <int>      <int>    <int> <int>  <int>   <int>    <int>
+1:    security_log       2457       2035      246   220    155      65       30
+2:     security_pc       2457       2035      246   220    155      65       30
+3:  inegi_homicide       2457       2457      246   246    177      69       31
+4: sesnsp_homicide       2457       1151      246   243    174      69       31
+5:     total_crime       2457       1151      246   243    174      69       31
+6:    narcomenudeo       2457       1151      246   243    174      69       31
+   recipients_below min_population max_population
+              <int>          <num>          <num>
+1:               37          55013         144911
+2:               37          55013         144911
+3:               43          55013         144911
+4:               43          55013         144911
+5:               43          55013         144911
+6:               43          55013         144911

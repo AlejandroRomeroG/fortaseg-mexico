@@ -1,0 +1,41 @@
+Loading required package: data.table
+Loading required package: dplyr
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:data.table’:
+
+    between, first, last
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+Loading required package: tidyr
+Loading required package: stringr
+Loading required package: stringi
+Loading required package: jsonlite
+Loading required package: xml2
+Loading required package: readxl
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: sf
+Linking to GEOS 3.13.0, GDAL 3.8.5, PROJ 9.5.1; sf_use_s2() is TRUE
+[PASS] formula_inventory_covers_all_active_years -- 2016=100; 2017=100; 2018=100
+[PASS] official_2019_special_rosters_are_complete_and_pass_thresholds -- MET=13; MF=2; MPto=3
+[PASS] municipality_year_panel_has_expected_grain_and_counts -- 2019/2457/252/234/252; 2020/2457/286/238/NA
+[PASS] reconstructed_2019_union_matches_all_observed_beneficiaries -- TP=252; FP=0; FN=0
+[PASS] reconstructed_2020_population_rule_is_a_perfect_sufficient_subset -- TP=238; FP=0; FN=48; recall=0.8322
+[PASS] unresolved_2020_roster_is_exactly_the_below_100k_observed_group -- rows=48; min_pop=50441; max_pop=99135
+[PASS] unreconstructed_rules_are_explicitly_blocked_not_imputed -- 2016:full_principal_index_plus_complement:blocked; 2017:full_top_300_index:blocked; 2018:full_top_300_index_after_exclusions:blocked; 2020:full_six_criterion_union:blocked
+All 7 FORTASEG eligibility checks passed.

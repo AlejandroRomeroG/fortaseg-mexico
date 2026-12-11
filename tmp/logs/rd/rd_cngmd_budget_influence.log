@@ -1,0 +1,34 @@
+Loading required package: data.table
+Loading required package: arrow
+
+Attaching package: ‘arrow’
+
+The following object is masked from ‘package:utils’:
+
+    timestamp
+
+Loading required package: rdrobust
+Wrote diagnostics/rd_cngmd2024_budget_leave_one_out (428 rows, 14 cols)
+Wrote diagnostics/rd_cngmd2024_budget_influence_summary (3 rows, 7 cols)
+   outcome_id omissions min_estimate max_estimate      min_p max_abs_change
+       <char>     <int>        <num>        <num>      <num>          <num>
+1: budget_log       154    0.1132774     1.118294 0.07844121      0.6761803
+2:  budget_pc       154   16.5811698   252.438802 0.05290016    121.1895494
+3: payroll_pc       120  -60.1423541    48.022160 0.60387128     73.2708017
+   max_influence_cvegeo
+                 <char>
+1:                11011
+2:                11011
+3:                24020
+   outcome_id excluded_cvegeo excluded_running reference_estimate_bc
+       <char>          <char>            <num>                 <num>
+1: budget_log           25009           -37891             0.7894577
+2:  budget_pc           25009           -37891           137.7707192
+      estimate estimate_bc     ci_low    ci_high   se_robust    p_value n_left
+         <num>       <num>      <num>      <num>       <num>      <num>  <int>
+1:   0.5657452   0.7978753 -0.5685323   2.164283   0.6971596 0.25243049     62
+2: 154.6225772 252.4388018 -3.1596871 508.037291 130.4097886 0.05290016     62
+   n_right change_in_estimate omitted_from_h
+     <int>              <num>         <lgcl>
+1:      35       8.417654e-03          FALSE
+2:      35       1.146681e+02          FALSE

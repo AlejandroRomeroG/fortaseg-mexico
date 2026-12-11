@@ -1,0 +1,29 @@
+{
+  "inputs_sha256": {
+    "lee": "72ec2949c5f092681cb3ebcabdfd8a4bdddfb446b45e43366d62d7acf0114651",
+    "veb": "893d73659bb5313f5923e6a700b7eb7d62163fc9a7fe33ccfc1e370ae37a46fa",
+    "fortaseg": "0b85fd0fb705245f5722ff43ea4fe9da6f898bc7bd982fabf4fb5f30925207a0",
+    "vinculos_revisados": "72e79f25ecd4c7e411421f4d41a1e8560839c0c2efaeea95718a2d6f4b29f69d",
+    "excepciones_cargo": "4a48062b68736c150285b606e3ca471d01b596732a7a0ca235cb5ef885a2f974",
+    "revision_episodios": "72180d74e58e3317b42922b1b02f7d576d3b148c21f6f080ab1a80b5bf8f5be4",
+    "documentacion": "2ee53747668d67cac2c9393a6d2ffc4b062791316ff85d3321aef126dd348044",
+    "funciones_lee": "9e31d470eafad65fc0c10ffdf39a6f3a538a9c0feec77bfc40b263f9c48d9614"
+  },
+  "script_sha256": "5f9559bd7e32623659dc2b00367e9d8b33819006c45cffcf95510fa390068f09",
+  "lee_overlap": 46,
+  "veb_overlap_comparador": 28,
+  "correspondencias_comparador": 20,
+  "correspondencias_todos_roles": 22,
+  "lee_no_vinculados": 24,
+  "post_2022_2025_cargo_principal": 51,
+  "post_sin_electo_suplente_explicito": 47,
+  "post_revision_parcial_cargo": 51,
+  "post_revision_sin_licencia_documentada": 48,
+  "post_revision_beneficiarios": 9,
+  "post_revision_asignados_2020": 5,
+  "panel_rows": 24780,
+  "panel_beneficiarios_rows": 3700,
+  "veb_ultima_fecha_en_extracto": "2026-07-29",
+  "raw_sin_cambios": true,
+  "validaciones": "llaves unicas, cardinalidad 1:1, ventanas NA, sumas de eventos y hashes correctos"
+}
