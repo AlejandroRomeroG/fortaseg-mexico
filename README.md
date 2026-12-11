@@ -18,7 +18,9 @@ El proyecto reconstruye las asignaciones de los cinco años en **Baja California
 
 [![Mapas de México con los municipios y alcaldías que recibieron una asignación de FORTASEG en cada año de 2016 a 2020](output/mapas_fortaseg/mapa_fortaseg_beneficiarios_2016_2020.png)](output/mapas_fortaseg/mapa_fortaseg_beneficiarios_2016_2020.png)
 
-El mapa nacional muestra las asignaciones de los padrones originales. En 2018, Jonuta aparece sin asignación en el mapa. El historial del artículo incorpora el convenio localizado después. [Mapa de montos por año en pesos de 2020](output/mapas_fortaseg/mapa_fortaseg_montos_2016_2020.png)
+[![Montos de FORTASEG asignados a cada municipio y alcaldía de México en 2016–2020, en millones de pesos de 2020](output/mapas_fortaseg/mapa_fortaseg_montos_2016_2020.png)](output/mapas_fortaseg/mapa_fortaseg_montos_2016_2020.png)
+
+El primer mapa identifica los municipios y alcaldías con asignación en cada año. El segundo muestra cuánto se les asignó, en millones de pesos de 2020. Ambos usan los padrones originales, donde Jonuta aparece sin asignación en 2018. El historial del artículo incorpora el convenio localizado después.
 
 En 2020 se convinieron **929.68 millones de pesos** para 51 municipios y 16 alcaldías en estas entidades. El Anexo A registra 560.71 millones para equipamiento y 24.22 millones para infraestructura. Juntos representan **62.92 % del monto federal convenido**, el 63 % citado en la conferencia. La clasificación corresponde al destino convenido de los fondos y distingue los importes modificados y pagados. [Anexo A del SESNSP](https://www.gob.mx/cms/uploads/attachment/file/665396/AnexoACifrasdetalladasFORTASEG2020.xlsx) · [Cálculo por entidad y etapa contable](output/paper_tigers/allocation_audit_2020.csv)
 
