@@ -14,7 +14,11 @@
 
 ## Dónde operó el programa y cuánto estaba en juego
 
-El proyecto reconstruye las asignaciones de los cinco años en **Baja California, Baja California Sur, Colima, Guanajuato, Quintana Roo, Sinaloa, Tabasco y Ciudad de México**. El abstract describe siete estados y la capital. Para identificar las entidades usamos el criterio de alta cobertura ya documentado en el proyecto. Se incluye una entidad cuando las asignaciones abarcan más del 35 % de los municipio-años posibles, con las claves de población positiva del catálogo censal de 2020 como denominador fijo. El historial incorpora los complementos de 2016 vinculados a SUBSEMUN y el convenio de Jonuta de 2018. [Cobertura por entidad](output/high_coverage_sdid_2026_11_27/coverage.csv) · [Auditoría de Tabasco](output/tabasco_2022_2026_11_28/AUDITORIA_DONANTES.md) · [Mapas nacionales de asignaciones y montos](output/mapas_fortaseg/)
+El proyecto reconstruye las asignaciones de los cinco años en **Baja California, Baja California Sur, Colima, Guanajuato, Quintana Roo, Sinaloa, Tabasco y Ciudad de México**. El abstract describe siete estados y la capital. Para identificar las entidades usamos el criterio de alta cobertura ya documentado en el proyecto. Se incluye una entidad cuando las asignaciones abarcan más del 35 % de los municipio-años posibles, con las claves de población positiva del catálogo censal de 2020 como denominador fijo. El historial incorpora los complementos de 2016 vinculados a SUBSEMUN y el convenio de Jonuta de 2018. [Cobertura por entidad](output/high_coverage_sdid_2026_11_27/coverage.csv) · [Auditoría de Tabasco](output/tabasco_2022_2026_11_28/AUDITORIA_DONANTES.md)
+
+[![Mapas de México con los municipios y alcaldías que recibieron una asignación de FORTASEG en cada año de 2016 a 2020](output/mapas_fortaseg/mapa_fortaseg_beneficiarios_2016_2020.png)](output/mapas_fortaseg/mapa_fortaseg_beneficiarios_2016_2020.png)
+
+El mapa nacional muestra las asignaciones de los padrones originales. En 2018, Jonuta aparece sin asignación en el mapa. El historial del artículo incorpora el convenio localizado después. [Mapa de montos por año en pesos de 2020](output/mapas_fortaseg/mapa_fortaseg_montos_2016_2020.png)
 
 En 2020 se convinieron **929.68 millones de pesos** para 51 municipios y 16 alcaldías en estas entidades. El Anexo A registra 560.71 millones para equipamiento y 24.22 millones para infraestructura. Juntos representan **62.92 % del monto federal convenido**, el 63 % citado en la conferencia. La clasificación corresponde al destino convenido de los fondos y distingue los importes modificados y pagados. [Anexo A del SESNSP](https://www.gob.mx/cms/uploads/attachment/file/665396/AnexoACifrasdetalladasFORTASEG2020.xlsx) · [Cálculo por entidad y etapa contable](output/paper_tigers/allocation_audit_2020.csv)
 
@@ -45,7 +49,7 @@ El panel nacional reserva una fila por **clave municipal y año** para 2,478 cla
 
 </details>
 
-**Dónde obtener los datos.** El clon incluye los paneles municipales en CSV y Parquet, las tablas de resultados y los scripts. Los originales seleccionados y las bases intermedias se restauran desde la versión privada con verificación SHA-256. Para los archivos restringidos y las entregas originales de coautoría, el repositorio conserva inventarios, procedencia y auditorías. [Guía de acceso](docs/DATOS.md) · [Paneles listos para análisis](Datos/model_inputs/)
+**Dónde obtener los datos.** El clon incluye los paneles municipales en CSV y Parquet, las tablas de resultados y los scripts. Los originales seleccionados y las bases intermedias se restauran desde el archivo de replicación con verificación SHA-256. Para los archivos restringidos y las entregas originales de coautoría, el repositorio conserva inventarios, procedencia y auditorías. [Guía de acceso](docs/DATOS.md) · [Paneles listos para análisis](Datos/model_inputs/)
 
 ## Qué muestran los datos
 
@@ -70,7 +74,7 @@ La línea vertical separa el último ejercicio de FORTASEG del primero sin el su
 
 ## Reproducir el análisis
 
-Desde la raíz del repositorio, el primer comando recupera los insumos de la versión privada. El segundo reconstruye la composición del subsidio desde el Anexo A. El tercero genera las trayectorias, los cuadros y la figura. El cuarto reconstruye el cuadro nacional de cobertura y el último contrasta los resultados del artículo con las fuentes. Se requiere GitHub CLI autenticado para la descarga, Python 3 y R 4.5 o posterior con `data.table`, `arrow`, `readxl`, `stringi` y `ggplot2`. [Acceso a las fuentes y sumas de verificación](docs/DATOS.md)
+Desde la raíz del repositorio, el primer comando recupera los insumos del archivo de replicación. El segundo reconstruye la composición del subsidio desde el Anexo A. El tercero genera las trayectorias, los cuadros y la figura. El cuarto reconstruye el cuadro nacional de cobertura y el último contrasta los resultados del artículo con las fuentes. Se requiere GitHub CLI autenticado para la descarga, Python 3 y R 4.5 o posterior con `data.table`, `arrow`, `readxl`, `stringi` y `ggplot2`. [Acceso a las fuentes y sumas de verificación](docs/DATOS.md)
 
 ```sh
 python3 Codigo/01_download/restaurar_archivo.py --grupo crudos-fortaseg fuentes-procesadas

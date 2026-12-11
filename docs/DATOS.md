@@ -6,7 +6,7 @@ La versión reúne **5,555 archivos en 36 paquetes**. La descarga completa ocupa
 
 ## Recuperar una parte del archivo
 
-Desde la raíz del clon, con Python 3 y GitHub CLI (`gh`) autenticado con acceso a este repositorio privado, el primer comando muestra las familias disponibles. El segundo restaura los resultados de estimación en sus rutas originales.
+Desde la raíz del clon, con Python 3 y GitHub CLI (`gh`) autenticado, el primer comando muestra las familias disponibles. El segundo restaura los resultados de estimación en sus rutas originales.
 
 ```sh
 python3 Codigo/01_download/restaurar_archivo.py --listar

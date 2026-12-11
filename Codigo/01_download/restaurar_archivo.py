@@ -1,4 +1,4 @@
-"""Restaura los archivos de investigación distribuidos en la release privada de FORTASEG."""
+"""Restaura los archivos de investigación distribuidos en la versión de replicación de FORTASEG."""
 
 import argparse
 import csv
