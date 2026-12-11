@@ -270,9 +270,17 @@ record_check(
 
 # Figure delivery contract.
 figures <- read_pq("models/rd_temporal_figure_manifest.parquet")
+figure_files_exist <- function(recorded, extension) {
+  # The original build recorded its absolute directory. Verify the same
+  # repository-relative file inside this checkout, even on the original host.
+  relative <- file.path("LaTeX", "figures", "rd_temporal", paste0(figures$figure, ".", extension))
+  all(!is.na(recorded) & (recorded == relative | endsWith(recorded, paste0("/", relative))) &
+        file.exists(file.path(root, relative)))
+}
 record_check(
   "temporal_figure_manifest_complete",
-  nrow(figures) == 4L && all(file.exists(figures$png_path)) && all(file.exists(figures$pdf_path)),
+  nrow(figures) == 4L && figure_files_exist(figures$png_path, "png") &&
+    figure_files_exist(figures$pdf_path, "pdf"),
   paste(figures$figure, collapse = "; ")
 )
 

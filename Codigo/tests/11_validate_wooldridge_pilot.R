@@ -152,10 +152,38 @@ protected_path <- file.path(root, "Datos/metadata/wooldridge_protected_files_202
 protected <- fromJSON(protected_path)
 record("protected_file_manifest_unique", length(protected) == 288L &&
        !anyDuplicated(names(protected)), "The fixed protection manifest contains 288 distinct old artifacts.")
+# Identify the build directory from a unique project file in the frozen manifest.
+anchor <- names(protected)[endsWith(names(protected), "/Codigo/README.md")]
+stopifnot(length(anchor) == 1L)
+old_prefix <- paste0(dirname(dirname(anchor)), "/")
+moves <- fromJSON(file.path(root, "Datos/metadata/organizacion_2026_10_27/rutas.json"))
+old_paths <- names(moves)[order(nchar(names(moves)), decreasing = TRUE)]
 for (path in names(protected)) {
-  actual <- if (file.exists(path)) digest(file = path, algo = "sha256") else NA_character_
-  record(paste0("protected_", sub(paste0(root, "/"), "", path, fixed = TRUE)),
-         identical(unname(actual), unname(protected[[path]])), "Old artifact SHA-256 remains unchanged.")
+  if (startsWith(path, old_prefix)) {
+    relative <- substring(path, nchar(old_prefix) + 1L)
+    # The reorganization manifest specifies the longest matching old path.
+    moved <- old_paths[relative == old_paths | startsWith(relative, paste0(old_paths, "/"))]
+    current <- relative
+    if (length(moved)) {
+      key <- moved[[1L]]
+      current <- paste0(moves[[key]], substring(relative, nchar(key) + 1L))
+    }
+    candidates <- file.path(root, current)
+    if (relative == "README.md") candidates <- c(candidates, file.path(root, "HISTORIAL.md"))
+  } else {
+    # The original pilot also fingerprinted a paper held outside the project.
+    external_dir <- Sys.getenv("FORTASEG_WOOLDRIDGE_EXTERNAL_DIR")
+    candidates <- if (nzchar(external_dir)) file.path(external_dir, basename(path)) else character()
+    relative <- paste0("external/", basename(path))
+  }
+  available <- candidates[file.exists(candidates)]
+  matches <- any(vapply(available, function(candidate) {
+    identical(digest(file = candidate, algo = "sha256"), unname(protected[[path]]))
+  }, logical(1)))
+  detail <- if (!length(available)) "Historical file unavailable." else if (!matches) {
+    "File present; SHA-256 differs from the historical manifest."
+  } else "Old artifact SHA-256 remains unchanged."
+  record(paste0("protected_", relative), matches, detail)
 }
 
 if (stage == "all") {

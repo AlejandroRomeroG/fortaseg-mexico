@@ -234,10 +234,32 @@ protected_path <- file.path(root, "Datos/metadata/wooldridge_ihs_fe_protected_fi
 protected <- fromJSON(protected_path)
 record("protected_file_manifest_unique", length(protected) == 329L &&
        !anyDuplicated(names(protected)), "The fixed extension manifest protects 329 preceding artifacts, including pilot 69/70.")
+# Identify the build directory from a unique project file in the frozen manifest.
+anchor <- names(protected)[endsWith(names(protected), "/Codigo/README.md")]
+stopifnot(length(anchor) == 1L)
+old_prefix <- paste0(dirname(dirname(anchor)), "/")
+moves <- fromJSON(file.path(root, "Datos/metadata/organizacion_2026_10_27/rutas.json"))
+old_paths <- names(moves)[order(nchar(names(moves)), decreasing = TRUE)]
 for (path in names(protected)) {
-  actual <- if (file.exists(path)) digest(file = path, algo = "sha256") else NA_character_
-  record(paste0("protected_", sub(paste0(root, "/"), "", path, fixed = TRUE)),
-         identical(unname(actual), unname(protected[[path]])), "Preceding artifact SHA-256 remains unchanged.")
+  if (!startsWith(path, old_prefix)) stop("Unrecognized protected path: ", path, call. = FALSE)
+  relative <- substring(path, nchar(old_prefix) + 1L)
+  # The reorganization manifest specifies the longest matching old path.
+  moved <- old_paths[relative == old_paths | startsWith(relative, paste0(old_paths, "/"))]
+  current <- relative
+  if (length(moved)) {
+    key <- moved[[1L]]
+    current <- paste0(moves[[key]], substring(relative, nchar(key) + 1L))
+  }
+  candidates <- file.path(root, current)
+  if (relative == "README.md") candidates <- c(candidates, file.path(root, "HISTORIAL.md"))
+  available <- candidates[file.exists(candidates)]
+  matches <- any(vapply(available, function(candidate) {
+    identical(digest(file = candidate, algo = "sha256"), unname(protected[[path]]))
+  }, logical(1)))
+  detail <- if (!length(available)) "Historical file unavailable." else if (!matches) {
+    "File present; SHA-256 differs from the historical manifest."
+  } else "Preceding artifact SHA-256 remains unchanged."
+  record(paste0("protected_", relative), matches, detail)
 }
 
 if (stage == "all") {
@@ -528,9 +550,14 @@ if (stage == "all") {
                same_num(er$state_cluster_ci_low, point - qt(.975, 30) * se, 2e-7) &&
                same_num(er$state_cluster_ci_high, point + qt(.975, 30) * se, 2e-7),
              "Individual-effect averages and secondary t30 inference are independently recovered.")
-      original_path <- file.path(models_dir, "wooldridge_pilot_fits", paste0(pid, "_", spec, ".rds"))
+      fit_relative <- file.path("Datos", "processed", "models", "wooldridge_pilot_fits",
+                                paste0(pid, "_", spec, ".rds"))
+      original_path <- file.path(root, fit_relative)
       previous <- readRDS(original_path)
-      record(paste0(key, "_source_fit_provenance"), identical(b$source_rds, original_path) &&
+      recorded_fit <- identical(b$source_rds, fit_relative) ||
+        (is.character(b$source_rds) && length(b$source_rds) == 1L &&
+           isTRUE(endsWith(b$source_rds, paste0("/", fit_relative))))
+      record(paste0(key, "_source_fit_provenance"), recorded_fit &&
              identical(b$source_rds_sha256, digest(file = original_path, algo = "sha256")),
              "The source RDS is the exact unchanged original fit for this outcome and specification.")
       if (reused) {

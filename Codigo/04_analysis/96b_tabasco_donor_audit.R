@@ -21,13 +21,20 @@ stopifnot(all(old$original_amount > 0))
 # padrón de lineamientos (incluido el componente complementario) usado por 93.
 annex_html <- file.path(raw, "round2_gobmx_document_pages",
   "documentos_anexos-de-los-convenios-del-programa-de-fortalecimiento-para-la-seguridad-fortaseg-2016_state_published.html")
-labels <- trimws(xml2::xml_text(xml2::xml_find_all(xml2::read_html(annex_html, encoding = "UTF-8"), "//li/div[1]")))
+# El archivo de replicación conserva las etiquetas públicas de esta ficha web.
+annex_source <- annex_html
+if (file.exists(annex_html)) {
+  labels <- trimws(xml2::xml_text(xml2::xml_find_all(xml2::read_html(annex_html, encoding = "UTF-8"), "//li/div[1]")))
+} else {
+  annex_source <- file.path(root, "Datos", "metadata", "tabasco_anexos_sesnsp_2016.txt")
+  labels <- readLines(annex_source, encoding = "UTF-8")
+}
 labels <- grep("^Anexo .+, Tabasco$", labels, value = TRUE, ignore.case = TRUE)
 names2016 <- sub("^Anexo (.*), Tabasco$", "\\1", labels, ignore.case = TRUE)
 # La ficha de descarga del SESNSP rotula «Comacalco» al anexo de Comalcalco.
 names2016[names2016 == "Comacalco"] <- "Comalcalco"
 technical <- data.table(year = 2016L, mun_key = name_key(names2016), documentary_amount = NA_real_,
-                        source = relative(annex_html))
+                        source = relative(annex_source))
 stopifnot(nrow(technical) == 14L)
 
 # 2017–2019: leer sólo la tabla de montos federales de la cláusula segunda
@@ -132,7 +139,7 @@ stopifnot(nrow(check) == 6L,all(abs(check$gap - check$published_gap) < 1e-8),
 fwrite(audit,file.path(out,"donor_roster_audit.csv"),na="NA")
 fwrite(corrected,file.path(out,"audited_single_donor.csv"),na="NA")
 annex <- all_pdfs[startsWith(basename(all_pdfs),"332242__")]
-inputs <- c(annex_html,doc_ids$path,workbook,dof,annex,allocation_csv,
+inputs <- c(annex_source,doc_ids$path,workbook,dof,annex,allocation_csv,
             file.path(prev,c("sample.csv","panel.csv","annual.csv")))
 stopifnot(length(annex)==1L)
 fwrite(data.table(path = relative(inputs),sha256=vapply(inputs,function(p) digest::digest(file=p,algo="sha256"),character(1))),

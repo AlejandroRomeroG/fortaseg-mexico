@@ -1,5 +1,5 @@
 ruta,archivos_git,bytes_git,archivos_version,bytes_version,archivos_solo_local,bytes_solo_local
-Codigo,133,2217890,0,0,0,0
+Codigo,133,2218230,0,0,0,0
 Datos,1,1379,0,0,0,0
 Datos/intermediate,1,342,0,0,0,0
 Datos/metadata,88,943788,0,0,14,1921384
@@ -49,4 +49,4 @@ output/pdf,3,9069392,0,0,0,0
 output/tabasco_2022_2026_11_28,24,1017956,0,0,0,0
 output/veb_comparability_2026_10_26,40,2228256,0,0,0,0
 output/veb_fortaseg_2026_10_26,16,362743,0,0,0,0
-tmp,161,2235413,0,0,11495,295738917
+tmp,161,2235413,59,11432206,11436,284306711

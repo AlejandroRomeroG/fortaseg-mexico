@@ -131,6 +131,12 @@ carpetas de resultados de SDID, Tabasco y LP-DiD. Las pruebas 20 y 21 requieren
 también insumos y fuentes fiscales. La 21 vuelve a leer la base de marginación
 de 2010 y el ZIP municipal EFIPEM, donde verifica el ejercicio 2013.
 
+Los validadores 11 y 12 también comparan archivos con huellas congeladas en
+octubre. Para interpretar un fallo, distingue una discrepancia de estimación
+de un auxiliar ausente o un archivo editado desde ese corte. Conserva los
+manifiestos originales. La guía docs/DATOS.md describe las verificaciones de
+esta entrega y los productos históricos recuperables.
+
 Para compilar el manuscrito con sus tablas y figuras, en el clon ejecuta
 
     cd LaTeX
